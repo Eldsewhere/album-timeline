@@ -184,11 +184,13 @@ addEventListener("resize", closeAlbum);
 
 const timelineEl = document.getElementById("timeline");
 const filtersEl = document.getElementById("genre-filters");
+const vocalFiltersEl = document.getElementById("vocal-filters");
 const activeGenres = new Set();
+const activeVocals = new Set();
 
 function visibleAlbums() {
-  if (activeGenres.size === 0) return ALBUMS;
-  return ALBUMS.filter((album) => genresOf(album).some((g) => activeGenres.has(g)));
+  return ALBUMS.filter((album) =>
+    (activeGenres.size === 0 || genresOf(album).some((g) => activeGenres.has(g))) && matchesVocals(album, activeVocals));
 }
 
 function refresh() {
@@ -196,10 +198,43 @@ function refresh() {
 
   filtersEl.querySelectorAll(".chip").forEach((chip) => {
     const genre = chip.dataset.genre;
-    const on = genre === "all" ? activeGenres.size === 0 : activeGenres.has(genre);
-    chip.classList.toggle("active", on);
-    chip.setAttribute("aria-pressed", on);
+    setChip(chip, genre === "all" ? activeGenres.size + activeVocals.size === 0 : activeGenres.has(genre));
   });
+  vocalFiltersEl.querySelectorAll(".chip").forEach((chip) => setChip(chip, activeVocals.has(chip.dataset.vocal)));
+  showFirstMatch();
+}
+
+// When a filter leaves no album in view, the timeline moves to the first one.
+function showFirstMatch() {
+  const scroller = document.querySelector(".timeline-scroll");
+  const box = scroller.getBoundingClientRect();
+  const years = [...timelineEl.querySelectorAll(".year.has-albums")];
+  const inView = years.some((el) => {
+    const r = el.getBoundingClientRect();
+    return r.right > box.left && r.left < box.right && r.bottom > box.top && r.top < box.bottom;
+  });
+  if (inView || years.length === 0) return;
+  const r = years[0].getBoundingClientRect();
+  if (document.body.classList.contains("vertical")) scroller.scrollTop += r.top - box.top - 40; // below the decade header
+  else scroller.scrollLeft += r.left - box.left - 32;
+}
+
+function setChip(chip, on) {
+  chip.classList.toggle("active", on);
+  chip.setAttribute("aria-pressed", on);
+}
+
+function createVocalChip(vocal) {
+  const chip = document.createElement("button");
+  chip.type = "button";
+  chip.className = "chip vocal-chip";
+  chip.dataset.vocal = vocal;
+  chip.textContent = vocal;
+  chip.addEventListener("click", () => {
+    if (!activeVocals.delete(vocal)) activeVocals.add(vocal);
+    refresh();
+  });
+  return chip;
 }
 
 function createChip(label, genre) {
@@ -212,6 +247,7 @@ function createChip(label, genre) {
   chip.addEventListener("click", () => {
     if (genre === "all") {
       activeGenres.clear();
+      activeVocals.clear();
     } else if (activeGenres.has(genre)) {
       activeGenres.delete(genre);
     } else {
@@ -226,6 +262,8 @@ filtersEl.appendChild(createChip("all", "all"));
 // Only genres that at least one album has get a chip.
 GENRES.filter((genre) => ALBUMS.some((album) => genresOf(album).includes(genre)))
   .forEach((genre) => filtersEl.appendChild(createChip(genre, genre)));
+
+VOCALS.forEach((vocal) => vocalFiltersEl.appendChild(createVocalChip(vocal)));
 
 // View buttons: vertical / horizontal timeline, covers only / covers with names, and artist names under the titles.
 const viewControls = document.getElementById("view-controls");

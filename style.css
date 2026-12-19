@@ -72,11 +72,23 @@ h1 {
   color: var(--muted);
 }
 
-.genre-filters {
+.filters {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 8px 24px;
   margin-top: 16px;
+}
+
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-label {
+  font-size: 0.8rem;
+  color: var(--muted);
 }
 
 /* Chips: quiet, with a dot in the genre's color; filled with that color when selected */
@@ -96,7 +108,7 @@ h1 {
   transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
 }
 
-.chip:not([data-genre="all"])::before {
+.chip[data-genre]:not([data-genre="all"])::before {
   content: "";
   width: 9px;
   height: 9px;
@@ -121,8 +133,14 @@ h1 {
   border-color: var(--genre-bright);
 }
 
-.chip[data-genre="all"] {
+.chip[data-genre="all"],
+.vocal-chip {
   padding: 5px 14px;
+}
+
+.vocal-chip.active {
+  background: var(--line);
+  border-color: var(--muted);
 }
 
 .chip[data-genre="all"].active {
@@ -558,7 +576,8 @@ h1 {
   .view-controls { grid-area: 1 / 2 / span 2; }
   .view-toggle { padding: 9px 11px; }
   .view-label { display: none; }
-  .genre-filters { gap: 6px; margin-top: 12px; }
+  .filters { gap: 8px 20px; margin-top: 12px; }
+  .filter-group { gap: 6px; }
 
   /* The album popover: along the bottom, the cover beside the text */
   .album-popover:popover-open {

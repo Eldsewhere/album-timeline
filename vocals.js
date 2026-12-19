@@ -1,0 +1,147 @@
+// Vocal tags used by the vocal filter chips at the top of the page.
+// One code per voice heard on the album, guests included:
+//   mc = male clean, mh = male harsh (growls, screams, rasps), fc = female clean, fh = female harsh.
+// Per artist, or per album where the vocals change from one record to the next.
+// Tagged by hand: from reviews and credits (Metal Archives, Discogs, webzines) for the lesser-known bands,
+// from general knowledge for the rest. Least sure: Little Dead Bertha "Two Sides", Decoryah "Fall-Dark Waters",
+// Blackthorn (female harsh parts?), Tribunal (harsh vocals may be shared by both singers).
+const ARTIST_VOCALS = {
+  "7th Moon": "fc fh",
+  "After Forever": "fc mh",
+  "Alunah": "fc",
+  "Amorphis": "mh mc",
+  "Anathema": { "Eternity": "mc", "Alternative 4": "mc", "Judgement": "mc fc" },
+  "Angellore": "fc mc mh",
+  "Angizia": "mc mh fc",
+  "AnsoticcA": "fc",
+  "As Divine Grace": "fc",
+  "Atrox": "fc mh",
+  "Autumn Tears": "fc mc",
+  "Ava Inferi": "fc",
+  "Avatarium": "fc",
+  "Blackthorn": "fc mh",
+  "Candlemass": "mc",
+  "Chalice": "fc mh",
+  "Cocteau Twins": "fc",
+  "Colosseum": "mh",
+  "Dark Lunacy": {
+    "Silent Storm": "mh", "Devoid": "mh fc", "Forget Me Not": "mh", "The Diarist": "mh",
+    "The Rain After the Snow": "mh fc",
+  },
+  "Darkher": "fc",
+  "Darkwell": { "Suspiria": "fc", "Moloch": "fc mh" },
+  "Dawn of Solace": "mc",
+  "Dead Can Dance": "fc mc",
+  "Decoryah": "mc mh fc",
+  "Devil Doll": "mc",
+  "Diablo Swing Orchestra": "fc mc",
+  "Draconian": {
+    "Arcane Rain Fell": "mh fc", "Turning Season Within": "mh fc", "Sovran": "mh fc mc",
+    "Under a Godless Veil": "mh fc",
+  },
+  "Elbereth": "fc mh",
+  "Elegeion": "fc mh",
+  "Elnordia": "fc mh mc",
+  "Epica": "fc mh",
+  "Estatic Fear": { "Somnium Obmutum": "mh fc", "A Sombre Dance": "mh mc fc" },
+  "Flowing Tears": "fc",
+  "Flowing Tears & Withered Flowers": "fc mc",
+  "Forest Stream": "mh mc",
+  "Funeral": "fc mh",
+  "Haggard": "mh mc fc",
+  "Hanging Garden": "mc mh fc",
+  "Hyubris": "fc",
+  "Katatonia": {
+    "Brave Murder Day": "mh mc", "Discouraged Ones": "mc", "Viva Emptiness": "mc", "The Great Cold Distance": "mc",
+  },
+  "Krypteria": "fc",
+  "Lacuna Coil": {
+    "Lacuna Coil (EP)": "fc mc", "In a Reverie": "fc mc", "Unleashed Memories": "fc mc", "Comalies": "fc mc",
+    "Karmacode": "fc mc", "Delirium": "fc mc mh",
+  },
+  "Leaves' Eyes": "fc mh",
+  "Left Hand Solution": "fc",
+  "Lethian Dreams": "fc mc mh",
+  "Light Field Reverie": "fc",
+  "Little Dead Bertha": "mh fc",
+  "Love Spirals Downwards": "fc",
+  "Lycia": "mc fc",
+  "Madder Mortem": { "Mercury": "fc", "Desiderata": "fc fh" },
+  "Midnattsol": "fc",
+  "Molllust": "fc mc",
+  "Moonspell": "mh mc fc",
+  "Mount Salem": "fc",
+  "My Dying Bride": {
+    "Turn Loose the Swans": "mc mh", "The Angel and the Dark River": "mc", "Like Gods of the Sun": "mc",
+  },
+  "Myrkur": "fc",
+  "Nightsky Bequest": "fc",
+  "Novembre": "mc mh",
+  "October Tide": "mh",
+  "On Thorns I Lay": "mc fc",
+  "Opia": "fc fh",
+  "Paradise Lost": {
+    "Icon": "mh mc fc", "Draconian Times": "mc", "The Plague Within": "mh mc", "Obsidian": "mh mc", "Ascension": "mh mc",
+  },
+  "Pensées Nocturnes": "mh",
+  "Rain Fell Within": "fc",
+  "Remina": "fc",
+  "Sanguine Glacialis": "fc mh",
+  "Saturnus": "mh mc",
+  "Savn": "fc mc mh",
+  "Shape of Despair": {
+    "Shades of...": "mh fc", "Angels of Distress": "mh fc", "Illusion's Play": "mh mc fc", "Shape of Despair": "mh fc",
+  },
+  "Sigh": { "Infidel Art": "mh mc", "Ghastly Funeral Theatre": "mh", "Scenario IV: Dread Dreams": "mh mc fc" },
+  "Silentium": "mh mc fc",
+  "Sinistro": "fc",
+  "Sirenia": "fc mh",
+  "Slumber": "mh fc",
+  "Suldusk": "fc fh",
+  "Swallow the Sun": "mh mc",
+  "The 3rd and the Mortal": "fc",
+  "The Agonist": "fc fh",
+  "The Doomsday Kingdom": "mc",
+  "The Gathering": "fc",
+  "The Sins of Thy Beloved": "fc mh",
+  "Theatre of Tragedy": {
+    "Theatre of Tragedy": "fc mh", "Velvet Darkness They Fear": "fc mh", "Aégis": "fc mc",
+  },
+  "Therion": "fc mc",
+  "Thorns of the Carrion": "mh fc",
+  "Tiamat": "mh mc fc",
+  "Todesbonden": "fc",
+  "Trees of Eternity": "fc",
+  "Tribunal": "fc mh",
+  "Tristania": "fc mc mh",
+  "Unshine": "fc",
+  "Veil of Secrets": "fc mh",
+  "Via Mistica": "fc mh",
+  "Wine From Tears": "mh mc fc",
+  "Witch Mountain": "fc",
+  "Within Temptation": {
+    "Enter": "fc mh", "Mother Earth": "fc", "The Silent Force": "fc", "The Heart of Everything": "fc",
+  },
+  "Yearning": "mc mh",
+};
+
+const VOCALS = ["male", "female", "clean", "harsh"];
+
+// The album's voices as [gender, style] pairs; an album with no tags yet has none.
+function voicesOf(album) {
+  const entry = ARTIST_VOCALS[album.artist];
+  const codes = (typeof entry === "object" ? entry[album.title] : entry) || "";
+  return codes.split(" ").filter(Boolean)
+    .map(([gender, style]) => [gender === "m" ? "male" : "female", style === "c" ? "clean" : "harsh"]);
+}
+
+// Selections narrow the list, and gender and style are read together: "female" + "harsh" is a woman's harsh
+// vocals; "male" + "female" needs both; all four find the albums with both genders and both styles.
+function matchesVocals(album, selected) {
+  if (selected.size === 0) return true;
+  const genders = ["male", "female"].filter((v) => selected.has(v));
+  const styles = ["clean", "harsh"].filter((v) => selected.has(v));
+  const voices = voicesOf(album).filter(([gender, style]) =>
+    (!genders.length || genders.includes(gender)) && (!styles.length || styles.includes(style)));
+  return [...selected].every((v) => voices.some((voice) => voice.includes(v)));
+}

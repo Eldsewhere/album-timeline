@@ -22,7 +22,12 @@
       <p id="subtitle" class="subtitle"></p>
       <div id="view-controls" class="view-controls" role="group" aria-label="View"></div>
     </div>
-    <div id="genre-filters" class="genre-filters" role="group" aria-label="Filter by genre"></div>
+    <div class="filters">
+      <div id="genre-filters" class="filter-group" role="group" aria-label="Filter by genre"></div>
+      <div id="vocal-filters" class="filter-group vocal-filters" role="group" aria-label="Filter by vocals">
+        <span class="filter-label" aria-hidden="true">Vocals</span>
+      </div>
+    </div>
   </header>
 
   <main>
@@ -44,6 +49,7 @@
 
   <script src="albums.js"></script>
   <script src="genres.js"></script>
+  <script src="vocals.js"></script>
   <script src="app.js"></script>
   <script>
     if ("serviceWorker" in navigator && location.protocol.startsWith("http"))
