@@ -90,6 +90,7 @@ const RELEASED = {
   "Mount Salem | Endless": "2014-03",
   "My Dying Bride | Like Gods of the Sun": "1996-10",
   "My Dying Bride | The Angel and the Dark River": "1995-05",
+  "My Dying Bride | The Light at the End of the World": "1999-10",
   "My Dying Bride | Turn Loose the Swans": "1993-10",
   "Myrkur | Folkesange": "2020-03",
   "Novembre | Classica": "2000-01",

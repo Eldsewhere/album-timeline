@@ -128,6 +128,12 @@ const ALBUMS = [
     cover: "covers/my-dying-bride--like-gods-of-the-sun.jpg",
   },
   {
+    artist: "My Dying Bride",
+    title: "The Light at the End of the World",
+    year: 1999,
+    cover: "covers/my-dying-bride--the-light-at-the-end-of-the-world.jpg",
+  },
+  {
     artist: "Katatonia",
     title: "Brave Murder Day",
     year: 1996,

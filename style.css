@@ -278,6 +278,11 @@ h1 {
 
 .album:hover { transform: translateY(-3px); }
 
+.album.current {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 .album:focus-visible {
   outline: 2px solid var(--text);
   outline-offset: 2px;
@@ -611,6 +616,7 @@ h1 {
 .popover-links a:focus-visible,
 .popover-more-covers button:focus-visible,
 .popover-back:focus-visible,
+.popover-step:focus-visible,
 .popover-close:focus-visible {
   outline: 2px solid var(--text);
   outline-offset: 1px;
@@ -671,6 +677,33 @@ h1 {
   display: none;
 }
 
+/* Previous / next album: on the sides of the cover */
+.popover-step {
+  position: absolute;
+  top: 115px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  font: inherit;
+  font-size: 0.85rem;
+  color: #fff;
+  background: rgba(18, 16, 20, 0.75);
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.popover-step.prev { left: 20px; }
+.popover-step.next { right: 20px; }
+.popover-step span { display: none; }
+.popover-step:hover { background: var(--bg); }
+
+.popover-step:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
 .popover-back { left: 20px; }
 
 .popover-close { right: 20px; }
@@ -693,6 +726,7 @@ h1 {
 .popover-close:hover { background: var(--bg); }
 
 .popover-back svg,
+.popover-step svg,
 .popover-close svg {
   width: 16px;
   height: 16px;
@@ -731,10 +765,30 @@ h1 {
     animation: panel-in 0.2s ease-out;
   }
   .album-popover::backdrop { background: rgba(0, 0, 0, 0.5); }
+  /* room to scroll an album up from behind the panel */
+  body:has(.album-popover:popover-open) .timeline-scroll { padding-bottom: 70vh; }
   .popover-close { top: 14px; right: 14px; }
   .popover-back { top: 24px; left: 22px; padding: 8px; }
   .popover-more { grid-column: 1 / 3; margin-top: 16px; }
   .popover-more-covers { gap: 8px; }
+  .popover-steps {
+    grid-column: 1 / 3;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .popover-steps .popover-step {
+    position: static;
+    justify-content: center;
+    gap: 6px;
+    padding: 11px;
+    color: var(--text);
+    background: transparent;
+    border: 1px solid #3d3545;
+    border-radius: 8px;
+  }
+  .popover-step span { display: inline; }
   .popover-more-covers button { width: 52px; }
   .popover-title { margin: 0 36px 0 0; }
   .popover-links { grid-column: 1 / 3; gap: 8px; margin-top: 16px; }

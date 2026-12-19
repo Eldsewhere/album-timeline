@@ -73,6 +73,7 @@ const ARTIST_VOCALS = {
   "Mount Salem": "fc",
   "My Dying Bride": {
     "Turn Loose the Swans": "mc mh", "The Angel and the Dark River": "mc", "Like Gods of the Sun": "mc",
+    "The Light at the End of the World": "mc mh",
   },
   "Myrkur": "fc",
   "Nightsky Bequest": "fc",

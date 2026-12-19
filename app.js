@@ -64,6 +64,8 @@ function createYearColumn(year, albums) {
   return column;
 }
 
+const cardAlbums = new WeakMap(); // each card's album
+
 function createAlbumCard(album) {
   const card = document.createElement("figure");
   card.className = "album";
@@ -83,6 +85,7 @@ function createAlbumCard(album) {
   card.appendChild(caption);
 
   // A click (or Enter / Space) opens the album's popover; a click on the open album closes it.
+  cardAlbums.set(card, album);
   card.tabIndex = 0;
   card.setAttribute("role", "button");
   card.setAttribute("aria-haspopup", "dialog");
@@ -154,10 +157,75 @@ function releaseDate(album) {
 
 function openAlbum(album, card) {
   popoverTrail = [album];
+  setPopoverCard(card);
   fillPopover(album);
   if (!popoverEl.matches(":popover-open")) popoverEl.showPopover();
-  popoverCard = card;
   placePopover();
+}
+
+function setPopoverCard(card) {
+  popoverCard?.classList.remove("current");
+  popoverCard = card;
+  popoverCard?.classList.add("current");
+}
+
+// The albums before and after the one on show, in the timeline's order and among those the filters leave.
+function neighbours() {
+  const cards = [...timelineEl.querySelectorAll(".album")];
+  const shown = cards.findIndex((card) => cardAlbums.get(card) === popoverTrail.at(-1));
+  const at = shown >= 0 ? shown : cards.indexOf(popoverCard); // an artist's album can be filtered out
+  return { prev: cards[at - 1], next: cards[at + 1] };
+}
+
+const stepBtns = { prev: popoverEl.querySelector(".popover-step.prev"), next: popoverEl.querySelector(".popover-step.next") };
+
+function step(way) {
+  const card = neighbours()[way];
+  if (!card) return;
+  const from = popoverCard.getBoundingClientRect();
+  popoverTrail = [cardAlbums.get(card)];
+  setPopoverCard(card);
+  fillPopover(popoverTrail[0]);
+  followCard(from);
+  if (stepBtns[way].disabled && popoverEl.contains(document.activeElement)) stepBtns[way === "next" ? "prev" : "next"].focus();
+}
+
+for (const way of ["prev", "next"]) stepBtns[way].addEventListener("click", () => step(way));
+document.addEventListener("keydown", (e) => {
+  const way = { ArrowLeft: "prev", ArrowRight: "next" }[e.key];
+  if (!way || e.ctrlKey || e.altKey || e.metaKey || e.shiftKey || !popoverEl.matches(":popover-open")) return;
+  e.preventDefault();
+  step(way);
+});
+
+// After a step the popover stays where it is, so its buttons stay under the pointer; the timeline moves only
+// when the new card is out of view or under the popover, bringing it to where the last one was.
+const scrollerEl = document.querySelector(".timeline-scroll");
+let placedAt = null; // the scroll position set here, not by the user
+
+function followCard(from) {
+  const box = scrollerEl.getBoundingClientRect();
+  const pop = popoverEl.getBoundingClientRect();
+  const isPanel = pop.width >= innerWidth - 1;
+  const top = box.top + (document.body.classList.contains("vertical") ? 36 : 4); // below the decade header
+  const inSight = () => {
+    const r = popoverCard.getBoundingClientRect();
+    const under = r.right > pop.left && r.left < pop.right && r.bottom > pop.top && r.top < pop.bottom;
+    return !under && r.left >= box.left && r.right <= box.right && r.top >= top && r.bottom <= box.bottom;
+  };
+  if (!inSight()) {
+    const r = popoverCard.getBoundingClientRect();
+    const within = (value, min, max) => Math.max(min, Math.min(value, max));
+    const x = isPanel ? (box.left + box.right - r.width) / 2 : within(from.left, box.left, box.right - r.width);
+    const y = isPanel ? Math.max(top, (top + pop.top - r.height) / 2) : within(from.top, top, box.bottom - r.height);
+    scrollerEl.scrollLeft += r.left - x;
+    scrollerEl.scrollTop += r.top - y;
+    placedAt = [scrollerEl.scrollLeft, scrollerEl.scrollTop];
+  }
+  if (isPanel) return;
+  if (!inSight()) return placePopover(); // at the ends of the timeline
+  const fits = Math.max(10, Math.min(pop.top, innerHeight - popoverEl.offsetHeight - 10));
+  popoverEl.style.setProperty("--top", `${fits}px`);
 }
 
 // To another album by the same artist, and back.
@@ -175,6 +243,10 @@ backBtn.addEventListener("click", () => {
   const thumb = [...popoverEl.querySelectorAll(".popover-more-covers button")].find((btn) => btn.title === thumbTitle(left));
   (backBtn.hidden ? thumb : backBtn)?.focus({ preventScroll: true });
 });
+
+// Bands that changed their name, so that their albums still link to each other: earlier name -> later name.
+const RENAMED = { "Flowing Tears & Withered Flowers": "Flowing Tears" };
+const bandOf = (album) => RENAMED[album.artist] ?? album.artist;
 
 const thumbTitle = (album) => `${album.title} (${album.year})`;
 
@@ -200,10 +272,10 @@ function fillPopover(album) {
     return link;
   }));
 
-  const others = ALBUMS.filter((other) => other.artist === album.artist && other !== album)
+  const others = ALBUMS.filter((other) => bandOf(other) === bandOf(album) && other !== album)
     .sort((a, b) => a.year - b.year);
   popoverEl.querySelector(".popover-more").hidden = others.length === 0;
-  popoverEl.querySelector(".popover-more-label").textContent = `More by ${album.artist}`;
+  popoverEl.querySelector(".popover-more-label").textContent = `More by ${bandOf(album)}`;
   popoverEl.querySelector(".popover-more-covers").replaceChildren(...others.map((other) => {
     const btn = document.createElement("button");
     btn.type = "button";
@@ -219,6 +291,12 @@ function fillPopover(album) {
   if (previous) {
     backBtn.title = `Back to ${previous.title}`;
     backBtn.setAttribute("aria-label", backBtn.title);
+  }
+  for (const [way, card] of Object.entries(neighbours())) {
+    const btn = stepBtns[way];
+    btn.disabled = !card;
+    btn.title = card ? `${way === "next" ? "Next" : "Previous"}: ${cardAlbums.get(card).title}` : "";
+    btn.setAttribute("aria-label", btn.title || (way === "next" ? "No next album" : "No previous album"));
   }
   popoverEl.scrollTop = 0;
 }
@@ -240,9 +318,13 @@ function closeAlbum() {
   if (popoverEl.matches(":popover-open")) popoverEl.hidePopover();
 }
 
-popoverEl.addEventListener("toggle", (e) => { if (e.newState === "closed") popoverCard = null; });
+popoverEl.addEventListener("toggle", (e) => { if (e.newState === "closed") setPopoverCard(null); });
 // It would be left behind when its card moves.
-document.querySelector(".timeline-scroll").addEventListener("scroll", closeAlbum, { passive: true });
+scrollerEl.addEventListener("scroll", () => {
+  if (placedAt && placedAt[0] === scrollerEl.scrollLeft && placedAt[1] === scrollerEl.scrollTop) return;
+  placedAt = null;
+  closeAlbum();
+}, { passive: true });
 addEventListener("resize", closeAlbum);
 
 const timelineEl = document.getElementById("timeline");
