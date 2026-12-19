@@ -1,0 +1,1522 @@
+{
+ "7th Moon": {
+  "genres": [
+   "doom",
+   "gothic"
+  ],
+  "labels": [
+   "doom metal [musicbrainz]",
+   "gothic [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/5427d6a7-f264-4fb1-9dbc-3c31ecab69ac"
+  ]
+ },
+ "After Forever": {
+  "genres": [
+   "symphonic",
+   "gothic"
+  ],
+  "labels": [
+   "Symphonic metal [wikipedia]",
+   "gothic metal [wikipedia]",
+   "progressive metal [wikipedia]",
+   "symphonic metal [musicbrainz]",
+   "gothic metal [musicbrainz]",
+   "power metal [musicbrainz]",
+   "progressive metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/After_Forever",
+   "https://musicbrainz.org/artist/6b966946-5274-4e3d-aabb-7563814d805f"
+  ]
+ },
+ "Alunah": {
+  "genres": [
+   "doom"
+  ],
+  "labels": [
+   "doom metal [musicbrainz]",
+   "psychedelic [musicbrainz]",
+   "metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/cc1333db-67f2-481e-bcaa-042095501f4f"
+  ]
+ },
+ "Amorphis": {
+  "genres": [
+   "doom",
+   "symphonic",
+   "melodic"
+  ],
+  "labels": [
+   "Progressive metal [wikipedia]",
+   "melodic death metal [wikipedia]",
+   "folk metal [wikipedia]",
+   "death-doom (early) [wikipedia]",
+   "progressive metal [musicbrainz]",
+   "melodic death metal [musicbrainz]",
+   "death metal [musicbrainz]",
+   "folk metal [musicbrainz]",
+   "death-doom metal [musicbrainz]",
+   "metal [musicbrainz]",
+   "symphonic metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amorphis",
+   "https://musicbrainz.org/artist/efaefde1-e09b-4d49-9d8e-b1304d2ece8d"
+  ]
+ },
+ "Anathema": {
+  "genres": [
+   "gothic",
+   "doom"
+  ],
+  "labels": [
+   "Progressive rock [wikipedia]",
+   "alternative rock [wikipedia]",
+   "gothic metal (early) [wikipedia]",
+   "death-doom (early) [wikipedia]",
+   "progressive rock [musicbrainz]",
+   "alternative rock [musicbrainz]",
+   "doom metal [musicbrainz]",
+   "metal [musicbrainz]",
+   "death-doom metal [musicbrainz]",
+   "gothic rock [musicbrainz]",
+   "progressive metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anathema_(band)",
+   "https://musicbrainz.org/artist/20aa23e3-3532-42ca-acf6-e8c2e9df2688"
+  ]
+ },
+ "Angellore": {
+  "genres": [
+   "doom",
+   "gothic"
+  ],
+  "labels": [
+   "Death/doom [wikipedia]",
+   "gothic metal [wikipedia]",
+   "doom metal [wikipedia]",
+   "doom metal [musicbrainz]",
+   "gothic metal [musicbrainz]",
+   "post-metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Angellore",
+   "https://musicbrainz.org/artist/a21dc2f1-cd96-4156-9d18-e2b9727fa8bd"
+  ]
+ },
+ "Angizia": {
+  "genres": [
+   "black",
+   "gothic",
+   "symphonic"
+  ],
+  "labels": [
+   "Avant-garde metal [wikipedia]",
+   "Dark Cabaret [wikipedia]",
+   "folk metal [wikipedia]",
+   "black metal [wikipedia]",
+   "gothic metal [wikipedia]",
+   "symphonic metal [wikipedia]",
+   "classical music [wikipedia]",
+   "avant-garde [musicbrainz]",
+   "black metal [musicbrainz]",
+   "progressive rock [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Angizia",
+   "https://musicbrainz.org/artist/0059d7c5-2cf4-4555-9ae4-7d0a12681213"
+  ]
+ },
+ "AnsoticcA": {
+  "genres": [
+   "symphonic",
+   "gothic"
+  ],
+  "labels": [
+   "Symphonic metal [web]",
+   "gothic metal [web]"
+  ],
+  "sources": [
+   "https://www.metalmusicarchives.com/album/ansoticca/rise",
+   "https://metal-temple.com/?p=12628"
+  ]
+ },
+ "As Divine Grace": {
+  "genres": [
+   "doom"
+  ],
+  "labels": [
+   "death metal [musicbrainz]",
+   "doom metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/56c31b87-1b00-4a0f-8c6a-c44da0effe5c"
+  ]
+ },
+ "Atrox": {
+  "genres": [
+   "gothic"
+  ],
+  "labels": [
+   "Avant-garde metal [wikipedia]",
+   "Progressive metal [wikipedia]",
+   "Gothic metal [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atrox",
+   "https://musicbrainz.org/artist/dba97b14-99fc-4810-b5c6-9ebdf44b97f4"
+  ]
+ },
+ "Autumn Tears": {
+  "genres": [
+   "darkwave"
+  ],
+  "labels": [
+   "Dark wave [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Autumn_Tears",
+   "https://musicbrainz.org/artist/05448326-1439-4033-9cb7-8b2af073dab5"
+  ]
+ },
+ "Ava Inferi": {
+  "genres": [
+   "gothic",
+   "doom"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "doom metal [wikipedia]",
+   "gothic metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ava_Inferi",
+   "https://musicbrainz.org/artist/23e9f379-988b-453b-8aa9-77a1d600a84f"
+  ]
+ },
+ "Avatarium": {
+  "genres": [
+   "doom"
+  ],
+  "labels": [
+   "Doom metal [wikipedia]",
+   "progressive rock [wikipedia]",
+   "occult rock [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avatarium"
+  ]
+ },
+ "Blackthorn": {
+  "genres": [
+   "symphonic",
+   "black"
+  ],
+  "labels": [
+   "Symphonic black metal [wikipedia]",
+   "extreme metal [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Blackthorn_(Russian_band)"
+  ]
+ },
+ "Candlemass": {
+  "genres": [
+   "doom"
+  ],
+  "labels": [
+   "Epic doom metal [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Candlemass_(band)"
+  ]
+ },
+ "Chalice": {
+  "genres": [
+   "gothic",
+   "doom"
+  ],
+  "labels": [
+   "Gothic-doom metal [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chalice_(band)",
+   "https://musicbrainz.org/artist/d52e5a6c-43da-4e64-a1c6-56f9bbc7266c"
+  ]
+ },
+ "Cocteau Twins": {
+  "genres": [
+   "darkwave",
+   "gothic"
+  ],
+  "labels": [
+   "Dream pop [wikipedia]",
+   "ethereal wave [wikipedia]",
+   "gothic rock [wikipedia]",
+   "post-punk [wikipedia]",
+   "dream pop [musicbrainz]",
+   "ethereal wave [musicbrainz]",
+   "shoegaze [musicbrainz]",
+   "post-punk [musicbrainz]",
+   "gothic rock [musicbrainz]",
+   "ambient techno [musicbrainz]",
+   "dark wave [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cocteau_Twins",
+   "https://musicbrainz.org/artist/000fc734-b7e1-4a01-92d1-f544261b43f5"
+  ]
+ },
+ "Dead Can Dance": {
+  "genres": [
+   "darkwave",
+   "gothic"
+  ],
+  "labels": [
+   "Neoclassical darkwave [wikipedia]",
+   "world [wikipedia]",
+   "ambient [wikipedia]",
+   "art pop [wikipedia]",
+   "gothic&nbsp;rock (early) [wikipedia]",
+   "post-punk (early) [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dead_Can_Dance"
+  ]
+ },
+ "Colosseum": {
+  "genres": [
+   "doom"
+  ],
+  "labels": [
+   "Funeral doom metal [web]"
+  ],
+  "sources": [
+   "https://metalmusicarchives.com/artist/colosseum",
+   "https://metalreviews.com/reviews/album/4101"
+  ]
+ },
+ "Dark Lunacy": {
+  "genres": [
+   "symphonic",
+   "melodic"
+  ],
+  "labels": [
+   "Melodic death metal [wikipedia]",
+   "symphonic metal [wikipedia]",
+   "death metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dark_Lunacy",
+   "https://musicbrainz.org/artist/5bb9b216-d852-44e9-8fb3-cfdcc6d6df83"
+  ]
+ },
+ "Darkher": {
+  "genres": [
+   "doom",
+   "darkwave",
+   "gothic"
+  ],
+  "labels": [
+   "doom metal [musicbrainz]",
+   "post-metal [musicbrainz]",
+   "dark folk [musicbrainz]",
+   "doomgaze [musicbrainz]",
+   "ethereal wave [musicbrainz]",
+   "gothic rock [musicbrainz]",
+   "post-rock [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/b7019aaf-cfb7-4b6a-9747-a6c8f0b66ada"
+  ]
+ },
+ "Darkwell": {
+  "genres": [
+   "gothic"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "gothic metal [musicbrainz]",
+   "metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Darkwell",
+   "https://musicbrainz.org/artist/b574006b-dcfe-48e0-bae5-15e3b3645121"
+  ]
+ },
+ "Dawn of Solace": {
+  "genres": [
+   "doom",
+   "gothic",
+   "melodic"
+  ],
+  "labels": [
+   "Death-doom [wikipedia]",
+   "gothic metal [wikipedia]",
+   "doom metal [wikipedia]",
+   "melodic death metal [wikipedia]",
+   "melodic death metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dawn_of_Solace",
+   "https://musicbrainz.org/artist/59a86277-44a0-4e69-b784-77b93f35c1fe"
+  ]
+ },
+ "Decoryah": {
+  "genres": [
+   "darkwave",
+   "gothic"
+  ],
+  "labels": [],
+  "sources": [
+   "https://musicbrainz.org/artist/c49f3b40-5b4c-4939-a78b-5fd70317212f"
+  ],
+  "note": "Set by hand (user choice); the sources name none of the five genres."
+ },
+ "Devil Doll": {
+  "genres": [
+   "gothic"
+  ],
+  "labels": [
+   "Progressive rockcite web [wikipedia]",
+   "art rock [musicbrainz]",
+   "progressive rock [musicbrainz]",
+   "symphonic rock [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Devil_Doll_(Slovenian_band)",
+   "https://musicbrainz.org/artist/0ef96570-858b-4d14-a3a6-6a01ce28b0eb"
+  ],
+  "note": "Set by hand (user choice); the sources name none of the five genres."
+ },
+ "Diablo Swing Orchestra": {
+  "genres": [
+   "symphonic"
+  ],
+  "labels": [
+   "Avant-garde metal [wikipedia]",
+   "swing [wikipedia]",
+   "progressive metal [wikipedia]",
+   "symphonic metal [wikipedia]",
+   "avant-garde metal [musicbrainz]",
+   "progressive metal [musicbrainz]",
+   "metal [musicbrainz]",
+   "jazz [musicbrainz]",
+   "symphonic metal [musicbrainz]",
+   "avant-garde [musicbrainz]",
+   "heavy metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Diablo_Swing_Orchestra",
+   "https://musicbrainz.org/artist/af723a8a-d3db-46c2-82a3-201dde8fa27f"
+  ]
+ },
+ "Draconian": {
+  "genres": [
+   "gothic",
+   "doom"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "death-doom [wikipedia]",
+   "gothic metal [musicbrainz]",
+   "doom metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Draconian_(band)",
+   "https://musicbrainz.org/artist/54d76201-3b30-4722-978f-2abdd62e88dd"
+  ]
+ },
+ "Elbereth": {
+  "genres": [
+   "doom",
+   "gothic"
+  ],
+  "labels": [
+   "Doom Metal [web]",
+   "death doom metal [web]",
+   "gothic doom metal [web]"
+  ],
+  "sources": [
+   "https://www.spirit-of-metal.com/en/album/...And_Other_Reasons/49457",
+   "https://www.last.fm/music/Elbereth/...And+Other+Reasons"
+  ]
+ },
+ "Elegeion": {
+  "genres": [
+   "doom",
+   "gothic"
+  ],
+  "labels": [
+   "Atmospheric Doom Metal [web]",
+   "Gothic Metal [web]",
+   "gothic doom metal [web]"
+  ],
+  "sources": [
+   "https://www.metalkingdom.net/review/9731",
+   "https://metalmusicarchives.com/album/elegeion/through-the-eyes-of-regret",
+   "https://doomed-nation.com/?p=80200"
+  ]
+ },
+ "Elnordia": {
+  "genres": [
+   "doom"
+  ],
+  "labels": [
+   "doom/death metal [web]"
+  ],
+  "sources": [
+   "https://www.spirit-of-metal.com/es/biography/Elnordia/8182"
+  ]
+ },
+ "Epica": {
+  "genres": [
+   "symphonic",
+   "gothic"
+  ],
+  "labels": [
+   "Symphonic metal [wikipedia]",
+   "symphonic metal [musicbrainz]",
+   "metal [musicbrainz]",
+   "power metal [musicbrainz]",
+   "gothic metal [musicbrainz]",
+   "progressive metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Epica_(band)",
+   "https://musicbrainz.org/artist/21985b14-1b0d-44fe-b357-310b29bba510"
+  ]
+ },
+ "Estatic Fear": {
+  "genres": [
+   "doom",
+   "symphonic",
+   "gothic",
+   "black"
+  ],
+  "labels": [
+   "Doom Metal [web]",
+   "Symphonic metal [web]",
+   "symphonic doom metal [web]",
+   "gothic black metal [web]"
+  ],
+  "sources": [
+   "https://metalmusicarchives.com/artist/estatic-fear",
+   "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Estatic_Fear"
+  ]
+ },
+ "Flowing Tears & Withered Flowers": {
+  "genres": [
+   "gothic"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flowing_Tears",
+   "https://musicbrainz.org/artist/2150a9c4-92cc-45c6-a283-1aa149b6ce43"
+  ]
+ },
+ "Flowing Tears": {
+  "genres": [
+   "gothic"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "gothic metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flowing_Tears",
+   "https://musicbrainz.org/artist/d8c220a3-d9e9-4d8b-96c9-e0f58aa93310"
+  ]
+ },
+ "Forest Stream": {
+  "genres": [
+   "symphonic",
+   "black",
+   "doom",
+   "gothic"
+  ],
+  "labels": [
+   "Symphonic black metal  Doom metal  Gothic metal [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Forest_Stream",
+   "https://musicbrainz.org/artist/12b8f642-1f91-4149-aa97-43c8d2023ec6"
+  ]
+ },
+ "Funeral": {
+  "genres": [
+   "doom",
+   "gothic"
+  ],
+  "labels": [
+   "Funeral doom [wikipedia]",
+   "death/doom metal [wikipedia]",
+   "gothic metal [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Funeral_(band)"
+  ]
+ },
+ "Haggard": {
+  "genres": [
+   "symphonic"
+  ],
+  "labels": [
+   "Symphonic metal [wikipedia]",
+   "death metal (early) [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haggard_(band)"
+  ]
+ },
+ "Hyubris": {
+  "genres": [
+   "symphonic"
+  ],
+  "labels": [
+   "Folk Metal [wikipedia]",
+   "Celtic Metal [wikipedia]",
+   "Heavy Metal [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hyubris",
+   "https://musicbrainz.org/artist/1d0b4b04-f57c-407e-be65-7790815be8a3"
+  ],
+  "note": "Set by hand (user choice); the sources name none of the five genres."
+ },
+ "Katatonia": {
+  "genres": [
+   "doom",
+   "gothic"
+  ],
+  "labels": [
+   "Progressive rock [wikipedia]",
+   "progressive metal [wikipedia]",
+   "doom metal [wikipedia]",
+   "gothic metal [wikipedia]",
+   "black-doom (early) [wikipedia]",
+   "death-doom (early) [wikipedia]",
+   "doom metal [musicbrainz]",
+   "gothic metal [musicbrainz]",
+   "alternative metal [musicbrainz]",
+   "progressive metal [musicbrainz]",
+   "death-doom metal [musicbrainz]",
+   "metal [musicbrainz]",
+   "alternative rock [musicbrainz]",
+   "avant-garde [musicbrainz]",
+   "hard rock [musicbrainz]",
+   "progressive rock [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Katatonia",
+   "https://musicbrainz.org/artist/61ed9c9c-79eb-4e8f-8015-bd599ac0ab49"
+  ]
+ },
+ "Krypteria": {
+  "genres": [
+   "symphonic",
+   "gothic"
+  ],
+  "labels": [
+   "Symphonic metal [wikipedia]",
+   "gothic metal [wikipedia]",
+   "power metal [wikipedia]",
+   "dark rock [wikipedia]",
+   "gothic metal [musicbrainz]",
+   "power metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Krypteria",
+   "https://musicbrainz.org/artist/66882a33-8419-4e20-b0d5-0b3fd33eb626"
+  ]
+ },
+ "Lacuna Coil": {
+  "genres": [
+   "gothic"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "alternative metal [wikipedia]",
+   "gothic metal [musicbrainz]",
+   "alternative metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lacuna_Coil",
+   "https://musicbrainz.org/artist/6fea1339-260c-40fe-bb7a-ace5c8438955"
+  ]
+ },
+ "Leaves' Eyes": {
+  "genres": [
+   "symphonic",
+   "gothic"
+  ],
+  "labels": [
+   "Symphonic metal [wikipedia]",
+   "gothic metal [wikipedia]",
+   "symphonic metal [musicbrainz]",
+   "gothic metal [musicbrainz]",
+   "metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leaves'_Eyes",
+   "https://musicbrainz.org/artist/9b707faa-500f-4ea8-a433-40e0b328a57d"
+  ]
+ },
+ "Left Hand Solution": {
+  "genres": [
+   "doom"
+  ],
+  "labels": [
+   "Doom Metal [web]"
+  ],
+  "sources": [
+   "https://metalmusicarchives.com/album/left-hand-solution/fevered"
+  ]
+ },
+ "Lethian Dreams": {
+  "genres": [
+   "doom"
+  ],
+  "labels": [
+   "Doom metal [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lethian_Dreams"
+  ]
+ },
+ "Light Field Reverie": {
+  "genres": [
+   "gothic",
+   "doom",
+   "darkwave"
+  ],
+  "labels": [
+   "gothic and doom metal [web]",
+   "darkwave [web]"
+  ],
+  "sources": [
+   "https://avantgardemusic.bandcamp.com/album/another-world",
+   "https://avenoctum.com/2020/11/26/light-field-reverie-another-world-avantgarde-music/"
+  ]
+ },
+ "Little Dead Bertha": {
+  "genres": [
+   "gothic",
+   "doom",
+   "symphonic",
+   "black",
+   "melodic"
+  ],
+  "labels": [
+   "Melodic Death/Gothic/Doom Metal [web]",
+   "Symphonic Melodic Death/Black Metal (later) [web]"
+  ],
+  "sources": [
+   "https://themetallist.com/en/bands/little-dead-bertha/",
+   "https://www.spirit-of-metal.com/pl/biography/Little_Dead_Bertha/5436"
+  ]
+ },
+ "Love Spirals Downwards": {
+  "genres": [
+   "darkwave"
+  ],
+  "labels": [
+   "Dream pop [wikipedia]",
+   "dark wave [wikipedia]",
+   "ethereal wave [wikipedia]",
+   "drum and bass [wikipedia]",
+   "electronica [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Love_Spirals_Downwards"
+  ]
+ },
+ "Lycia": {
+  "genres": [
+   "darkwave",
+   "gothic"
+  ],
+  "labels": [
+   "Darkwave [wikipedia]",
+   "ethereal wave [wikipedia]",
+   "gothic rock [wikipedia]",
+   "dream pop [wikipedia]",
+   "shoegaze [wikipedia]",
+   "dark wave [musicbrainz]",
+   "dream pop [musicbrainz]",
+   "ethereal wave [musicbrainz]",
+   "gothic rock [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lycia_(band)",
+   "https://musicbrainz.org/artist/861416e4-dc50-4cd8-af33-76a09067e821"
+  ]
+ },
+ "Madder Mortem": {
+  "genres": [
+   "doom",
+   "gothic"
+  ],
+  "labels": [
+   "Progressive metal [wikipedia]",
+   "avant-garde metal [wikipedia]",
+   "alternative metal [wikipedia]",
+   "doom metal [wikipedia]",
+   "gothic metal [wikipedia]",
+   "progressive metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Madder_Mortem",
+   "https://musicbrainz.org/artist/ae5ddd45-ddc1-490d-8618-a97aba1ce625"
+  ]
+ },
+ "Midnattsol": {
+  "genres": [
+   "gothic",
+   "symphonic"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "folk metal [wikipedia]",
+   "symphonic metal [wikipedia]",
+   "folk metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Midnattsol",
+   "https://musicbrainz.org/artist/9539f36d-a5d4-4004-8c07-cb785e1d5e23"
+  ]
+ },
+ "Molllust": {
+  "genres": [
+   "symphonic"
+  ],
+  "labels": [
+   "symphonic metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/e818d23d-54a5-4b3b-93f6-41285c0365e6"
+  ]
+ },
+ "Moonspell": {
+  "genres": [
+   "gothic",
+   "doom",
+   "black",
+   "melodic"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "doom metal [wikipedia]",
+   "melodic death metal [wikipedia]",
+   "black metal (early) [wikipedia]",
+   "gothic metal [musicbrainz]",
+   "black metal [musicbrainz]",
+   "metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moonspell",
+   "https://musicbrainz.org/artist/386b19c6-a3d2-414a-bef2-c178572b1cbe"
+  ]
+ },
+ "Mount Salem": {
+  "genres": [
+   "doom"
+  ],
+  "labels": [
+   "metal [musicbrainz]",
+   "psychedelic rock [musicbrainz]",
+   "rock [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/ac63a7b3-ad4e-4f4c-a28f-905e38550538"
+  ]
+ },
+ "My Dying Bride": {
+  "genres": [
+   "doom",
+   "gothic"
+  ],
+  "labels": [
+   "Doom metal [wikipedia]",
+   "gothic metal [wikipedia]",
+   "death-doom [wikipedia]",
+   "doom metal [musicbrainz]",
+   "death-doom metal [musicbrainz]",
+   "gothic metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/My_Dying_Bride",
+   "https://musicbrainz.org/artist/2f04ad1f-9f97-41d0-a09c-59c40dfe9cd1"
+  ]
+ },
+ "Myrkur": {
+  "genres": [
+   "black",
+   "gothic",
+   "doom",
+   "symphonic"
+  ],
+  "labels": [
+   "Folk rock [wikipedia]",
+   "black metal [wikipedia]",
+   "blackgaze [wikipedia]",
+   "gothic metal [wikipedia]",
+   "atmospheric black metal [musicbrainz]",
+   "black metal [musicbrainz]",
+   "neofolk [musicbrainz]",
+   "dark folk [musicbrainz]",
+   "folk [musicbrainz]",
+   "metal [musicbrainz]",
+   "blackgaze [musicbrainz]",
+   "contemporary folk [musicbrainz]",
+   "doomgaze [musicbrainz]",
+   "folk rock [musicbrainz]",
+   "heavy metal [musicbrainz]",
+   "pop [musicbrainz]",
+   "rock [musicbrainz]",
+   "symphonic black metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Myrkur",
+   "https://musicbrainz.org/artist/66d4b54b-77f1-4310-a45c-60972fb47ecc"
+  ]
+ },
+ "Nightsky Bequest": {
+  "genres": [
+   "gothic"
+  ],
+  "labels": [
+   "gothic metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/be21272f-94f7-4910-b118-1102cf40d88f"
+  ]
+ },
+ "Novembre": {
+  "genres": [
+   "gothic",
+   "doom"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "progressive metal [wikipedia]",
+   "death-doom [wikipedia]",
+   "doom metal [musicbrainz]",
+   "gothic metal [musicbrainz]",
+   "progressive metal [musicbrainz]",
+   "death metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Novembre_(band)",
+   "https://musicbrainz.org/artist/dcbb8de7-6574-4c14-a7c0-d2f6a1670fc9"
+  ]
+ },
+ "October Tide": {
+  "genres": [
+   "doom",
+   "melodic"
+  ],
+  "labels": [
+   "Death-doom [wikipedia]",
+   "melodic death metal [wikipedia]",
+   "death-doom metal [musicbrainz]",
+   "death metal [musicbrainz]",
+   "doom metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/October_Tide",
+   "https://musicbrainz.org/artist/b4a29d12-b9e5-4b78-9639-f12a94e74a37"
+  ]
+ },
+ "On Thorns I Lay": {
+  "genres": [
+   "doom",
+   "gothic"
+  ],
+  "labels": [
+   "Death-doom [wikipedia]",
+   "gothic metal [wikipedia]",
+   "gothic metal [musicbrainz]",
+   "doom metal [musicbrainz]",
+   "death metal [musicbrainz]",
+   "death-doom metal [musicbrainz]",
+   "metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/On_Thorns_I_Lay",
+   "https://musicbrainz.org/artist/68dd5e82-878d-4f2b-9046-531c751862a9"
+  ]
+ },
+ "Opia": {
+  "genres": [
+   "doom",
+   "gothic"
+  ],
+  "labels": [
+   "Doom Metal [web]",
+   "Gothic Metal [web]"
+  ],
+  "sources": [
+   "https://napalmrecords.com/english/opia-i-welcome-thee-eternal-sleep-cd.html",
+   "https://www.metalkingdom.net/album/opia-i-welcome-thee-eternal-sleep-184891"
+  ]
+ },
+ "Paradise Lost": {
+  "genres": [
+   "gothic",
+   "doom"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "death-doom [wikipedia]",
+   "doom metal [wikipedia]",
+   "gothic metal [musicbrainz]",
+   "doom metal [musicbrainz]",
+   "death-doom metal [musicbrainz]",
+   "metal [musicbrainz]",
+   "death metal [musicbrainz]",
+   "gothic rock [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paradise_Lost_(band)",
+   "https://musicbrainz.org/artist/10bf95b6-30e3-44f1-817f-45762cdc0de0"
+  ]
+ },
+ "Pensées Nocturnes": {
+  "genres": [
+   "black"
+  ],
+  "labels": [
+   "avant-garde metal [musicbrainz]",
+   "black metal [musicbrainz]",
+   "atmospheric black metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/f9477c95-82c2-47e7-a469-7c326618f41e"
+  ]
+ },
+ "Rain Fell Within": {
+  "genres": [
+   "symphonic",
+   "gothic"
+  ],
+  "labels": [
+   "Symphonic Metal [web]",
+   "Atmospheric Metal [web]",
+   "gothic atmospheric metal [web]"
+  ],
+  "sources": [
+   "https://metalmusicarchives.com/album/rain-fell-within/believe",
+   "https://www.metalkingdom.net/album/rain-fell-within-believe-12739",
+   "https://metalcrypt.com/pages/review.php?revid=807"
+  ]
+ },
+ "Remina": {
+  "genres": [
+   "gothic",
+   "doom"
+  ],
+  "labels": [
+   "gothic/doom metal [web]"
+  ],
+  "sources": [
+   "https://doomed-nation.com/?p=32284"
+  ]
+ },
+ "Sanguine Glacialis": {
+  "genres": [
+   "symphonic"
+  ],
+  "labels": [
+   "symphonic metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/855818bf-9416-4038-a497-0877edf5d7bf"
+  ]
+ },
+ "Saturnus": {
+  "genres": [
+   "doom",
+   "gothic"
+  ],
+  "labels": [
+   "Death-doom [wikipedia]",
+   "gothic metal [wikipedia]",
+   "doom metal [wikipedia]",
+   "death metal (early) [wikipedia]",
+   "doom metal [musicbrainz]",
+   "death-doom metal [musicbrainz]",
+   "metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saturnus_(band)",
+   "https://musicbrainz.org/artist/b1453649-6ff6-44bf-a71c-9e6062298c7e"
+  ]
+ },
+ "Savn": {
+  "genres": [
+   "symphonic"
+  ],
+  "labels": [
+   "Folk Metal [web]"
+  ],
+  "sources": [
+   "https://www.spirit-of-metal.com/en/band/Savn",
+   "https://www.MetalMusicArchives.com/artist/savn"
+  ],
+  "note": "Set by hand (user choice); the sources name none of the five genres."
+ },
+ "Shape of Despair": {
+  "genres": [
+   "doom"
+  ],
+  "labels": [
+   "Funeral doom metal [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shape_of_Despair"
+  ]
+ },
+ "Sigh": {
+  "genres": [
+   "black",
+   "symphonic"
+  ],
+  "labels": [
+   "Black metal [wikipedia]",
+   "avant-garde metal [wikipedia]",
+   "black metal [musicbrainz]",
+   "avant-garde metal [musicbrainz]",
+   "symphonic black metal [musicbrainz]",
+   "avant-garde [musicbrainz]",
+   "experimental [musicbrainz]",
+   "progressive metal [musicbrainz]",
+   "symphonic metal [musicbrainz]",
+   "black 'n' roll [musicbrainz]",
+   "progressive [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sigh_(band)",
+   "https://musicbrainz.org/artist/844bc028-d3c5-4656-a874-57232df54630"
+  ]
+ },
+ "Silentium": {
+  "genres": [
+   "gothic",
+   "doom"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "gothic metal [musicbrainz]",
+   "doom metal [musicbrainz]",
+   "metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Silentium",
+   "https://musicbrainz.org/artist/c1dcd1a2-785e-4277-9816-c514cbcfa2c5"
+  ]
+ },
+ "Sinistro": {
+  "genres": [
+   "doom"
+  ],
+  "labels": [
+   "atmospheric sludge metal [musicbrainz]",
+   "doom metal [musicbrainz]",
+   "metal [musicbrainz]",
+   "post-metal [musicbrainz]",
+   "post-rock [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/4637a142-d84d-4123-9bab-19f5cb34604b"
+  ]
+ },
+ "Sirenia": {
+  "genres": [
+   "gothic",
+   "symphonic"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "symphonic metal [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sirenia_(band)"
+  ]
+ },
+ "Suldusk": {
+  "genres": [
+   "black"
+  ],
+  "labels": [
+   "Neofolk [wikipedia]",
+   "black metal [wikipedia]",
+   "blackgaze [wikipedia]",
+   "dark folk [musicbrainz]",
+   "neofolk [musicbrainz]",
+   "blackgaze [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suldusk",
+   "https://musicbrainz.org/artist/a157f12a-c593-48a0-8295-58bb31069ec7"
+  ]
+ },
+ "Swallow the Sun": {
+  "genres": [
+   "doom",
+   "melodic"
+  ],
+  "labels": [
+   "Death-doom [wikipedia]",
+   "melodic death metal [wikipedia]",
+   "doom metal [musicbrainz]",
+   "death-doom metal [musicbrainz]",
+   "metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Swallow_the_Sun",
+   "https://musicbrainz.org/artist/0f6df3f2-01f5-4d9a-a047-a76c907d7b66"
+  ]
+ },
+ "The 3rd and the Mortal": {
+  "genres": [
+   "doom",
+   "gothic"
+  ],
+  "labels": [
+   "Experimental rock [wikipedia]",
+   "doom metal [wikipedia]",
+   "doom metal [musicbrainz]",
+   "metal [musicbrainz]",
+   "gothic metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Third_and_the_Mortal",
+   "https://musicbrainz.org/artist/f6cb994c-0e70-422a-a172-23d8f1eb0cb4"
+  ]
+ },
+ "The Agonist": {
+  "genres": [
+   "melodic"
+  ],
+  "labels": [
+   "Melodic death metal [wikipedia]",
+   "metalcore [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Agonist"
+  ]
+ },
+ "The Doomsday Kingdom": {
+  "genres": [
+   "doom"
+  ],
+  "labels": [
+   "Traditional Doom Metal [web]"
+  ],
+  "sources": [
+   "https://www.metalbite.com/album/57750/the-doomsday-kingdom-the-doomsday-kingdom",
+   "https://www.sputnikmusic.com/review/74233/The-Doomsday-Kingdom-The-Doomsday-Kingdom"
+  ]
+ },
+ "The Gathering": {
+  "genres": [
+   "gothic",
+   "doom"
+  ],
+  "labels": [
+   "Electronic rock [wikipedia]",
+   "progressive rock [wikipedia]",
+   "alternative rock [wikipedia]",
+   "trip hop [wikipedia]",
+   "shoegaze [wikipedia]",
+   "gothic metal (early) [wikipedia]",
+   "death-doom (early) [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Gathering_(band)"
+  ]
+ },
+ "The Sins of Thy Beloved": {
+  "genres": [
+   "gothic",
+   "doom",
+   "symphonic"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "Death-doom [wikipedia]",
+   "Symphonic metal [wikipedia]",
+   "gothic metal [musicbrainz]",
+   "doom metal [musicbrainz]",
+   "death metal [musicbrainz]",
+   "death-doom metal [musicbrainz]",
+   "metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Sins_of_Thy_Beloved",
+   "https://musicbrainz.org/artist/ffb0c195-4aeb-4d33-8936-8aaf78e171ad"
+  ]
+ },
+ "Theatre of Tragedy": {
+  "genres": [
+   "gothic",
+   "doom"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "death-doom [wikipedia]",
+   "industrial rock [wikipedia]",
+   "electropop [wikipedia]",
+   "gothic metal [musicbrainz]",
+   "doom metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Theatre_of_Tragedy",
+   "https://musicbrainz.org/artist/1b6ce503-df5f-45d5-86cf-54740c30042f"
+  ]
+ },
+ "Therion": {
+  "genres": [
+   "symphonic"
+  ],
+  "labels": [
+   "Symphonic metal [wikipedia]",
+   "death metal (early) [wikipedia]",
+   "symphonic metal [musicbrainz]",
+   "death metal [musicbrainz]",
+   "metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Therion_(band)",
+   "https://musicbrainz.org/artist/c6b0db5a-d750-4ed8-9caa-ddcfb75dcb0a"
+  ]
+ },
+ "Thorns of the Carrion": {
+  "genres": [
+   "gothic"
+  ],
+  "labels": [
+   "death metal [musicbrainz]",
+   "gothic [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/4fc1b547-b509-4898-a047-65f87a70ba50"
+  ]
+ },
+ "Tiamat": {
+  "genres": [
+   "gothic",
+   "doom",
+   "black"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "gothic rock [wikipedia]",
+   "death-doom (early) [wikipedia]",
+   "black metal (early) [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiamat_(band)"
+  ]
+ },
+ "Todesbonden": {
+  "genres": [
+   "doom",
+   "symphonic"
+  ],
+  "labels": [
+   "Doom Metal [web]",
+   "Symphonic Heavy [web]"
+  ],
+  "sources": [
+   "https://metalreviews.com/reviews/album/4504",
+   "https://en.prophecy.de/en/Artists/Todesbonden/Todesbonden-Sleep-Now-Quiet-Forest-CD.html",
+   "https://www.spirit-of-metal.com/en/band/Todesbonden"
+  ]
+ },
+ "Trees of Eternity": {
+  "genres": [
+   "gothic",
+   "doom"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "doom metal [wikipedia]",
+   "gothic metal [musicbrainz]",
+   "doom metal [musicbrainz]",
+   "metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trees_of_Eternity",
+   "https://musicbrainz.org/artist/3ca0faa1-1527-4f23-b2f8-3da54010758d"
+  ]
+ },
+ "Tribunal": {
+  "genres": [
+   "black",
+   "gothic"
+  ],
+  "labels": [
+   "black metal [musicbrainz]",
+   "gothic [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/7150a102-5feb-416a-b8f8-53ef5f052e84"
+  ]
+ },
+ "Tristania": {
+  "genres": [
+   "gothic",
+   "doom",
+   "symphonic"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "death-doom [wikipedia]",
+   "symphonic metal [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tristania_(band)"
+  ]
+ },
+ "Unshine": {
+  "genres": [
+   "gothic",
+   "symphonic"
+  ],
+  "labels": [
+   "Gothic metal [wikipedia]",
+   "symphonic metal [wikipedia]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Unshine",
+   "https://musicbrainz.org/artist/af8a2d65-de3d-43d2-809f-0a51fa8b18a3"
+  ]
+ },
+ "Veil of Secrets": {
+  "genres": [
+   "doom",
+   "gothic"
+  ],
+  "labels": [
+   "Doom Metal [web]",
+   "Gothic Metal [web]"
+  ],
+  "sources": [
+   "https://crimerecords.no/releases/2020/veil-of-secrets-dead-poetry",
+   "https://terrarelicta.com/Backup_Folder/index.php/reviews/all-reviews/11196-veil-of-secrets-dead-poetry-2020-review"
+  ]
+ },
+ "Via Mistica": {
+  "genres": [
+   "doom",
+   "gothic"
+  ],
+  "labels": [
+   "doom metal [musicbrainz]",
+   "gothic metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/d58ea14d-5130-4954-a3f6-315f959994ce"
+  ]
+ },
+ "Wine From Tears": {
+  "genres": [
+   "doom",
+   "melodic"
+  ],
+  "labels": [
+   "Melodic death doom metal [web]"
+  ],
+  "sources": [
+   "https://www.sputnikmusic.com/band/Wine+From+Tears",
+   "https://solitude-prod.com/releases/badmoodman-music/wine-from-tears-through-the-eyes-of-a-mad/?sl=en"
+  ]
+ },
+ "Witch Mountain": {
+  "genres": [
+   "doom"
+  ],
+  "labels": [
+   "Doom metal [wikipedia]",
+   "occult rock [wikipedia]",
+   "doom metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Witch_Mountain_(band)",
+   "https://musicbrainz.org/artist/343bf14e-59cf-47d1-a97a-28eb4eef18e4"
+  ]
+ },
+ "Within Temptation": {
+  "genres": [
+   "symphonic",
+   "gothic"
+  ],
+  "labels": [
+   "Symphonic metal [wikipedia]",
+   "alternative metal [wikipedia]",
+   "gothic metal [wikipedia]",
+   "symphonic metal [musicbrainz]",
+   "gothic metal [musicbrainz]",
+   "metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Within_Temptation",
+   "https://musicbrainz.org/artist/eace2373-31c8-4aba-9a5c-7bce22dd140a"
+  ]
+ },
+ "Yearning": {
+  "genres": [
+   "doom",
+   "gothic"
+  ],
+  "labels": [
+   "Doom metal [wikipedia]",
+   "atmospheric metal [wikipedia]",
+   "gothic metal [wikipedia]",
+   "progressive doom metal [wikipedia]",
+   "doom metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yearning_(band)",
+   "https://musicbrainz.org/artist/5ea08d1a-2057-4bf4-a738-816a411bf610"
+  ]
+ },
+ "Hanging Garden": {
+  "genres": [
+   "doom",
+   "gothic",
+   "melodic"
+  ],
+  "labels": [
+   "doom metal, gothic metal [metal archives listing via Metal Kingdom]",
+   "melodic death/doom [web]"
+  ],
+  "sources": [
+   "https://metalkingdom.net/album/hanging-garden-the-garden-162607",
+   "https://shop.season-of-mist.com/hanging-garden-the-garden-cd"
+  ]
+ },
+ "Slumber": {
+  "genres": [
+   "doom",
+   "symphonic",
+   "melodic"
+  ],
+  "labels": [
+   "death doom, melodic death doom with symphonic elements [web]"
+  ],
+  "sources": [
+   "https://metal.academy/releases/9932",
+   "https://metalreviews.com/reviews/album/fallout"
+  ]
+ }
+}

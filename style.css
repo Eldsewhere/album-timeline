@@ -1,0 +1,312 @@
+:root {
+  --bg: #121014;
+  --surface: #1d1a20;
+  --line: #5a4f63;
+  --text: #ece6f0;
+  --muted: #9a8fa3;
+  --accent: #b3466a;
+  --year-width: 92px;
+
+  /* One color per genre, shared by the album cards and the filter chips */
+  --c-doom: #6b3a1f;
+  --c-gothic: #4a2a63;
+  --c-black: #3a3e46;
+  --c-symphonic: #1f4170;
+  --c-darkwave: #1d5a5a;
+  --c-melodic: #7a2f3a;
+  --c-other: #55503f;
+}
+
+.genre-doom { --genre-color: var(--c-doom); }
+.genre-gothic { --genre-color: var(--c-gothic); }
+.genre-black { --genre-color: var(--c-black); }
+.genre-symphonic { --genre-color: var(--c-symphonic); }
+.genre-darkwave { --genre-color: var(--c-darkwave); }
+.genre-melodic { --genre-color: var(--c-melodic); }
+.genre-other { --genre-color: var(--c-other); }
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  /* The page is exactly one window tall; the timeline scrolls inside it,
+     so its horizontal scrollbar stays at the bottom of the window. */
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  min-height: 0;
+}
+
+header {
+  flex: none;
+  padding: 32px 32px 8px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 0.02em;
+}
+
+.subtitle {
+  margin: 4px 0 0;
+  color: var(--muted);
+}
+
+.genre-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.chip {
+  font: inherit;
+  font-size: 0.85rem;
+  text-transform: capitalize;
+  color: var(--text);
+  background: var(--genre-color, var(--surface));
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 6px 14px;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.15s ease, border-color 0.15s ease;
+}
+
+.chip:hover {
+  opacity: 1;
+}
+
+.chip.active {
+  opacity: 1;
+  border-color: var(--text);
+}
+
+.chip[data-genre="all"] {
+  border-color: var(--line);
+}
+
+.chip[data-genre="all"].active {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.timeline-scroll {
+  height: 100%;
+  overflow: auto;
+  padding: 32px 32px 48px;
+}
+
+.timeline {
+  display: flex;
+  position: relative;
+  width: max-content;
+}
+
+/* The horizontal axis line */
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 68px;
+  height: 2px;
+  background: var(--line);
+}
+
+.year {
+  width: var(--year-width);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.year-label {
+  height: 28px;
+  font-size: 0.9rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.tick {
+  width: 2px;
+  height: 14px;
+  background: var(--line);
+  margin-bottom: 20px;
+}
+
+.year.has-albums .year-label {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.year.has-albums .tick {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-top: 6px;
+  margin-bottom: 16px;
+  box-shadow: 0 0 0 4px var(--bg);
+  position: relative;
+}
+
+.year-count {
+  height: 14px;
+  margin-bottom: 10px;
+  font-size: 0.65rem;
+  color: var(--muted);
+}
+
+.albums {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.album {
+  margin: 0;
+  width: calc(var(--year-width) - 12px);
+  background: var(--genre-color, var(--surface));
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+  transition: transform 0.15s ease;
+}
+
+.album:hover { transform: translateY(-3px); }
+
+.album img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: #000;
+}
+
+.cover-placeholder {
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 6px;
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.7);
+  background: repeating-linear-gradient(45deg, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.18) 8px, rgba(0, 0, 0, 0.34) 8px, rgba(0, 0, 0, 0.34) 16px);
+}
+
+.album figcaption {
+  /* Fixed height so every card is the same size, whatever the title length */
+  height: 42px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow: hidden;
+}
+
+.album-title {
+  font-size: 0.68rem;
+  line-height: 1.2;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+
+.view-toggle {
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.view-toggle:hover {
+  border-color: var(--text);
+}
+
+/* Covers only: hide the caption under each cover. */
+.covers-only .album figcaption {
+  display: none;
+}
+
+/* Decades: a vertical divider line between them, with a header showing the decade and its album count */
+.decade {
+  display: flex;
+  flex-direction: column;
+}
+
+.decade + .decade {
+  border-left: 2px dashed var(--line);
+}
+
+.decade-years {
+  display: flex;
+}
+
+.decade-header {
+  height: 28px;
+  padding: 0 12px;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  position: sticky;
+  left: 32px;
+  width: max-content;
+  white-space: nowrap;
+}
+
+.decade-name {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.decade-count {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.view-controls {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+}
+
+/* Artist name under the album title (off by default) */
+.album-artist {
+  display: none;
+  font-size: 0.6rem;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.65);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.show-artist .album-artist {
+  display: block;
+}
+
+.show-artist .album figcaption {
+  height: 58px;
+}
+
+/* The artist button does nothing when captions are hidden */
+.covers-only .artist-toggle {
+  display: none;
+}
