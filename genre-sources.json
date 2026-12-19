@@ -48,7 +48,8 @@
   "genres": [
    "doom",
    "symphonic",
-   "melodic"
+   "melodic",
+   "folk"
   ],
   "labels": [
    "Progressive metal [wikipedia]",
@@ -113,7 +114,9 @@
   "genres": [
    "black",
    "gothic",
-   "symphonic"
+   "symphonic",
+   "avant-garde",
+   "folk"
   ],
   "labels": [
    "Avant-garde metal [wikipedia]",
@@ -160,7 +163,8 @@
  },
  "Atrox": {
   "genres": [
-   "gothic"
+   "gothic",
+   "avant-garde"
   ],
   "labels": [
    "Avant-garde metal [wikipedia]",
@@ -320,7 +324,8 @@
   "genres": [
    "doom",
    "darkwave",
-   "gothic"
+   "gothic",
+   "folk"
   ],
   "labels": [
    "doom metal [musicbrainz]",
@@ -380,7 +385,8 @@
  },
  "Devil Doll": {
   "genres": [
-   "gothic"
+   "gothic",
+   "avant-garde"
   ],
   "labels": [
    "Progressive rockcite web [wikipedia]",
@@ -392,11 +398,12 @@
    "https://en.wikipedia.org/wiki/Devil_Doll_(Slovenian_band)",
    "https://musicbrainz.org/artist/0ef96570-858b-4d14-a3a6-6a01ce28b0eb"
   ],
-  "note": "Set by hand (user choice); the sources name none of the five genres."
+  "note": "Set by hand (user choice); the sources name none of the five genres. Avant-garde also set by hand."
  },
  "Diablo Swing Orchestra": {
   "genres": [
-   "symphonic"
+   "symphonic",
+   "avant-garde"
   ],
   "labels": [
    "Avant-garde metal [wikipedia]",
@@ -578,7 +585,8 @@
  },
  "Hyubris": {
   "genres": [
-   "symphonic"
+   "symphonic",
+   "folk"
   ],
   "labels": [
    "Folk Metal [wikipedia]",
@@ -762,7 +770,8 @@
  "Madder Mortem": {
   "genres": [
    "doom",
-   "gothic"
+   "gothic",
+   "avant-garde"
   ],
   "labels": [
    "Progressive metal [wikipedia]",
@@ -780,7 +789,8 @@
  "Midnattsol": {
   "genres": [
    "gothic",
-   "symphonic"
+   "symphonic",
+   "folk"
   ],
   "labels": [
    "Gothic metal [wikipedia]",
@@ -861,7 +871,8 @@
    "black",
    "gothic",
    "doom",
-   "symphonic"
+   "symphonic",
+   "folk"
   ],
   "labels": [
    "Folk rock [wikipedia]",
@@ -991,7 +1002,8 @@
  },
  "Pensées Nocturnes": {
   "genres": [
-   "black"
+   "black",
+   "avant-garde"
   ],
   "labels": [
    "avant-garde metal [musicbrainz]",
@@ -1032,13 +1044,16 @@
  },
  "Sanguine Glacialis": {
   "genres": [
-   "symphonic"
+   "symphonic",
+   "avant-garde"
   ],
   "labels": [
-   "symphonic metal [musicbrainz]"
+   "symphonic metal [musicbrainz]",
+   "avantgarde metal [metal archives review]"
   ],
   "sources": [
-   "https://musicbrainz.org/artist/855818bf-9416-4038-a497-0877edf5d7bf"
+   "https://musicbrainz.org/artist/855818bf-9416-4038-a497-0877edf5d7bf",
+   "https://www.metal-archives.com/reviews/Sanguine_Glacialis/Dancing_with_a_Hanged_Man/348323/"
   ]
  },
  "Saturnus": {
@@ -1062,7 +1077,8 @@
  },
  "Savn": {
   "genres": [
-   "symphonic"
+   "symphonic",
+   "folk"
   ],
   "labels": [
    "Folk Metal [web]"
@@ -1087,7 +1103,8 @@
  "Sigh": {
   "genres": [
    "black",
-   "symphonic"
+   "symphonic",
+   "avant-garde"
   ],
   "labels": [
    "Black metal [wikipedia]",
@@ -1153,7 +1170,8 @@
  },
  "Suldusk": {
   "genres": [
-   "black"
+   "black",
+   "folk"
   ],
   "labels": [
    "Neofolk [wikipedia]",
