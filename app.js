@@ -141,8 +141,7 @@ GENRES.filter((genre) => ALBUMS.some((album) => genresOf(album).includes(genre))
   .forEach((genre) => filtersEl.appendChild(createChip(genre, genre)));
 
 // View buttons: vertical / horizontal timeline, covers only / covers with names, and artist names under the titles.
-const viewControls = document.createElement("div");
-viewControls.className = "view-controls";
+const viewControls = document.getElementById("view-controls");
 
 // Button icons, one per label: each shows what a press does.
 const ICON_PATHS = {
@@ -198,6 +197,5 @@ viewControls.append(
   createToggle("artist-toggle", "showArtist", "Hide artists", "Show artists", "show-artist"),
   createToggle("covers-toggle", "coversOnly", "Show names", "Covers only", "covers-only")
 );
-filtersEl.appendChild(viewControls);
 
 refresh();

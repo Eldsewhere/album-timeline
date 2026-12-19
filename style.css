@@ -7,7 +7,7 @@
   --accent: #b3466a;
   --year-width: 92px;
 
-  /* One color per genre, shared by the album cards and the filter chips */
+  /* One color per genre, shared by the album cards and the filter chips (a brighter one, below, for the chips' dots) */
   --c-doom: #6b3a1f;
   --c-gothic: #4a2a63;
   --c-black: #3a3e46;
@@ -17,13 +17,13 @@
   --c-other: #55503f;
 }
 
-.genre-doom { --genre-color: var(--c-doom); }
-.genre-gothic { --genre-color: var(--c-gothic); }
-.genre-black { --genre-color: var(--c-black); }
-.genre-symphonic { --genre-color: var(--c-symphonic); }
-.genre-darkwave { --genre-color: var(--c-darkwave); }
-.genre-melodic { --genre-color: var(--c-melodic); }
-.genre-other { --genre-color: var(--c-other); }
+.genre-doom { --genre-color: var(--c-doom); --genre-bright: #c9753f; }
+.genre-gothic { --genre-color: var(--c-gothic); --genre-bright: #a06ad0; }
+.genre-black { --genre-color: var(--c-black); --genre-bright: #8f96a5; }
+.genre-symphonic { --genre-color: var(--c-symphonic); --genre-bright: #4f8de0; }
+.genre-darkwave { --genre-color: var(--c-darkwave); --genre-bright: #35a8a4; }
+.genre-melodic { --genre-color: var(--c-melodic); --genre-bright: #d95a70; }
+.genre-other { --genre-color: var(--c-other); --genre-bright: #ab9f76; }
 
 * { box-sizing: border-box; }
 
@@ -47,17 +47,28 @@ main {
 
 header {
   flex: none;
-  padding: 32px 32px 8px;
+  padding: 20px 32px 16px;
+  border-bottom: 1px solid #2a2530;
+}
+
+.title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
 h1 {
   margin: 0;
-  font-size: 2rem;
-  letter-spacing: 0.02em;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
 }
 
 .subtitle {
-  margin: 4px 0 0;
+  margin: 5px 0 0; /* on the title's baseline */
+  font-size: 0.9rem;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
   color: var(--muted);
 }
 
@@ -68,31 +79,50 @@ h1 {
   margin-top: 16px;
 }
 
+/* Chips: quiet, with a dot in the genre's color; filled with that color when selected */
 .chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   font: inherit;
   font-size: 0.85rem;
   text-transform: capitalize;
-  color: var(--text);
-  background: var(--genre-color, var(--surface));
-  border: 1px solid transparent;
+  color: #c9c0d0;
+  background: var(--surface);
+  border: 1px solid #322c38;
   border-radius: 999px;
-  padding: 6px 14px;
+  padding: 5px 14px 5px 11px;
   cursor: pointer;
-  opacity: 0.7;
-  transition: opacity 0.15s ease, border-color 0.15s ease;
+  transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.chip:not([data-genre="all"])::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--genre-bright);
 }
 
 .chip:hover {
-  opacity: 1;
+  color: var(--text);
+  border-color: var(--line);
+}
+
+.chip:focus-visible,
+.view-toggle:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
 }
 
 .chip.active {
-  opacity: 1;
-  border-color: var(--text);
+  color: #fff;
+  background: var(--genre-color);
+  border-color: var(--genre-bright);
 }
 
 .chip[data-genre="all"] {
-  border-color: var(--line);
+  padding: 5px 14px;
 }
 
 .chip[data-genre="all"].active {
@@ -229,15 +259,17 @@ h1 {
 .view-toggle {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
   font: inherit;
   font-size: 0.85rem;
-  color: var(--text);
+  white-space: nowrap;
+  color: #c9c0d0;
   background: transparent;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: 6px 14px;
+  border: 0;
+  border-radius: 7px;
+  padding: 6px 11px;
   cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease;
 }
 
 .view-toggle svg {
@@ -251,14 +283,9 @@ h1 {
   stroke-linejoin: round;
 }
 
-/* Small screens: icons only */
-@media (max-width: 600px) {
-  .view-toggle { padding: 8px 12px; }
-  .view-label { display: none; }
-}
-
 .view-toggle:hover {
-  border-color: var(--text);
+  color: var(--text);
+  background: #322c38;
 }
 
 /* Covers only: hide the caption under each cover. */
@@ -302,10 +329,15 @@ h1 {
   color: var(--muted);
 }
 
+/* The view buttons, joined in one toolbar at the right of the title */
 .view-controls {
   margin-left: auto;
   display: flex;
-  gap: 8px;
+  gap: 2px;
+  padding: 3px;
+  background: var(--surface);
+  border: 1px solid #322c38;
+  border-radius: 10px;
 }
 
 /* Artist name under the album title (off by default) */
@@ -409,4 +441,22 @@ h1 {
   grid-area: 1 / 3 / span 2;
   flex-flow: row wrap;
   padding-left: 12px;
+}
+
+/* Small screens: icons only, and the years under the title */
+@media (max-width: 720px) {
+  header { padding: 14px 16px 12px; }
+  .title-row { display: grid; grid-template-columns: 1fr auto; gap: 0 12px; }
+  h1 { font-size: 1.3rem; }
+  .subtitle { grid-area: 2 / 1; margin: 2px 0 0; }
+  .view-controls { grid-area: 1 / 2 / span 2; }
+  .view-toggle { padding: 9px 11px; }
+  .view-label { display: none; }
+  .genre-filters { gap: 6px; margin-top: 12px; }
+}
+
+@media (max-width: 360px) {
+  .title-row { column-gap: 8px; }
+  h1 { font-size: 1.15rem; }
+  .view-toggle { padding: 8px; }
 }
