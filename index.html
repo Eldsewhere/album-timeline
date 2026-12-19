@@ -38,6 +38,9 @@
 
   <!-- Opened by clicking an album (app.js fills it) -->
   <div id="album-popover" class="album-popover" popover role="dialog" aria-labelledby="popover-title">
+    <button type="button" class="popover-back" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
     <button type="button" class="popover-close" popovertarget="album-popover" popovertargetaction="hide" aria-label="Close">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
@@ -49,6 +52,10 @@
       <ul class="popover-genres" aria-label="Genres"></ul>
     </div>
     <div class="popover-links"></div>
+    <div class="popover-more" role="group" aria-labelledby="popover-more-label">
+      <p id="popover-more-label" class="popover-more-label"></p>
+      <div class="popover-more-covers"></div>
+    </div>
   </div>
 
   <script src="albums.js"></script>

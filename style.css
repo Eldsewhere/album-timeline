@@ -609,6 +609,8 @@ h1 {
 .popover-links a:hover { background: #3d3545; }
 
 .popover-links a:focus-visible,
+.popover-more-covers button:focus-visible,
+.popover-back:focus-visible,
 .popover-close:focus-visible {
   outline: 2px solid var(--text);
   outline-offset: 1px;
@@ -620,10 +622,64 @@ h1 {
   flex: none;
 }
 
+.popover-more { margin-top: 14px; }
+
+.popover-more-label {
+  margin: 0 0 6px;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.popover-more-covers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.popover-more-covers button {
+  width: 43px;
+  padding: 0;
+  overflow: hidden;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+  opacity: 0.85;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.popover-more-covers button:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+.popover-more-covers img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.popover-more-covers .cover-placeholder {
+  padding: 2px;
+  font-size: 0.4rem;
+}
+
+.popover-back[hidden],
+.popover-more[hidden] {
+  display: none;
+}
+
+.popover-back { left: 20px; }
+
+.popover-close { right: 20px; }
+
+.popover-back,
 .popover-close {
   position: absolute;
   top: 20px;
-  right: 20px;
+  z-index: 1;
   display: flex;
   padding: 6px;
   color: #fff;
@@ -633,8 +689,10 @@ h1 {
   cursor: pointer;
 }
 
+.popover-back:hover,
 .popover-close:hover { background: var(--bg); }
 
+.popover-back svg,
 .popover-close svg {
   width: 16px;
   height: 16px;
@@ -674,6 +732,10 @@ h1 {
   }
   .album-popover::backdrop { background: rgba(0, 0, 0, 0.5); }
   .popover-close { top: 14px; right: 14px; }
+  .popover-back { top: 24px; left: 22px; padding: 8px; }
+  .popover-more { grid-column: 1 / 3; margin-top: 16px; }
+  .popover-more-covers { gap: 8px; }
+  .popover-more-covers button { width: 52px; }
   .popover-title { margin: 0 36px 0 0; }
   .popover-links { grid-column: 1 / 3; gap: 8px; margin-top: 16px; }
   .popover-links a { padding: 11px 10px; font-size: 0.85rem; }

@@ -141,7 +141,9 @@ const SERVICES = [
 ];
 
 const popoverEl = document.getElementById("album-popover");
-let popoverCard = null; // the album card the popover is open for
+const backBtn = popoverEl.querySelector(".popover-back");
+let popoverCard = null; // the album card the popover was opened from
+let popoverTrail = []; // the albums shown since then; the last one is on show
 
 // "March 1996", or the year alone when the month is not known (releases.js).
 function releaseDate(album) {
@@ -151,6 +153,32 @@ function releaseDate(album) {
 }
 
 function openAlbum(album, card) {
+  popoverTrail = [album];
+  fillPopover(album);
+  if (!popoverEl.matches(":popover-open")) popoverEl.showPopover();
+  popoverCard = card;
+  placePopover();
+}
+
+// To another album by the same artist, and back.
+function goToAlbum(album) {
+  popoverTrail.push(album);
+  fillPopover(album);
+  placePopover();
+  backBtn.focus();
+}
+
+backBtn.addEventListener("click", () => {
+  const left = popoverTrail.pop();
+  fillPopover(popoverTrail.at(-1));
+  placePopover();
+  const thumb = [...popoverEl.querySelectorAll(".popover-more-covers button")].find((btn) => btn.title === thumbTitle(left));
+  (backBtn.hidden ? thumb : backBtn)?.focus({ preventScroll: true });
+});
+
+const thumbTitle = (album) => `${album.title} (${album.year})`;
+
+function fillPopover(album) {
   popoverEl.querySelector(".popover-cover").replaceChildren(createCover(album));
   popoverEl.querySelector(".popover-title").textContent = album.title;
   popoverEl.querySelector(".popover-artist").textContent = album.artist;
@@ -172,12 +200,33 @@ function openAlbum(album, card) {
     return link;
   }));
 
-  if (!popoverEl.matches(":popover-open")) popoverEl.showPopover();
-  popoverCard = card;
+  const others = ALBUMS.filter((other) => other.artist === album.artist && other !== album)
+    .sort((a, b) => a.year - b.year);
+  popoverEl.querySelector(".popover-more").hidden = others.length === 0;
+  popoverEl.querySelector(".popover-more-label").textContent = `More by ${album.artist}`;
+  popoverEl.querySelector(".popover-more-covers").replaceChildren(...others.map((other) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.title = thumbTitle(other);
+    btn.setAttribute("aria-label", btn.title);
+    btn.appendChild(createCover(other));
+    btn.addEventListener("click", () => goToAlbum(other));
+    return btn;
+  }));
 
+  const previous = popoverTrail.at(-2);
+  backBtn.hidden = !previous;
+  if (previous) {
+    backBtn.title = `Back to ${previous.title}`;
+    backBtn.setAttribute("aria-label", backBtn.title);
+  }
+  popoverEl.scrollTop = 0;
+}
+
+function placePopover() {
   // Beside the card, on the side with room, within the window (on small screens, style.css makes it a panel at the bottom).
   const gap = 10;
-  const r = card.getBoundingClientRect();
+  const r = popoverCard.getBoundingClientRect();
   const { offsetWidth: w, offsetHeight: h } = popoverEl;
   let left = r.right + gap;
   if (left + w > innerWidth - gap) left = r.left - gap - w;
