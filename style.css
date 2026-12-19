@@ -112,6 +112,44 @@ h1 {
   transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
 }
 
+.chip[hidden],
+.more-genres[hidden] {
+  display: none;
+}
+
+/* The button that unfolds the genre chips that do not fit in one row */
+.more-genres {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: transparent;
+  border: 1px dashed var(--line);
+  border-radius: 999px;
+  padding: 5px 9px 5px 11px;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.more-genres:hover {
+  color: var(--text);
+  border-color: var(--muted);
+}
+
+.more-genres svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.more-genres[aria-expanded="true"] svg { transform: rotate(180deg); }
+
 .chip[data-genre]:not([data-genre="all"])::before {
   content: "";
   width: 9px;
@@ -126,6 +164,7 @@ h1 {
 }
 
 .chip:focus-visible,
+.more-genres:focus-visible,
 .view-toggle:focus-visible {
   outline: 2px solid var(--text);
   outline-offset: 2px;
@@ -512,6 +551,40 @@ h1 {
   color: var(--muted);
 }
 
+.popover-date {
+  margin: 2px 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.popover-genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.popover-genres li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px 3px 7px;
+  font-size: 0.72rem;
+  text-transform: capitalize;
+  background: #2a2530;
+  border-radius: 999px;
+}
+
+.popover-genres li::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--genre-bright);
+}
+
 .popover-links {
   display: grid;
   gap: 6px;
@@ -583,18 +656,26 @@ h1 {
   .filters { gap: 8px 20px; margin-top: 12px; }
   .filter-group { gap: 6px; }
 
-  /* The album popover: along the bottom, the cover beside the text */
-  .album-popover:popover-open {
-    inset: auto 10px 10px;
-    width: auto;
-    display: grid;
-    grid-template-columns: 110px 1fr;
-    grid-template-rows: auto 1fr;
-    column-gap: 14px;
+  /* The album popover: a panel across the bottom of the screen, the cover beside the text */
+  .album-popover {
+    inset: auto 0 0;
+    width: 100%;
+    max-width: none;
+    max-height: 85vh;
+    padding: 18px 16px calc(18px + env(safe-area-inset-bottom));
+    border-width: 1px 0 0;
+    border-radius: 18px 18px 0 0;
   }
-  .popover-cover { grid-row: 1 / 3; }
-  .popover-title { margin: 2px 36px 0 0; }
-  .popover-links { grid-column: 1 / 3; }
+  .album-popover:popover-open {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    column-gap: 16px;
+    animation: panel-in 0.2s ease-out;
+  }
+  .album-popover::backdrop { background: rgba(0, 0, 0, 0.5); }
+  .popover-close { top: 14px; right: 14px; }
+  .popover-title { margin: 0 36px 0 0; }
+  .popover-links { grid-column: 1 / 3; gap: 8px; margin-top: 16px; }
   .popover-links a { padding: 11px 10px; font-size: 0.85rem; }
 }
 
@@ -602,4 +683,17 @@ h1 {
   .title-row { column-gap: 8px; }
   h1 { font-size: 1.15rem; }
   .view-toggle { padding: 8px; }
+}
+
+@keyframes panel-in {
+  from { transform: translateY(100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .album-popover:popover-open { animation: none; }
+}
+
+/* Not enough room for the title and the buttons' names */
+@media (max-width: 860px) {
+  .view-label { display: none; }
 }

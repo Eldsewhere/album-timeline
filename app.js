@@ -143,10 +143,24 @@ const SERVICES = [
 const popoverEl = document.getElementById("album-popover");
 let popoverCard = null; // the album card the popover is open for
 
+// "March 1996", or the year alone when the month is not known (releases.js).
+function releaseDate(album) {
+  const [year, month] = (RELEASED[`${album.artist} | ${album.title}`] ?? String(album.year)).split("-").map(Number);
+  if (!month) return String(year);
+  return new Date(year, month - 1).toLocaleDateString("en", { month: "long", year: "numeric" });
+}
+
 function openAlbum(album, card) {
   popoverEl.querySelector(".popover-cover").replaceChildren(createCover(album));
   popoverEl.querySelector(".popover-title").textContent = album.title;
-  popoverEl.querySelector(".popover-artist").textContent = `${album.artist} · ${album.year}`;
+  popoverEl.querySelector(".popover-artist").textContent = album.artist;
+  popoverEl.querySelector(".popover-date").textContent = releaseDate(album);
+  popoverEl.querySelector(".popover-genres").replaceChildren(...genresOf(album).map((genre) => {
+    const tag = document.createElement("li");
+    tag.className = `genre-${genre}`;
+    tag.textContent = genre;
+    return tag;
+  }));
 
   const query = encodeURIComponent(`${album.artist} ${album.title}`);
   popoverEl.querySelector(".popover-links").replaceChildren(...SERVICES.map((service) => {
@@ -161,7 +175,7 @@ function openAlbum(album, card) {
   if (!popoverEl.matches(":popover-open")) popoverEl.showPopover();
   popoverCard = card;
 
-  // Beside the card, on the side with room, within the window (on small screens, style.css puts it at the bottom).
+  // Beside the card, on the side with room, within the window (on small screens, style.css makes it a panel at the bottom).
   const gap = 10;
   const r = card.getBoundingClientRect();
   const { offsetWidth: w, offsetHeight: h } = popoverEl;
@@ -201,8 +215,59 @@ function refresh() {
     setChip(chip, genre === "all" ? activeGenres.size + activeVocals.size === 0 : activeGenres.has(genre));
   });
   vocalFiltersEl.querySelectorAll(".chip").forEach((chip) => setChip(chip, activeVocals.has(chip.dataset.vocal)));
+  fitGenres();
   showFirstMatch();
 }
+
+// The genre chips keep to one row; the button at its end shows the others ("+3") and folds them again.
+// Selected genres stay in the row: the others make room first.
+const moreGenres = document.createElement("button");
+moreGenres.type = "button";
+moreGenres.className = "more-genres";
+moreGenres.setAttribute("aria-controls", "genre-filters");
+let genresOpen = false;
+moreGenres.addEventListener("click", () => {
+  genresOpen = !genresOpen;
+  fitGenres();
+});
+
+function fitGenres() {
+  const chips = [...filtersEl.querySelectorAll(".chip")];
+  const oneRow = () => {
+    const shown = [...filtersEl.children].filter((el) => !el.hidden);
+    return shown.at(-1).offsetTop < shown[0].offsetTop + shown[0].offsetHeight;
+  };
+  const label = (text, name) => {
+    moreGenres.innerHTML = `<span>${text}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>`;
+    moreGenres.setAttribute("aria-label", name);
+    moreGenres.title = name;
+  };
+  chips.forEach((chip) => { chip.hidden = false; });
+  moreGenres.hidden = true;
+  if (oneRow()) return;
+
+  moreGenres.hidden = false;
+  moreGenres.setAttribute("aria-expanded", genresOpen);
+  if (genresOpen) return label("Less", "Show fewer genres");
+
+  const last = chips.slice(1).reverse(); // "all" always stays
+  const isOn = (chip) => chip.classList.contains("active");
+  let count = 0;
+  for (const chip of [...last.filter((c) => !isOn(c)), ...last.filter(isOn)]) {
+    label(`+${count}`, `Show ${count} more genres`);
+    if (count > 0 && oneRow()) break;
+    chip.hidden = true;
+    count++;
+  }
+  label(`+${count}`, count === 1 ? "Show 1 more genre" : `Show ${count} more genres`);
+}
+
+let filtersWidth = 0;
+new ResizeObserver(([entry]) => {
+  if (entry.contentRect.width === filtersWidth) return; // only its height changed
+  filtersWidth = entry.contentRect.width;
+  fitGenres();
+}).observe(filtersEl.parentNode);
 
 // When a filter leaves no album in view, the timeline moves to the first one.
 function showFirstMatch() {
@@ -262,6 +327,8 @@ filtersEl.appendChild(createChip("all", "all"));
 // Only genres that at least one album has get a chip.
 GENRES.filter((genre) => ALBUMS.some((album) => genresOf(album).includes(genre)))
   .forEach((genre) => filtersEl.appendChild(createChip(genre, genre)));
+
+filtersEl.appendChild(moreGenres);
 
 VOCALS.forEach((vocal) => vocalFiltersEl.appendChild(createVocalChip(vocal)));
 

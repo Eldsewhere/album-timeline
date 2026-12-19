@@ -42,14 +42,19 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
     <div class="popover-cover"></div>
-    <h2 id="popover-title" class="popover-title"></h2>
-    <p class="popover-artist"></p>
+    <div class="popover-info">
+      <h2 id="popover-title" class="popover-title"></h2>
+      <p class="popover-artist"></p>
+      <p class="popover-date"></p>
+      <ul class="popover-genres" aria-label="Genres"></ul>
+    </div>
     <div class="popover-links"></div>
   </div>
 
   <script src="albums.js"></script>
   <script src="genres.js"></script>
   <script src="vocals.js"></script>
+  <script src="releases.js"></script>
   <script src="app.js"></script>
   <script>
     if ("serviceWorker" in navigator && location.protocol.startsWith("http"))
