@@ -140,11 +140,30 @@ filtersEl.appendChild(createChip("all", "all"));
 GENRES.filter((genre) => ALBUMS.some((album) => genresOf(album).includes(genre)))
   .forEach((genre) => filtersEl.appendChild(createChip(genre, genre)));
 
-// View buttons: covers only / covers with names, and artist names under the titles.
+// View buttons: vertical / horizontal timeline, covers only / covers with names, and artist names under the titles.
 const viewControls = document.createElement("div");
 viewControls.className = "view-controls";
 
-function createToggle(className, storageKey, labelOn, labelOff, bodyClass) {
+// Turning the timeline keeps the year at the start of the view in place.
+function keepYearInView(turn) {
+  const scroller = document.querySelector(".timeline-scroll");
+  const isVertical = () => document.body.classList.contains("vertical");
+  const box = scroller.getBoundingClientRect();
+  const atStart = (isVertical() ? scroller.scrollTop : scroller.scrollLeft) < 1;
+  const year = [...timelineEl.querySelectorAll(".year")].find((el) => {
+    const r = el.getBoundingClientRect();
+    return isVertical() ? r.bottom > box.top + 40 : r.right > box.left + 32;
+  })?.dataset.year;
+
+  turn();
+  scroller.scrollTo(0, 0);
+  if (atStart || !year) return;
+  const r = timelineEl.querySelector(`.year[data-year="${year}"]`).getBoundingClientRect();
+  if (isVertical()) scroller.scrollTop = r.top - box.top - 40; // below the sticky decade header
+  else scroller.scrollLeft = r.left - box.left - 32;
+}
+
+function createToggle(className, storageKey, labelOn, labelOff, bodyClass, around = (change) => change()) {
   const btn = document.createElement("button");
   btn.type = "button";
   btn.className = `view-toggle ${className}`;
@@ -154,7 +173,7 @@ function createToggle(className, storageKey, labelOn, labelOff, bodyClass) {
     btn.setAttribute("aria-pressed", on);
     try { localStorage.setItem(storageKey, on ? "1" : "0"); } catch (e) {}
   }
-  btn.addEventListener("click", () => set(!document.body.classList.contains(bodyClass)));
+  btn.addEventListener("click", () => around(() => set(!document.body.classList.contains(bodyClass))));
   let saved = null;
   try { saved = localStorage.getItem(storageKey); } catch (e) {}
   set(saved === "1");
@@ -162,6 +181,7 @@ function createToggle(className, storageKey, labelOn, labelOff, bodyClass) {
 }
 
 viewControls.append(
+  createToggle("direction-toggle", "vertical", "Horizontal view", "Vertical view", "vertical", keepYearInView),
   createToggle("artist-toggle", "showArtist", "Hide artists", "Show artists", "show-artist"),
   createToggle("covers-toggle", "coversOnly", "Show names", "Covers only", "covers-only")
 );

@@ -310,3 +310,82 @@ h1 {
 .covers-only .artist-toggle {
   display: none;
 }
+
+/* Vertical view: years run down the page, each with its albums in rows to the right of the axis */
+.vertical .timeline {
+  flex-direction: column;
+  width: auto;
+}
+
+.vertical .timeline::before {
+  top: 0;
+  bottom: 0;
+  left: 75px;
+  right: auto;
+  width: 2px;
+  height: auto;
+}
+
+.vertical .decade + .decade {
+  border-left: none;
+  border-top: 2px dashed var(--line);
+}
+
+.vertical .decade-header {
+  top: -32px; /* cancels the scroll area's top padding, so it sticks to the very top */
+  left: auto;
+  z-index: 1;
+  width: auto;
+  height: 32px;
+  padding: 0;
+  align-items: center;
+  background: var(--bg);
+}
+
+.vertical .decade-years {
+  flex-direction: column;
+  padding: 8px 0;
+}
+
+.vertical .year {
+  width: auto;
+  min-height: 28px;
+  display: grid;
+  grid-template-columns: 64px 24px minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  align-items: start;
+}
+
+.vertical .year.has-albums {
+  padding: 8px 0 16px;
+}
+
+.vertical .year-label {
+  grid-area: 1 / 1;
+  height: auto;
+  line-height: 20px;
+}
+
+.vertical .year-count {
+  grid-area: 2 / 1;
+  margin: 0;
+}
+
+.vertical .tick,
+.vertical .year.has-albums .tick {
+  grid-area: 1 / 2;
+  justify-self: center;
+  margin: 4px 0 0;
+}
+
+.vertical .year:not(.has-albums) .tick {
+  width: 14px;
+  height: 2px;
+  margin-top: 9px;
+}
+
+.vertical .albums {
+  grid-area: 1 / 3 / span 2;
+  flex-flow: row wrap;
+  padding-left: 12px;
+}
