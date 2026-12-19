@@ -144,6 +144,16 @@ GENRES.filter((genre) => ALBUMS.some((album) => genresOf(album).includes(genre))
 const viewControls = document.createElement("div");
 viewControls.className = "view-controls";
 
+// Button icons, one per label: each shows what a press does.
+const ICON_PATHS = {
+  "Vertical view": '<path d="M6 3v18"/><circle cx="6" cy="7" r="2"/><circle cx="6" cy="17" r="2"/><rect x="12" y="4" width="8" height="6" rx="1"/><rect x="12" y="14" width="8" height="6" rx="1"/>',
+  "Horizontal view": '<path d="M3 6h18"/><circle cx="7" cy="6" r="2"/><circle cx="17" cy="6" r="2"/><rect x="4" y="12" width="6" height="8" rx="1"/><rect x="14" y="12" width="6" height="8" rx="1"/>',
+  "Show artists": '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/>',
+  "Hide artists": '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/><path d="M3 3l18 18"/>',
+  "Covers only": '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M4 19l6-6 4 4 2-2 4 4"/>',
+  "Show names": '<rect x="5" y="2" width="14" height="12" rx="2"/><path d="M5 18h14M5 22h9"/>',
+};
+
 // Turning the timeline keeps the year at the start of the view in place.
 function keepYearInView(turn) {
   const scroller = document.querySelector(".timeline-scroll");
@@ -169,7 +179,10 @@ function createToggle(className, storageKey, labelOn, labelOff, bodyClass, aroun
   btn.className = `view-toggle ${className}`;
   function set(on) {
     document.body.classList.toggle(bodyClass, on);
-    btn.textContent = on ? labelOn : labelOff;
+    const label = on ? labelOn : labelOff;
+    btn.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON_PATHS[label]}</svg><span class="view-label">${label}</span>`;
+    btn.title = label;
+    btn.setAttribute("aria-label", label); // the text is hidden on small screens
     btn.setAttribute("aria-pressed", on);
     try { localStorage.setItem(storageKey, on ? "1" : "0"); } catch (e) {}
   }

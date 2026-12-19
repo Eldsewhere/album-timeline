@@ -4,6 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Album Timeline</title>
+  <meta name="description" content="Album covers on a timeline, by year and genre.">
+  <!-- Installable app (PWA): manifest, icons, service worker (sw.js, registered at the end) -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#121014">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Albums">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -22,5 +31,9 @@
   <script src="albums.js"></script>
   <script src="genres.js"></script>
   <script src="app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator && location.protocol.startsWith("http"))
+      addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch((e) => console.warn("service worker:", e)));
+  </script>
 </body>
 </html>
