@@ -73,18 +73,7 @@ function createAlbumCard(album) {
   const primary = genresOf(album)[0];
   if (primary) card.classList.add(`genre-${primary}`);
 
-  if (album.cover) {
-    const img = document.createElement("img");
-    img.src = album.cover;
-    img.alt = `${album.title} cover`;
-    img.loading = "lazy";
-    card.appendChild(img);
-  } else {
-    const placeholder = document.createElement("div");
-    placeholder.className = "cover-placeholder";
-    placeholder.textContent = album.title;
-    card.appendChild(placeholder);
-  }
+  card.appendChild(createCover(album));
 
   const caption = document.createElement("figcaption");
   caption.innerHTML = `<span class="album-title"></span><span class="album-artist"></span>`;
@@ -92,8 +81,106 @@ function createAlbumCard(album) {
   caption.querySelector(".album-artist").textContent = album.artist;
 
   card.appendChild(caption);
+
+  // A click (or Enter / Space) opens the album's popover; a click on the open album closes it.
+  card.tabIndex = 0;
+  card.setAttribute("role", "button");
+  card.setAttribute("aria-haspopup", "dialog");
+  card.setAttribute("aria-label", card.title);
+  let wasOpen = false; // the popover closes by itself before the click arrives
+  card.addEventListener("pointerdown", () => { wasOpen = popoverCard === card; });
+  card.addEventListener("click", () => {
+    if (!wasOpen) openAlbum(album, card);
+    wasOpen = false;
+  });
+  card.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter" && e.key !== " ") return;
+    e.preventDefault();
+    openAlbum(album, card);
+    popoverEl.querySelector(".popover-links a").focus();
+  });
   return card;
 }
+
+function createCover(album) {
+  if (album.cover) {
+    const img = document.createElement("img");
+    img.src = album.cover;
+    img.alt = `${album.title} cover`;
+    img.loading = "lazy";
+    return img;
+  }
+  const placeholder = document.createElement("div");
+  placeholder.className = "cover-placeholder";
+  placeholder.textContent = album.title;
+  return placeholder;
+}
+
+// Each service's search for the album (the data has no links of its own).
+const SERVICES = [
+  {
+    name: "YouTube Music",
+    url: (q) => `https://music.youtube.com/search?q=${q}`,
+    icon: '<circle cx="12" cy="12" r="11" fill="#f03"/><circle cx="12" cy="12" r="6.5" fill="none" stroke="#fff" stroke-width="1.3"/><path d="M10 8.8v6.4l5.2-3.2z" fill="#fff"/>',
+  },
+  {
+    name: "Spotify",
+    url: (q) => `https://open.spotify.com/search/${q}/albums`,
+    icon: '<circle cx="12" cy="12" r="11" fill="#1ed760"/><g fill="none" stroke="#121014" stroke-linecap="round"><path d="M6 9c4-1.2 8.5-.8 12 1.2" stroke-width="2"/><path d="M6.8 12.5c3.4-1 7-.6 10 1.1" stroke-width="1.7"/><path d="M7.5 15.7c2.8-.8 5.6-.5 8.2 1" stroke-width="1.4"/></g>',
+  },
+  {
+    name: "Rate Your Music",
+    url: (q) => `https://rateyourmusic.com/search?searchterm=${q}&searchtype=l`,
+    icon: '<circle cx="12" cy="12" r="11" fill="#2f6db5"/><path d="M12 5.5l1.9 4.2 4.6.5-3.4 3.1.9 4.5-4-2.3-4 2.3.9-4.5-3.4-3.1 4.6-.5z" fill="#fff"/>',
+  },
+  {
+    name: "Last.fm",
+    url: (q) => `https://www.last.fm/search/albums?q=${q}`,
+    icon: '<circle cx="12" cy="12" r="11" fill="#d51007"/><text x="12" y="16" text-anchor="middle" font-size="12" font-weight="700" font-family="system-ui, sans-serif" fill="#fff">as</text>',
+  },
+];
+
+const popoverEl = document.getElementById("album-popover");
+let popoverCard = null; // the album card the popover is open for
+
+function openAlbum(album, card) {
+  popoverEl.querySelector(".popover-cover").replaceChildren(createCover(album));
+  popoverEl.querySelector(".popover-title").textContent = album.title;
+  popoverEl.querySelector(".popover-artist").textContent = `${album.artist} · ${album.year}`;
+
+  const query = encodeURIComponent(`${album.artist} ${album.title}`);
+  popoverEl.querySelector(".popover-links").replaceChildren(...SERVICES.map((service) => {
+    const link = document.createElement("a");
+    link.href = service.url(query);
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${service.icon}</svg><span>${service.name}</span>`;
+    return link;
+  }));
+
+  if (!popoverEl.matches(":popover-open")) popoverEl.showPopover();
+  popoverCard = card;
+
+  // Beside the card, on the side with room, within the window (on small screens, style.css puts it at the bottom).
+  const gap = 10;
+  const r = card.getBoundingClientRect();
+  const { offsetWidth: w, offsetHeight: h } = popoverEl;
+  let left = r.right + gap;
+  if (left + w > innerWidth - gap) left = r.left - gap - w;
+  left = Math.max(gap, Math.min(left, innerWidth - w - gap));
+  const top = Math.max(gap, Math.min(r.top, innerHeight - h - gap));
+  popoverEl.style.setProperty("--left", `${left}px`);
+  popoverEl.style.setProperty("--top", `${top}px`);
+}
+
+function closeAlbum() {
+  if (popoverEl.matches(":popover-open")) popoverEl.hidePopover();
+}
+
+popoverEl.addEventListener("toggle", (e) => { if (e.newState === "closed") popoverCard = null; });
+// It would be left behind when its card moves.
+document.querySelector(".timeline-scroll").addEventListener("scroll", closeAlbum, { passive: true });
+addEventListener("resize", closeAlbum);
 
 const timelineEl = document.getElementById("timeline");
 const filtersEl = document.getElementById("genre-filters");

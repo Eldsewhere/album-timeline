@@ -213,7 +213,14 @@ h1 {
   transition: transform 0.15s ease;
 }
 
+.album { cursor: pointer; }
+
 .album:hover { transform: translateY(-3px); }
+
+.album:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
 
 .album img {
   display: block;
@@ -443,6 +450,105 @@ h1 {
   padding-left: 12px;
 }
 
+/* The popover of the album clicked: cover, title, artist and links */
+.album-popover {
+  inset: var(--top, 0) auto auto var(--left, 0);
+  margin: 0;
+  width: 272px;
+  max-height: calc(100vh - 20px);
+  overflow: auto;
+  padding: 14px;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid #3d3545;
+  border-radius: 14px;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.65);
+}
+
+.popover-cover img,
+.popover-cover .cover-placeholder {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.popover-cover .cover-placeholder { display: flex; }
+
+.popover-title {
+  margin: 12px 0 0;
+  font-size: 1.05rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.popover-artist {
+  margin: 3px 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.popover-links {
+  display: grid;
+  gap: 6px;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 12px;
+}
+
+.popover-links a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px;
+  font-size: 0.75rem;
+  white-space: nowrap;
+  color: var(--text);
+  text-decoration: none;
+  background: #2a2530;
+  border-radius: 8px;
+  transition: background-color 0.15s ease;
+}
+
+.popover-links a:hover { background: #3d3545; }
+
+.popover-links a:focus-visible,
+.popover-close:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 1px;
+}
+
+.popover-links svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
+.popover-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  padding: 6px;
+  color: #fff;
+  background: rgba(18, 16, 20, 0.75);
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.popover-close:hover { background: var(--bg); }
+
+.popover-close svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
 /* Small screens: icons only, and the years under the title */
 @media (max-width: 720px) {
   header { padding: 14px 16px 12px; }
@@ -453,6 +559,20 @@ h1 {
   .view-toggle { padding: 9px 11px; }
   .view-label { display: none; }
   .genre-filters { gap: 6px; margin-top: 12px; }
+
+  /* The album popover: along the bottom, the cover beside the text */
+  .album-popover:popover-open {
+    inset: auto 10px 10px;
+    width: auto;
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    grid-template-rows: auto 1fr;
+    column-gap: 14px;
+  }
+  .popover-cover { grid-row: 1 / 3; }
+  .popover-title { margin: 2px 36px 0 0; }
+  .popover-links { grid-column: 1 / 3; }
+  .popover-links a { padding: 11px 10px; font-size: 0.85rem; }
 }
 
 @media (max-width: 360px) {
