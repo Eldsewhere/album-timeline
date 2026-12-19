@@ -1,0 +1,222 @@
+// The singers on each album, shown in its popover. Per artist, or per album where they change.
+// "band's singers | guests": guests, one-track singers included, come after the bar. Choirs and narrators are left out.
+// From album credits (Metal Archives, Discogs, MusicBrainz, Wikipedia, the bands' own pages) for most,
+// from general knowledge for the best-known bands. Least sure: AnsoticcA,
+// Sanguine Glacialis (sources disagree), Michelle Richfield on Anathema's "Eternity" (one source).
+const VOCALISTS = {
+  "7th Moon": "Sonia Carles",
+  "After Forever": {
+    "Decipher": "Floor Jansen, Mark Jansen, Sander Gommans | Rein Kolpa",
+    "After Forever": "Floor Jansen, Sander Gommans | Doro Pesch",
+  },
+  "Alunah": {
+    "White Hoarhound": "Sophie Day | Richard Bowker",
+    "Solennial": "Sophie Day | Rich Harris",
+  },
+  "Amorphis": "Tomi Koivusaari | Ville Tuomi",
+  "Anathema": {
+    "Eternity": "Vincent Cavanagh | Michelle Richfield",
+    "Alternative 4": "Vincent Cavanagh",
+    "Judgement": "Vincent Cavanagh | Lee Douglas",
+  },
+  "Angellore": "Lucia, Rosarius, Walran",
+  "Angizia": "Michael Haas, Irene Denner, Jochen Stock, Rainer Guggenberger",
+  "AnsoticcA": "Carie Van Heden",
+  "As Divine Grace": "Hanna Kalske",
+  "Atrox": "Monika Edvardsen, Gersa",
+  "Autumn Tears": "Erika Swinnich, Ted Tringo | Devon",
+  "Ava Inferi": {
+    "Blood of Bacchus": "Carmen Susana Simões | Kristoffer Rygg",
+    "Onyx": "Carmen Susana Simões",
+  },
+  "Avatarium": "Jennie-Ann Smith",
+  "Blackthorn": "Aina | Dart Scarsson",
+  "Candlemass": {
+    "Epicus Doomicus Metallicus": "Johan Längquist",
+    "Nightfall": "Messiah Marcolin",
+  },
+  "Chalice": "Shiralee Morgan",
+  "Cocteau Twins": "Elizabeth Fraser",
+  "Colosseum": "Juhani Palomäki",
+  "Dark Lunacy": {
+    "Silent Storm": "Mike Lunacy",
+    "Devoid": "Mike Lunacy | Laura Belli",
+    "Forget Me Not": "Mike Lunacy | Bianca",
+    "The Diarist": "Mike Lunacy | Amelia",
+    "The Rain After the Snow": "Mike Lunacy",
+  },
+  "Darkher": {
+    "Realms": "Jayn Maiven",
+    "The Buried Storm": "Jayn Maiven",
+  },
+  "Darkwell": "Alexandra Pittracher",
+  "Dawn of Solace": "Mikko Heikkilä, Tuomas Saukkonen | Lars Eikind",
+  "Dead Can Dance": "Lisa Gerrard, Brendan Perry",
+  "Decoryah": {
+    "Wisdom Floats": "Jukka Vuorinen | Sini Koivuniemi",
+    "Fall-Dark Waters": "Jukka Vuorinen | Sini Koivuniemi, Karolina Olin, Piritta Vainio",
+  },
+  "Devil Doll": "Mr. Doctor",
+  "Diablo Swing Orchestra": "AnnLouice Lögdlund, Daniel Håkansson",
+  "Draconian": {
+    "Arcane Rain Fell": "Anders Jacobsson, Lisa Johansson",
+    "Turning Season Within": "Anders Jacobsson, Lisa Johansson | Paul Kuhr",
+    "Sovran": "Anders Jacobsson, Heike Langhans | Daniel Änghede",
+    "Under a Godless Veil": "Anders Jacobsson, Heike Langhans",
+  },
+  "Elbereth": "Lola Marquinez, David Díaz",
+  "Elegeion": "Dieudonnee, Anthony Kwan",
+  "Elnordia": "Nina Kuzmina, Spartak Glovatsky",
+  "Epica": "Simone Simons, Mark Jansen",
+  "Estatic Fear": {
+    "Somnium Obmutum": "Beowulf | Marion",
+    "A Sombre Dance": "Jürgen Lalik, Claudia Schöftner, Thomas Hirtenkauf",
+  },
+  "Flowing Tears": "Stefanie Duchêne",
+  "Flowing Tears & Withered Flowers": "Stefanie Duchêne",
+  "Forest Stream": "Sonm the Darkest",
+  "Funeral": "Hanne Hukkelberg, Kjetil Ottersen | Øystein Rustad",
+  "Haggard": {
+    "And Thou Shalt Trust... the Seer": "Asis Nasseri, Karin Bodenmüller, Sasema, Florian Schnellinger | Jürgen Sum, Ulrich Hermann, Hermann F. Latka",
+    "Awaking the Centuries": "Asis Nasseri, Karin Bodenmüller, Fiffi Fuhrmann",
+    "Eppur si muove": "Asis Nasseri, Gaby Koss, Veronika Kramheller, Susanne Ehlers, Fiffi Fuhrmann, Andreas Peschke, Matthias Utz | Saverio Belli, Laura Belli, Maria Klaus",
+    "Tales of Ithiria": "Asis Nasseri, Susanne Ehlers, Veronika Kramheller, Fiffi Fuhrmann | Michael Gründel, Sylvia Lindauer",
+  },
+  "Hanging Garden": "Toni Hatakka, Riikka Hatakka, Jussi Hämäläinen",
+  "Hyubris": "Filipa Mota",
+  "Katatonia": {
+    "Brave Murder Day": "Mikael Åkerfeldt, Jonas Renkse",
+    "Discouraged Ones": "Jonas Renkse | Mikael Åkerfeldt",
+    "Viva Emptiness": "Jonas Renkse",
+    "The Great Cold Distance": "Jonas Renkse",
+  },
+  "Krypteria": "Ji-In Cho",
+  "Lacuna Coil": "Cristina Scabbia, Andrea Ferro",
+  "Leaves' Eyes": "Liv Kristine, Alexander Krull",
+  "Left Hand Solution": "Mariana Holmberg",
+  "Lethian Dreams": "Carline Van Roos, Carlos D'Agua, Matthieu Sachs",
+  "Light Field Reverie": "Heike Langhans | Emilio Crespo",
+  "Little Dead Bertha": {
+    "Two Sides": "Dmitry, Maria, Vika",
+    "Way of Blind": "Dmitriy Zamaruev, Svetlana Khodyakova",
+  },
+  "Love Spirals Downwards": {
+    "Idylls": "Suzanne Perry | Kristen Perry",
+    "Flux": "Suzanne Perry | Kristen Perry",
+  },
+  "Lycia": "Mike VanPortfleet, Tara Vanflower",
+  "Madder Mortem": "Agnete M. Kirkevaag, BP M. Kirkevaag",
+  "Midnattsol": {
+    "Where Twilight Dwells": "Carmen Elise Espenæs",
+    "The Metamorphosis Melody": "Carmen Elise Espenæs, Daniel Droste",
+  },
+  "Molllust": "Janika Groß, Frank Schumacher",
+  "Moonspell": "Fernando Ribeiro | Birgit Zacher",
+  "Mount Salem": "Emily Kopplin",
+  "My Dying Bride": "Aaron Stainthorpe",
+  "Myrkur": "Amalie Bruun",
+  "Nightsky Bequest": "Radoslava Dikanska, Andre Mateev",
+  "Novembre": {
+    "Classica": "Carmelo Orlando",
+    "Novembrine Waltz": "Carmelo Orlando | Ann-Mari Edvardsen",
+  },
+  "October Tide": "Jonas Renkse",
+  "On Thorns I Lay": "Stefanos Kintzoglou | Marcela Buruiana",
+  "Opia": "Tereza Rohelova",
+  "Paradise Lost": {
+    "Icon": "Nick Holmes | Denise Bernard",
+    "Draconian Times": "Nick Holmes",
+    "The Plague Within": "Nick Holmes | Heather Thompson",
+    "Obsidian": "Nick Holmes | Heather Mackintosh",
+    "Ascension": "Nick Holmes | Alan Averill, Heather Thompson",
+  },
+  "Pensées Nocturnes": "Vaerohn",
+  "Rain Fell Within": {
+    "Believe": "Dawn Desireé",
+    "Refuge": "Dawn Desireé, Laurie Ann Haus",
+  },
+  "Remina": "Heike Langhans",
+  "Sanguine Glacialis": "Victoria Della Stella, Mishamusha Totofski, Maude Théberge",
+  "Saturnus": {
+    "Veronika Decides to Die": "Thomas A.G. Jensen",
+    "The Storm Within": "Thomas A.G. Jensen | Paul Kuhr",
+  },
+  "Savn": "Carmen Elise Espenæs, Stig Johansen | Liv Kristine, Michelle Darkness",
+  "Shape of Despair": {
+    "Shades of...": "Toni Mäensivu, Natalie Safrosskin",
+    "Angels of Distress": "Pasi Koskinen, Natalie Safrosskin",
+    "Illusion's Play": "Pasi Koskinen, Natalie Koskinen",
+    "Shape of Despair": "Pasi Koskinen, Natalie Koskinen, Toni Mäensivu | Miika Niemelä",
+  },
+  "Sigh": {
+    "Infidel Art": "Mirai Kawashima",
+    "Ghastly Funeral Theatre": "Mirai Kawashima",
+    "Scenario IV: Dread Dreams": "Mirai Kawashima | Chie Kouno, Damian Montgomery",
+  },
+  "Silentium": "Matti Aikio, Tiina Lehvonen",
+  "Sinistro": {
+    "Sangue Cássia": "Patrícia Andrade",
+    "Vértice": "Priscila Da Costa",
+  },
+  "Sirenia": "Monika Pedersen, Morten Veland",
+  "Slumber": "Siavosh Bigonah, Jari Lindholm | Lina Svärd, Linda Byman",
+  "Suldusk": {
+    "Lunar Falls": "Emily Highfield",
+    "Anthesis": "Emily Highfield, Shane Mulholland",
+  },
+  "Swallow the Sun": {
+    "When a Shadow Is Forced into the Light": "Mikko Kotamäki, Jaani Peuhu",
+    "Moonflowers": "Mikko Kotamäki | Cammie Gilbert, Jaani Peuhu, Antti Hyyrynen",
+  },
+  "The 3rd and the Mortal": {
+    "Sorrow": "Kari Rueslåtten",
+    "Tears Laid in Earth": "Kari Rueslåtten",
+    "Painting on Glass": "Ann-Mari Edvardsen | Monika Edvardsen",
+  },
+  "The Agonist": {
+    "Lullabies for the Dormant Mind": "Alissa White-Gluz, Chris Kells",
+    "Prisoners": "Alissa White-Gluz",
+  },
+  "The Doomsday Kingdom": "Niklas Stålvind, Leif Edling",
+  "The Gathering": {
+    "Mandylion": "Anneke van Giersbergen",
+    "Nighttime Birds": "Anneke van Giersbergen",
+    "The West Pole": "Silje Wergeland | Anne van den Hoogen, Marcela Bovio",
+    "Disclosure": "Silje Wergeland, Frank Boeijen",
+  },
+  "The Sins of Thy Beloved": "Anita Auglend, Glenn Nordbø, Arild Christensen",
+  "Theatre of Tragedy": "Liv Kristine, Raymond I. Rohonyi",
+  "Therion": {
+    "Vovin": "Martina Hornbacher, Sarah Jezebel Deva | Ralf Scheepers",
+    "Secret of the Runes": "Kristina Hansson, Marika Schönberg, Erika Andersson, Carl Rahmqvist",
+  },
+  "Thorns of the Carrion": "Matt Chapman, Marquis Thomas, Ash Thomas, Adam Moses, Allen Scott",
+  "Tiamat": "Johan Edlund | Birgit Zacher",
+  "Todesbonden": "Laurie Ann Haus",
+  "Trees of Eternity": "Aleah Stanbridge | Mick Moss, Nick Holmes",
+  "Tribunal": {
+    "The Weight of Remembrance": "Soren Mourne, Etienne Flinn",
+    "In Penitence and Ruin": "Soren Mourne, Etienne Flinn | Rory Say",
+  },
+  "Tristania": "Vibeke Stene, Morten Veland | Østen Bergøy",
+  "Unshine": "Susanna Vesilahti",
+  "Veil of Secrets": "Vibeke Stene | Erling Malm",
+  "Via Mistica": "Katarzyna Polak-Kozłowska, Marek Przybyłowski",
+  "Wine From Tears": "Alexey Nesterov | Elvira Fatyhova",
+  "Witch Mountain": "Uta Plotkin",
+  "Within Temptation": {
+    "Enter": "Sharon den Adel, Robert Westerholt | George Oosthoek",
+    "Mother Earth": "Sharon den Adel",
+    "The Silent Force": "Sharon den Adel",
+    "The Heart of Everything": "Sharon den Adel | Mina Caputo",
+  },
+  "Yearning": "Juhani Palomäki",
+};
+
+// The album's singers and its guests, as two lists of names.
+function vocalistsOf(album) {
+  const entry = VOCALISTS[album.artist];
+  const text = (typeof entry === "object" ? entry[album.title] : entry) || "";
+  const [singers, guests] = text.split("|").map((names) => names.split(",").map((name) => name.trim()).filter(Boolean));
+  return { singers, guests: guests || [] };
+}

@@ -255,6 +255,11 @@ function fillPopover(album) {
   popoverEl.querySelector(".popover-title").textContent = album.title;
   popoverEl.querySelector(".popover-artist").textContent = album.artist;
   popoverEl.querySelector(".popover-date").textContent = releaseDate(album);
+  const { singers, guests } = vocalistsOf(album);
+  const vocalists = popoverEl.querySelector(".popover-vocalists");
+  vocalists.hidden = singers.length === 0;
+  vocalists.textContent = `Vocals: ${singers.join(", ")}`
+    + (guests.length ? ` · ${guests.length > 1 ? "Guests" : "Guest"}: ${guests.join(", ")}` : "");
   popoverEl.querySelector(".popover-genres").replaceChildren(...genresOf(album).map((genre) => {
     const tag = document.createElement("li");
     tag.className = `genre-${genre}`;
