@@ -786,7 +786,7 @@ const ALBUMS = [
   { artist: "Veil of Secrets", title: "Dead Poetry", year: 2020, cover: "covers/veil-of-secrets--dead-poetry.jpg" },
   { artist: "October Tide", title: "Rain Without End", year: 1997, cover: "covers/october-tide--rain-without-end.jpg" },
   { artist: "Yearning", title: "Evershade", year: 2003, cover: "covers/yearning--evershade.jpg" },
-  { artist: "Devil Doll", title: "The Girl Who Was... Death", year: 1989, cover: null },
+  { artist: "Devil Doll", title: "The Girl Who Was... Death", year: 1989, cover: "covers/devil-doll--the-girl-who-was-death.jpg" },
   { artist: "Devil Doll", title: "Eliogabalus", year: 1990, cover: "covers/devil-doll--eliogabalus.jpg" },
   { artist: "Devil Doll", title: "Sacrilegium", year: 1992, cover: "covers/devil-doll--sacrilegium.jpg" },
   { artist: "Devil Doll", title: "The Sacrilege of Fatal Arms", year: 1993, cover: "covers/devil-doll--the-sacrilege-of-fatal-arms.jpg" },
