@@ -1002,4 +1002,16 @@ const ALBUMS = [
     year: 1997,
     cover: "covers/sigh--hail-horror-hail.jpg",
   },
+  {
+    artist: "Colosseum",
+    title: "Chapter 2: Numquam",
+    year: 2009,
+    cover: "covers/colosseum--chapter-2-numquam.jpg",
+  },
+  {
+    artist: "Colosseum",
+    title: "Chapter 3: Parasomnia",
+    year: 2011,
+    cover: "covers/colosseum--chapter-3-parasomnia.jpg",
+  },
 ];

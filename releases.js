@@ -33,6 +33,8 @@ const RELEASED = {
   "Chthonic | Seediq Bale": "2005-07",
   "Cocteau Twins | Treasure": "1984-10",
   "Colosseum | Chapter 1: Delirium": "2007-11",
+  "Colosseum | Chapter 2: Numquam": "2009-01",
+  "Colosseum | Chapter 3: Parasomnia": "2011-03",
   "Dark Lunacy | Devoid": "2000-11",
   "Dark Lunacy | Forget Me Not": "2003-06",
   "Dark Lunacy | The Diarist": "2006-09",
