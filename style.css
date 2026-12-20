@@ -866,3 +866,30 @@ h1 {
 .chip.never-main:not(.active):not(:hover):not(:focus-visible) {
   opacity: 0.5;
 }
+
+/* "Only" on a selected genre: just the albums with that genre and no other */
+.only-btn {
+  display: none;
+  font-size: 0.72rem;
+  line-height: 1;
+  padding: 3px 7px;
+  margin: -1px -6px -1px 0;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.chip.active .only-btn {
+  display: inline-block;
+}
+
+.only-btn:hover,
+.only-btn:focus-visible {
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.only-btn.on {
+  background: #fff;
+  border-color: #fff;
+  color: #1a161d;
+}

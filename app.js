@@ -341,6 +341,7 @@ const timelineEl = document.getElementById("timeline");
 const filtersEl = document.getElementById("genre-filters");
 const vocalFiltersEl = document.getElementById("vocal-filters");
 const activeGenres = new Set();
+let onlyGenre = false; // the one selected genre, and only the albums that have no other
 const activeVocals = new Set();
 const searchEl = document.getElementById("search");
 let searchWords = []; // what is typed, lowercased and without accents, split into words
@@ -355,7 +356,7 @@ function matchesSearch(album) {
 
 function visibleAlbums() {
   return ALBUMS.filter((album) =>
-    matchesSearch(album) && (activeGenres.size === 0 || genresOf(album).some((g) => activeGenres.has(g))) && matchesVocals(album, activeVocals));
+    matchesSearch(album) && (onlyGenre ? genresOf(album).length === 1 && activeGenres.has(genresOf(album)[0]) : activeGenres.size === 0 || genresOf(album).some((g) => activeGenres.has(g))) && matchesVocals(album, activeVocals));
 }
 
 function refresh() {
@@ -368,6 +369,11 @@ function refresh() {
     setChip(chip, genre === "all" ? activeGenres.size + activeVocals.size + searchWords.length === 0 : activeGenres.has(genre));
   });
   vocalFiltersEl.querySelectorAll(".chip").forEach((chip) => setChip(chip, activeVocals.has(chip.dataset.vocal)));
+  filtersEl.querySelectorAll(".only-btn").forEach((btn) => {
+    const on = onlyGenre && activeGenres.has(btn.parentNode.dataset.genre);
+    btn.classList.toggle("on", on);
+    btn.setAttribute("aria-pressed", on);
+  });
   fitGenres();
   showFirstMatch();
 }
@@ -472,7 +478,28 @@ function createChip(label, genre) {
   count.className = "chip-count";
   count.textContent = genre === "all" ? ALBUMS.length : ALBUMS.filter((album) => genresOf(album).includes(genre)).length;
   chip.appendChild(count);
+  if (genre !== "all") {
+    // Shown on the selected genre: only the albums that have this genre and no other.
+    const only = document.createElement("span");
+    only.className = "only-btn";
+    only.setAttribute("role", "button");
+    only.tabIndex = 0;
+    only.textContent = "Only";
+    const pick = (e) => {
+      e.stopPropagation();
+      onlyGenre = !(onlyGenre && activeGenres.has(genre));
+      activeGenres.clear();
+      activeGenres.add(genre);
+      refresh();
+    };
+    only.addEventListener("click", pick);
+    only.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(e); }
+    });
+    chip.appendChild(only);
+  }
   chip.addEventListener("click", () => {
+    onlyGenre = false;
     if (genre === "all") {
       activeGenres.clear();
       activeVocals.clear();
