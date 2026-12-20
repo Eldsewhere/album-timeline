@@ -22,6 +22,7 @@ const ARTIST_VOCALS = {
   "Blackthorn": "fc mh",
   "Candlemass": "mc",
   "Chalice": "fc mh",
+  "Chthonic": "mh mc",
   "Cocteau Twins": "fc",
   "Colosseum": "mh",
   "Dark Lunacy": {
@@ -39,6 +40,7 @@ const ARTIST_VOCALS = {
     "Arcane Rain Fell": "mh fc", "Turning Season Within": "mh fc", "Sovran": "mh fc mc",
     "Under a Godless Veil": "mh fc",
   },
+  "Embrace": "fc",
   "Elbereth": "fc mh",
   "Elegeion": "fc mh",
   "Elnordia": "fc mh mc",

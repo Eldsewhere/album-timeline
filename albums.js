@@ -537,9 +537,9 @@ const ALBUMS = [
   },
   {
     artist: "Krypteria",
-    title: "In Medias Res",
-    year: 2005,
-    cover: "covers/krypteria--in-medias-res.jpg",
+    title: "Bloodangel’s Cry",
+    year: 2007,
+    cover: "covers/krypteria--bloodangel-s-cry.jpg",
   },
   {
     artist: "After Forever",
@@ -839,5 +839,17 @@ const ALBUMS = [
     title: "The Garden",
     year: 2023,
     cover: "covers/hanging-garden--the-garden.jpg",
+  },
+  {
+    artist: "Chthonic",
+    title: "Seediq Bale",
+    year: 2005,
+    cover: "covers/chthonic--seediq-bale.jpg",
+  },
+  {
+    artist: "Embrace",
+    title: "Coven the Eternal",
+    year: 1996,
+    cover: "covers/embrace--coven-the-eternal.jpg",
   },
 ];
