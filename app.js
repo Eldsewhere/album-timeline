@@ -465,6 +465,8 @@ function createChip(label, genre) {
   chip.className = "chip";
   chip.dataset.genre = genre;
   if (genre !== "all") chip.classList.add(`genre-${genre}`);
+  // A genre that is no album's main one (the first tag, which sets the card color) is shown fainter.
+  if (genre !== "all" && !ALBUMS.some((album) => genresOf(album)[0] === genre)) chip.classList.add("never-main");
   chip.textContent = label;
   const count = document.createElement("span"); // how many albums have this genre
   count.className = "chip-count";

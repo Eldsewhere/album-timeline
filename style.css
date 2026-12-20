@@ -861,3 +861,8 @@ h1 {
   font-variant-numeric: tabular-nums;
   opacity: 0.6;
 }
+
+/* Genres that color no card: fainter until selected or hovered */
+.chip.never-main:not(.active):not(:hover):not(:focus-visible) {
+  opacity: 0.5;
+}
