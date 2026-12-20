@@ -990,4 +990,16 @@ const ALBUMS = [
     year: 2011,
     cover: "covers/symphonian--incarnation-of-reality.jpg",
   },
+  {
+    artist: "Avrigus",
+    title: "The Final Wish (EP)",
+    year: 1998,
+    cover: "covers/avrigus--the-final-wish.jpg",
+  },
+  {
+    artist: "Sigh",
+    title: "Hail Horror Hail",
+    year: 1997,
+    cover: "covers/sigh--hail-horror-hail.jpg",
+  },
 ];

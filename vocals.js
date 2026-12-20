@@ -21,6 +21,7 @@ const ARTIST_VOCALS = {
   "Autumn Tears": "fc mc",
   "Ava Inferi": { "Blood of Bacchus": "fc mc", "Onyx": "fc" },
   "Avatarium": "fc",
+  "Avrigus": "mc fc",
   "Blackthorn": "fc mh",
   "Blackbriar": "fc",
   "Blood Ceremony": "fc",
@@ -108,7 +109,7 @@ const ARTIST_VOCALS = {
   "Shape of Despair": {
     "Shades of...": "mh fc", "Angels of Distress": "mh fc", "Illusion's Play": "mh mc fc", "Monotony Fields": "mh fc",
   },
-  "Sigh": { "Infidel Art": "mh mc", "Ghastly Funeral Theatre": "mh", "Scenario IV: Dread Dreams": "mh mc fc" },
+  "Sigh": { "Infidel Art": "mh mc", "Hail Horror Hail": "mh mc", "Ghastly Funeral Theatre": "mh", "Scenario IV: Dread Dreams": "mh mc fc" },
   "Silentium": "mh mc fc",
   "Sinistro": "fc",
   "Sirenia": "fc mh",

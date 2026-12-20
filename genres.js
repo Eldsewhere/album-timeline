@@ -29,6 +29,7 @@ const ARTIST_GENRES = {
   "Autumn Tears": ["darkwave"],
   "Ava Inferi": ["gothic", "doom"],
   "Avatarium": ["doom"],
+  "Avrigus": ["gothic", "doom", "darkwave"],
   "Blackthorn": ["symphonic", "black"],
   "Blackbriar": ["symphonic", "gothic"],
   "Blood Ceremony": ["doom", "folk"],

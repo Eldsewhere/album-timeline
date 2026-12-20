@@ -136,6 +136,7 @@ const RELEASED = {
   "Shape of Despair | Shades of...": "2000-09",
   "Shape of Despair | Monotony Fields": "2015-06",
   "Sigh | Ghastly Funeral Theatre": "1997-04",
+  "Sigh | Hail Horror Hail": "1997-12",
   "Sigh | Infidel Art": "1995-10",
   "Silentium | Infinita Plango Vulnera": "1999-03",
   "Sinistro | Sangue Cássia": "2018-01",
