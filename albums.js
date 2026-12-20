@@ -800,7 +800,6 @@ const ALBUMS = [
   { artist: "Haggard", title: "And Thou Shalt Trust... the Seer", year: 1997, cover: "covers/haggard--and-thou-shalt-trust-the-seer.jpg" },
   { artist: "Haggard", title: "Awaking the Centuries", year: 2000, cover: "covers/haggard--awaking-the-centuries.jpg" },
   { artist: "Haggard", title: "Eppur si muove", year: 2004, cover: "covers/haggard--eppur-si-muove.jpg" },
-  { artist: "Haggard", title: "Tales of Ithiria", year: 2008, cover: "covers/haggard--tales-of-ithiria.jpg" },
   { artist: "Hyubris", title: "Forja", year: 2009, cover: "covers/hyubris--forja.jpg" },
   { artist: "Todesbonden", title: "Sleep Now, Quiet Forest", year: 2008, cover: "covers/todesbonden--sleep-now-quiet-forest.jpg" },
   { artist: "Thorns of the Carrion", title: "The Scarlet Tapestry", year: 1997, cover: "covers/thorns-of-the-carrion--the-scarlet-tapestry.jpg" },

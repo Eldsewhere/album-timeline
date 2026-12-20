@@ -80,7 +80,6 @@ const VOCALISTS = {
     "And Thou Shalt Trust... the Seer": "Asis Nasseri, Karin Bodenmüller, Sasema, Florian Schnellinger | Jürgen Sum, Ulrich Hermann, Hermann F. Latka",
     "Awaking the Centuries": "Asis Nasseri, Karin Bodenmüller, Fiffi Fuhrmann",
     "Eppur si muove": "Asis Nasseri, Gaby Koss, Veronika Kramheller, Susanne Ehlers, Fiffi Fuhrmann, Andreas Peschke, Matthias Utz | Saverio Belli, Laura Belli, Maria Klaus",
-    "Tales of Ithiria": "Asis Nasseri, Susanne Ehlers, Veronika Kramheller, Fiffi Fuhrmann | Michael Gründel, Sylvia Lindauer",
   },
   "Hanging Garden": "Toni Hatakka, Riikka Hatakka, Jussi Hämäläinen",
   "Hyubris": "Filipa Mota",

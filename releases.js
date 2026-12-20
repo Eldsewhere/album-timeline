@@ -73,7 +73,6 @@ const RELEASED = {
   "Haggard | And Thou Shalt Trust... the Seer": "1997-11",
   "Haggard | Awaking the Centuries": "2000-02",
   "Haggard | Eppur si muove": "2004-04",
-  "Haggard | Tales of Ithiria": "2008-08",
   "Hamferð | Evst": "2013-10",
   "Hanging Garden | The Garden": "2023-03",
   "Hyubris | Forja": "2009-07",
