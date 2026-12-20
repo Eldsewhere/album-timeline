@@ -629,3 +629,49 @@ viewControls.append(
 );
 
 refresh();
+
+// Phones: the bar of filters can be dragged taller or shorter (or folded away) by its handle; the height is kept.
+const filtersBox = document.querySelector(".filters");
+const filtersGrip = document.getElementById("filters-grip");
+const phoneQuery = matchMedia("(max-width: 720px)");
+const HEIGHT_KEY = "album-timeline-filters-height";
+
+function setFiltersHeight(px) {
+  if (px === null || !phoneQuery.matches) {
+    filtersBox.style.maxHeight = "";
+    filtersBox.style.overflowY = "";
+    return;
+  }
+  const height = Math.max(0, Math.min(px, filtersBox.scrollHeight));
+  filtersBox.style.maxHeight = `${height}px`;
+  filtersBox.style.overflowY = "auto";
+  filtersGrip.setAttribute("aria-valuenow", Math.round(height));
+}
+const savedHeight = Number(localStorage.getItem(HEIGHT_KEY));
+const keepHeight = (px) => { try { px === null ? localStorage.removeItem(HEIGHT_KEY) : localStorage.setItem(HEIGHT_KEY, px); } catch {} };
+if (savedHeight) setFiltersHeight(savedHeight);
+phoneQuery.addEventListener("change", () => setFiltersHeight(savedHeight || null));
+
+let dragFrom = null;
+filtersGrip.addEventListener("pointerdown", (e) => {
+  dragFrom = { y: e.clientY, height: filtersBox.getBoundingClientRect().height };
+  filtersGrip.setPointerCapture(e.pointerId);
+});
+filtersGrip.addEventListener("pointermove", (e) => {
+  if (dragFrom) setFiltersHeight(dragFrom.height + e.clientY - dragFrom.y);
+});
+const endDrag = () => {
+  if (!dragFrom) return;
+  dragFrom = null;
+  keepHeight(Math.round(filtersBox.getBoundingClientRect().height));
+};
+filtersGrip.addEventListener("pointerup", endDrag);
+filtersGrip.addEventListener("pointercancel", endDrag);
+filtersGrip.addEventListener("keydown", (e) => {
+  const step = { ArrowUp: -24, ArrowDown: 24 }[e.key];
+  if (!step) return;
+  e.preventDefault();
+  setFiltersHeight(filtersBox.getBoundingClientRect().height + step);
+  keepHeight(Math.round(filtersBox.getBoundingClientRect().height));
+});
+filtersGrip.addEventListener("dblclick", () => { setFiltersHeight(null); keepHeight(null); }); // back to the whole bar
