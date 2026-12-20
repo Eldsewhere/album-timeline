@@ -265,6 +265,7 @@ h1 {
 }
 
 .album {
+  position: relative;
   margin: 0;
   width: calc(var(--year-width) - 12px);
   background: var(--genre-color, var(--surface));
@@ -892,4 +893,16 @@ h1 {
   background: #fff;
   border-color: #fff;
   color: #1a161d;
+}
+
+/* Second genre: a folded corner at the bottom right of the card */
+.genre-fold {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 18px;
+  height: 18px;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.35) 50%, var(--genre-bright) 50%);
+  clip-path: polygon(100% 0, 100% 100%, 0 100%);
+  pointer-events: none;
 }

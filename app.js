@@ -96,6 +96,15 @@ function createAlbumCard(album) {
 
   card.appendChild(createCover(album));
 
+  // A folded corner in the color of the second genre, when the artist has one.
+  const secondary = genresOf(album)[1];
+  if (secondary) {
+    const fold = document.createElement("span");
+    fold.className = `genre-fold genre-${secondary}`;
+    fold.title = secondary;
+    card.appendChild(fold);
+  }
+
   const caption = document.createElement("figcaption");
   caption.innerHTML = `<span class="album-title"></span><span class="album-artist"></span>`;
   caption.querySelector(".album-title").textContent = album.title;
