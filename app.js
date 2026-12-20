@@ -466,7 +466,7 @@ function createChip(label, genre) {
   chip.dataset.genre = genre;
   if (genre !== "all") chip.classList.add(`genre-${genre}`);
   // A genre that is no album's main one (the first tag, which sets the card color) is shown fainter.
-  if (genre !== "all" && !ALBUMS.some((album) => genresOf(album)[0] === genre)) chip.classList.add("never-main");
+  if (genre !== "all" && !isMain(genre)) chip.classList.add("never-main");
   chip.textContent = label;
   const count = document.createElement("span"); // how many albums have this genre
   count.className = "chip-count";
@@ -489,10 +489,12 @@ function createChip(label, genre) {
 }
 
 filtersEl.appendChild(createChip("all", "all"));
-// Only genres that at least one album has get a chip, the ones with the most albums first.
+// Only genres that at least one album has get a chip: the ones with the most albums first,
+// and last the ones that are no album's main genre (the first tag).
 const genreCount = (genre) => ALBUMS.filter((album) => genresOf(album).includes(genre)).length;
+const isMain = (genre) => ALBUMS.some((album) => genresOf(album)[0] === genre);
 GENRES.filter((genre) => genreCount(genre) > 0)
-  .sort((a, b) => genreCount(b) - genreCount(a))
+  .sort((a, b) => isMain(b) - isMain(a) || genreCount(b) - genreCount(a))
   .forEach((genre) => filtersEl.appendChild(createChip(genre, genre)));
 
 filtersEl.appendChild(moreGenres);
