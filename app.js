@@ -3,6 +3,17 @@ const START_YEAR = Math.min(1990, ...ALBUMS.map((a) => a.year));
 const END_YEAR = Math.max(2025, ...ALBUMS.map((a) => a.year));
 document.getElementById("subtitle").textContent = `${START_YEAR}–${END_YEAR}`;
 
+// The genres in the order of the filter chips: the ones with the most albums first, and last the ones that are
+// no album's main genre (the first tag, which sets the card color).
+const genreCount = (genre) => ALBUMS.filter((album) => genresOf(album).includes(genre)).length;
+const isMain = (genre) => ALBUMS.some((album) => genresOf(album)[0] === genre);
+let genreOrderCache;
+function genreOrder() {
+  genreOrderCache ??= GENRES.filter((genre) => genreCount(genre) > 0)
+    .sort((a, b) => isMain(b) - isMain(a) || genreCount(b) - genreCount(a));
+  return genreOrderCache;
+}
+
 function renderTimeline(container, albums) {
   container.innerHTML = "";
 
@@ -51,7 +62,10 @@ function createYearColumn(year, albums) {
   const albumSlot = document.createElement("div");
   albumSlot.className = "albums";
 
-  const yearAlbums = albums.filter((album) => album.year === year);
+  // Within a year the albums go by main genre, in the order of the genre chips, then by artist and title.
+  const order = genreOrder();
+  const yearAlbums = albums.filter((album) => album.year === year).sort((a, b) =>
+    order.indexOf(genresOf(a)[0]) - order.indexOf(genresOf(b)[0]) || a.artist.localeCompare(b.artist) || a.title.localeCompare(b.title));
   yearAlbums.forEach((album) => albumSlot.appendChild(createAlbumCard(album)));
 
   const count = document.createElement("div");
@@ -519,10 +533,7 @@ function createChip(label, genre) {
 filtersEl.appendChild(createChip("all", "all"));
 // Only genres that at least one album has get a chip: the ones with the most albums first,
 // and last the ones that are no album's main genre (the first tag).
-const genreCount = (genre) => ALBUMS.filter((album) => genresOf(album).includes(genre)).length;
-const isMain = (genre) => ALBUMS.some((album) => genresOf(album)[0] === genre);
-GENRES.filter((genre) => genreCount(genre) > 0)
-  .sort((a, b) => isMain(b) - isMain(a) || genreCount(b) - genreCount(a))
+genreOrder()
   .forEach((genre) => filtersEl.appendChild(createChip(genre, genre)));
 
 filtersEl.appendChild(moreGenres);
