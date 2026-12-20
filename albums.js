@@ -299,7 +299,7 @@ const ALBUMS = [
     artist: "Dark Lunacy",
     title: "Silent Storm",
     year: 1998,
-    cover: null, // EP, no cover found yet, a text placeholder is shown
+    cover: "covers/dark-lunacy--silent-storm.jpg",
   },
   {
     artist: "Dark Lunacy",
@@ -419,7 +419,7 @@ const ALBUMS = [
     artist: "Elbereth",
     title: "...And Other Reasons",
     year: 1995,
-    cover: null, // no cover found yet, a text placeholder is shown
+    cover: "covers/elbereth--and-other-reasons.jpg",
   },
   {
     artist: "Funeral",
@@ -455,7 +455,7 @@ const ALBUMS = [
     artist: "Rain Fell Within",
     title: "Refuge",
     year: 2002,
-    cover: null, // no cover found yet, a text placeholder is shown
+    cover: "covers/rain-fell-within--refuge.jpg",
   },
   {
     artist: "Darkher",
@@ -761,7 +761,7 @@ const ALBUMS = [
     artist: "Via Mistica",
     title: "Fallen Angels",
     year: 2004,
-    cover: null, // no cover found yet, a text placeholder is shown
+    cover: "covers/via-mistica--fallen-angels.jpg",
   },
   {
     artist: "Elnordia",
@@ -773,7 +773,7 @@ const ALBUMS = [
     artist: "Autumn Tears",
     title: "Love Poems for Dying Children Act 1",
     year: 1996,
-    cover: null, // no cover found yet, a text placeholder is shown
+    cover: "covers/autumn-tears--love-poems-for-dying-children-act-1.jpg",
   },
   {
     artist: "7th Moon",
@@ -796,7 +796,7 @@ const ALBUMS = [
   { artist: "Candlemass", title: "Nightfall", year: 1987, cover: "covers/candlemass--nightfall.jpg" },
   { artist: "Amorphis", title: "Tales from the Thousand Lakes", year: 1994, cover: "covers/amorphis--tales-from-the-thousand-lakes.jpg" },
   { artist: "Moonspell", title: "Wolfheart", year: 1995, cover: "covers/moonspell--wolfheart.jpg" },
-  { artist: "Colosseum", title: "Chapter 1: Delirium", year: 2007, cover: null },
+  { artist: "Colosseum", title: "Chapter 1: Delirium", year: 2007, cover: "covers/colosseum--chapter-1-delirium.jpg" },
   { artist: "Haggard", title: "And Thou Shalt Trust... the Seer", year: 1997, cover: "covers/haggard--and-thou-shalt-trust-the-seer.jpg" },
   { artist: "Haggard", title: "Awaking the Centuries", year: 2000, cover: "covers/haggard--awaking-the-centuries.jpg" },
   { artist: "Haggard", title: "Eppur si muove", year: 2004, cover: "covers/haggard--eppur-si-muove.jpg" },
