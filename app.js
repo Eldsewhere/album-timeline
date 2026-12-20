@@ -59,6 +59,9 @@ function createYearColumn(year, albums) {
 
   if (yearAlbums.length > 0) {
     column.classList.add("has-albums");
+    label.tabIndex = 0;
+    label.setAttribute("role", "button");
+    label.title = `Show only ${year}`;
     count.textContent = `${yearAlbums.length} ${yearAlbums.length === 1 ? "album" : "albums"}`;
   }
 
@@ -482,9 +485,25 @@ GENRES.filter((genre) => ALBUMS.some((album) => genresOf(album).includes(genre))
 
 filtersEl.appendChild(moreGenres);
 
-searchEl.addEventListener("input", () => {
-  searchWords = plain(searchEl.value).split(/\s+/).filter(Boolean);
+function search(text) {
+  searchEl.value = text;
+  searchWords = plain(text).split(/\s+/).filter(Boolean);
   refresh();
+}
+searchEl.addEventListener("input", () => search(searchEl.value));
+
+// A year on the timeline: click it to show only that year, click it again to bring the others back.
+function pickYear(event) {
+  const label = event.target.closest(".year.has-albums .year-label");
+  if (!label) return;
+  const year = label.parentNode.dataset.year;
+  search(searchEl.value.trim() === year ? "" : year);
+}
+timelineEl.addEventListener("click", pickYear);
+timelineEl.addEventListener("keydown", (e) => {
+  if (e.key !== "Enter" && e.key !== " ") return;
+  e.preventDefault();
+  pickYear(e);
 });
 
 VOCALS.forEach((vocal) => vocalFiltersEl.appendChild(createVocalChip(vocal)));

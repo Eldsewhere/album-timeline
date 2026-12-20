@@ -845,3 +845,11 @@ h1 {
 .narrowed .decade.no-albums {
   display: none;
 }
+
+.year.has-albums .year-label {
+  cursor: pointer;
+}
+
+.year.has-albums .year-label:hover {
+  text-decoration: underline;
+}
