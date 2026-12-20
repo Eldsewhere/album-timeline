@@ -94,7 +94,7 @@ const ARTIST_VOCALS = {
   "Saturnus": "mh mc",
   "Savn": "fc mc mh",
   "Shape of Despair": {
-    "Shades of...": "mh fc", "Angels of Distress": "mh fc", "Illusion's Play": "mh mc fc", "Shape of Despair": "mh fc",
+    "Shades of...": "mh fc", "Angels of Distress": "mh fc", "Illusion's Play": "mh mc fc", "Monotony Fields": "mh fc",
   },
   "Sigh": { "Infidel Art": "mh mc", "Ghastly Funeral Theatre": "mh", "Scenario IV: Dread Dreams": "mh mc fc" },
   "Silentium": "mh mc fc",

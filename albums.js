@@ -411,9 +411,9 @@ const ALBUMS = [
   },
   {
     artist: "Shape of Despair",
-    title: "Shape of Despair",
-    year: 2005,
-    cover: "covers/shape-of-despair--shape-of-despair.jpg",
+    title: "Monotony Fields",
+    year: 2015,
+    cover: "covers/shape-of-despair--monotony-fields.jpg",
   },
   {
     artist: "Elbereth",

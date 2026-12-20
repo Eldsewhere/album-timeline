@@ -114,7 +114,7 @@ const RELEASED = {
   "Shape of Despair | Angels of Distress": "2001-09",
   "Shape of Despair | Illusion's Play": "2004-09",
   "Shape of Despair | Shades of...": "2000-09",
-  "Shape of Despair | Shape of Despair": "2005-08",
+  "Shape of Despair | Monotony Fields": "2015-06",
   "Sigh | Ghastly Funeral Theatre": "1997-04",
   "Sigh | Infidel Art": "1995-10",
   "Silentium | Infinita Plango Vulnera": "1999-03",
