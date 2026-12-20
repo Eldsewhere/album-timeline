@@ -760,24 +760,27 @@ h1 {
   .filters { gap: 8px 20px; margin-top: 12px; }
   .filter-group { gap: 6px; }
 
-  /* The handle under the filters: drag it up or down to resize them */
+  /* The grip under the filters: drag it to resize them, tap it to fold them away or bring them back */
   .filters-grip {
     display: block;
-    height: 22px;
+    flex: none;
+    height: 16px;
     margin: 4px -16px -12px;
     cursor: ns-resize;
     touch-action: none;
   }
-  .filters-grip::after {
+  .filters-grip::before {
     content: "";
     display: block;
     width: 40px;
     height: 4px;
-    margin: 9px auto 0;
+    margin: 6px auto 0;
     border-radius: 2px;
     background: #4a4252;
   }
-  .filters-grip:focus-visible::after { background: var(--text); }
+  .filters-grip:focus-visible::before { background: var(--text); }
+  .filters { max-height: var(--filters-h, none); overflow-y: auto; }
+  body.filters-min .filters { display: none; }
 
   /* The album popover: a panel across the bottom of the screen, the cover beside the text */
   .album-popover {

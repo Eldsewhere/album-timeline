@@ -630,48 +630,40 @@ viewControls.append(
 
 refresh();
 
-// Phones: the bar of filters can be dragged taller or shorter (or folded away) by its handle; the height is kept.
-const filtersBox = document.querySelector(".filters");
-const filtersGrip = document.getElementById("filters-grip");
-const phoneQuery = matchMedia("(max-width: 720px)");
-const HEIGHT_KEY = "album-timeline-filters-height";
-
-function setFiltersHeight(px) {
-  if (px === null || !phoneQuery.matches) {
-    filtersBox.style.maxHeight = "";
-    filtersBox.style.overflowY = "";
-    return;
-  }
-  const height = Math.max(0, Math.min(px, filtersBox.scrollHeight));
-  filtersBox.style.maxHeight = `${height}px`;
-  filtersBox.style.overflowY = "auto";
-  filtersGrip.setAttribute("aria-valuenow", Math.round(height));
+// Phones: the grip under the filters resizes them by dragging; a tap on it folds them away or brings them back,
+// and so does dragging it up almost to the top.
+{
+  const grip = document.getElementById("filters-grip"), box = document.querySelector(".filters");
+  const setMin = (min) => {
+    document.body.classList.toggle("filters-min", min);
+    grip.setAttribute("aria-expanded", String(!min));
+  };
+  let drag = null, frame = 0;
+  grip.addEventListener("pointerdown", (e) => {
+    drag = { y: e.clientY, h: box.getBoundingClientRect().height, moved: false };
+    grip.setPointerCapture(e.pointerId);
+    e.preventDefault();
+  });
+  grip.addEventListener("pointermove", (e) => {
+    if (!drag) return;
+    if (Math.abs(e.clientY - drag.y) > 5) drag.moved = true;
+    if (!drag.moved) return;
+    if (document.body.classList.contains("filters-min")) { setMin(false); drag.h = 0; }
+    const h = Math.min(box.scrollHeight, Math.max(0, drag.h + e.clientY - drag.y));
+    if (!frame) frame = requestAnimationFrame(() => { frame = 0; box.style.setProperty("--filters-h", h + "px"); });
+    drag.last = h;
+  });
+  const end = () => {
+    if (!drag) return;
+    const tap = !drag.moved, last = drag.last;
+    drag = null;
+    if (tap) setMin(!document.body.classList.contains("filters-min"));
+    // dragged almost to the top: fold them away
+    else if (last < 40) { box.style.removeProperty("--filters-h"); setMin(true); }
+  };
+  grip.addEventListener("pointerup", end);
+  grip.addEventListener("pointercancel", end);
+  grip.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setMin(!document.body.classList.contains("filters-min")); }
+  });
 }
-const savedHeight = Number(localStorage.getItem(HEIGHT_KEY));
-const keepHeight = (px) => { try { px === null ? localStorage.removeItem(HEIGHT_KEY) : localStorage.setItem(HEIGHT_KEY, px); } catch {} };
-if (savedHeight) setFiltersHeight(savedHeight);
-phoneQuery.addEventListener("change", () => setFiltersHeight(savedHeight || null));
-
-let dragFrom = null;
-filtersGrip.addEventListener("pointerdown", (e) => {
-  dragFrom = { y: e.clientY, height: filtersBox.getBoundingClientRect().height };
-  filtersGrip.setPointerCapture(e.pointerId);
-});
-filtersGrip.addEventListener("pointermove", (e) => {
-  if (dragFrom) setFiltersHeight(dragFrom.height + e.clientY - dragFrom.y);
-});
-const endDrag = () => {
-  if (!dragFrom) return;
-  dragFrom = null;
-  keepHeight(Math.round(filtersBox.getBoundingClientRect().height));
-};
-filtersGrip.addEventListener("pointerup", endDrag);
-filtersGrip.addEventListener("pointercancel", endDrag);
-filtersGrip.addEventListener("keydown", (e) => {
-  const step = { ArrowUp: -24, ArrowDown: 24 }[e.key];
-  if (!step) return;
-  e.preventDefault();
-  setFiltersHeight(filtersBox.getBoundingClientRect().height + step);
-  keepHeight(Math.round(filtersBox.getBoundingClientRect().height));
-});
-filtersGrip.addEventListener("dblclick", () => { setFiltersHeight(null); keepHeight(null); }); // back to the whole bar
