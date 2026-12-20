@@ -16,6 +16,8 @@ function renderTimeline(container, albums) {
     const to = Math.min(decadeStart + 9, END_YEAR);
     const decadeCount = albums.filter((album) => album.year >= from && album.year <= to).length;
 
+    decade.classList.toggle("no-albums", decadeCount === 0);
+
     const header = document.createElement("div");
     header.className = "decade-header";
     header.innerHTML = `<span class="decade-name"></span><span class="decade-count"></span>`;
@@ -355,6 +357,8 @@ function visibleAlbums() {
 
 function refresh() {
   renderTimeline(timelineEl, visibleAlbums());
+  // With a filter or a search on, the years and decades that have no album left are hidden.
+  document.body.classList.toggle("narrowed", activeGenres.size + activeVocals.size + searchWords.length > 0);
 
   filtersEl.querySelectorAll(".chip").forEach((chip) => {
     const genre = chip.dataset.genre;

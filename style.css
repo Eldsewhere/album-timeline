@@ -839,3 +839,9 @@ h1 {
   outline: 2px solid currentColor;
   outline-offset: 2px;
 }
+
+/* Narrowed by a filter or the search: years and decades with nothing left are left out */
+.narrowed .year:not(.has-albums),
+.narrowed .decade.no-albums {
+  display: none;
+}
