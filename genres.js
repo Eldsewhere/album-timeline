@@ -74,6 +74,7 @@ const ARTIST_GENRES = {
   "Myrkur": ["black", "gothic", "doom", "symphonic", "folk"],
   "Nightsky Bequest": ["gothic"],
   "Novembre": ["gothic", "doom"],
+  "Nox Arcana": [],
   "October Tide": ["doom", "melodic"],
   "On Thorns I Lay": ["doom", "gothic"],
   "Opia": ["doom", "gothic"],

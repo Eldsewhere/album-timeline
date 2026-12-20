@@ -96,6 +96,7 @@ const RELEASED = {
   "Myrkur | Folkesange": "2020-03",
   "Novembre | Classica": "2000-01",
   "Novembre | Novembrine Waltz": "2001-10",
+  "Nox Arcana | Winter's Knight": "2005-07",
   "On Thorns I Lay | Crystal Tears": "1999-10",
   "Opia | I Welcome Thee, Eternal Sleep": "2025-04",
   "Paradise Lost | Ascension": "2025-09",

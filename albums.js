@@ -852,4 +852,10 @@ const ALBUMS = [
     year: 1996,
     cover: "covers/embrace--coven-the-eternal.jpg",
   },
+  {
+    artist: "Nox Arcana",
+    title: "Winter's Knight",
+    year: 2005,
+    cover: "covers/nox-arcana--winter-s-knight.jpg",
+  },
 ];
