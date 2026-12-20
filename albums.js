@@ -789,7 +789,6 @@ const ALBUMS = [
   { artist: "Devil Doll", title: "The Girl Who Was... Death", year: 1989, cover: "covers/devil-doll--the-girl-who-was-death.jpg" },
   { artist: "Devil Doll", title: "Eliogabalus", year: 1990, cover: "covers/devil-doll--eliogabalus.jpg" },
   { artist: "Devil Doll", title: "Sacrilegium", year: 1992, cover: "covers/devil-doll--sacrilegium.jpg" },
-  { artist: "Devil Doll", title: "The Sacrilege of Fatal Arms", year: 1993, cover: "covers/devil-doll--the-sacrilege-of-fatal-arms.jpg" },
   { artist: "Mount Salem", title: "Endless", year: 2014, cover: "covers/mount-salem--endless.jpg" },
   { artist: "The Doomsday Kingdom", title: "The Doomsday Kingdom", year: 2017, cover: "covers/the-doomsday-kingdom--the-doomsday-kingdom.jpg" },
   { artist: "Candlemass", title: "Epicus Doomicus Metallicus", year: 1986, cover: "covers/candlemass--epicus-doomicus-metallicus.jpg" },

@@ -54,7 +54,6 @@ const RELEASED = {
   "Devil Doll | Eliogabalus": "1990-05",
   "Devil Doll | Sacrilegium": "1992-05",
   "Devil Doll | The Girl Who Was... Death": "1989-03",
-  "Devil Doll | The Sacrilege of Fatal Arms": "1993-01",
   "Diablo Swing Orchestra | Sing-Along Songs for the Damned & Delirious": "2009-09",
   "Diablo Swing Orchestra | The Butcher's Ballroom": "2006-08",
   "Dool | Summerland": "2020-04",
