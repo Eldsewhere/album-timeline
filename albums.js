@@ -858,4 +858,40 @@ const ALBUMS = [
     year: 2005,
     cover: "covers/nox-arcana--winter-s-knight.jpg",
   },
+  {
+    artist: "Ad Infinitum",
+    title: "Chapter I: Monarchy",
+    year: 2020,
+    cover: "covers/ad-infinitum--chapter-i-monarchy.jpg",
+  },
+  {
+    artist: "Blood Ceremony",
+    title: "Living with the Ancients",
+    year: 2011,
+    cover: "covers/blood-ceremony--living-with-the-ancients.jpg",
+  },
+  {
+    artist: "Blood Ceremony",
+    title: "The Eldritch Dark",
+    year: 2013,
+    cover: "covers/blood-ceremony--the-eldritch-dark.jpg",
+  },
+  {
+    artist: "My Dying Bride",
+    title: "Feel the Misery",
+    year: 2015,
+    cover: "covers/my-dying-bride--feel-the-misery.jpg",
+  },
+  {
+    artist: "My Dying Bride",
+    title: "Songs of Darkness, Words of Light",
+    year: 2004,
+    cover: "covers/my-dying-bride--songs-of-darkness-words-of-light.jpg",
+  },
+  {
+    artist: "Dead Can Dance",
+    title: "Wake",
+    year: 2002,
+    cover: "covers/dead-can-dance--wake.jpg",
+  },
 ];

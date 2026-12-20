@@ -2,6 +2,7 @@
 // From MusicBrainz (node scripts/release-dates.mjs adds the missing ones); some set by hand.
 const RELEASED = {
   "7th Moon | Alter Alma": "2002-02",
+  "Ad Infinitum | Chapter I: Monarchy": "2020-04",
   "After Forever | After Forever": "2007-04",
   "After Forever | Decipher": "2001-12",
   "Alunah | Solennial": "2017-03",
@@ -21,6 +22,8 @@ const RELEASED = {
   "Avatarium | Avatarium": "2013-11",
   "Avatarium | The Girl with the Raven Mask": "2015-10",
   "Blackthorn | Gossamer Witchcraft": "2009-11",
+  "Blood Ceremony | Living with the Ancients": "2011-03",
+  "Blood Ceremony | The Eldritch Dark": "2013-05",
   "Candlemass | Epicus Doomicus Metallicus": "1986-06",
   "Candlemass | Nightfall": "1987-11",
   "Chalice | Chronicles of Dysphoria": "2000-04",
@@ -37,6 +40,7 @@ const RELEASED = {
   "Darkwell | Suspiria": "2000-09",
   "Dawn of Solace | Waves": "2020-01",
   "Dead Can Dance | Dead Can Dance": "1984-02",
+  "Dead Can Dance | Wake": "2002-09",
   "Dead Can Dance | Within the Realm of a Dying Sun": "1987-07",
   "Decoryah | Fall-Dark Waters": "1996-06",
   "Decoryah | Wisdom Floats": "1995-05",
@@ -91,6 +95,8 @@ const RELEASED = {
   "Mount Salem | Endless": "2014-03",
   "My Dying Bride | Like Gods of the Sun": "1996-10",
   "My Dying Bride | The Angel and the Dark River": "1995-05",
+  "My Dying Bride | Feel the Misery": "2015-09",
+  "My Dying Bride | Songs of Darkness, Words of Light": "2004-02",
   "My Dying Bride | The Light at the End of the World": "1999-10",
   "My Dying Bride | Turn Loose the Swans": "1993-10",
   "Myrkur | Folkesange": "2020-03",

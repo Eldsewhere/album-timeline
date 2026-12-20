@@ -7,6 +7,7 @@
 // Blackthorn (female harsh parts?), Tribunal (harsh vocals may be shared by both singers).
 const ARTIST_VOCALS = {
   "7th Moon": "fc fh",
+  "Ad Infinitum": "fc fh",
   "After Forever": { "Decipher": "fc mh mc", "After Forever": "fc mh" },
   "Alunah": "fc",
   "Amorphis": "mh mc",
@@ -20,6 +21,7 @@ const ARTIST_VOCALS = {
   "Ava Inferi": { "Blood of Bacchus": "fc mc", "Onyx": "fc" },
   "Avatarium": "fc",
   "Blackthorn": "fc mh",
+  "Blood Ceremony": "fc",
   "Candlemass": "mc",
   "Chalice": "fc mh",
   "Chthonic": "mh mc",
@@ -75,7 +77,7 @@ const ARTIST_VOCALS = {
   "Mount Salem": "fc",
   "My Dying Bride": {
     "Turn Loose the Swans": "mc mh", "The Angel and the Dark River": "mc", "Like Gods of the Sun": "mc",
-    "The Light at the End of the World": "mc mh",
+    "The Light at the End of the World": "mc mh", "Songs of Darkness, Words of Light": "mc mh", "Feel the Misery": "mc mh",
   },
   "Myrkur": "fc",
   "Nightsky Bequest": "fc",

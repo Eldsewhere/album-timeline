@@ -15,6 +15,7 @@ const GENRES = ["doom", "gothic", "black", "symphonic", "darkwave", "melodic", "
 
 const ARTIST_GENRES = {
   "7th Moon": ["doom", "gothic"],
+  "Ad Infinitum": ["symphonic", "melodic"],
   "After Forever": ["symphonic", "gothic"],
   "Alunah": ["doom"],
   "Amorphis": ["doom", "symphonic", "melodic", "folk"],
@@ -28,6 +29,7 @@ const ARTIST_GENRES = {
   "Ava Inferi": ["gothic", "doom"],
   "Avatarium": ["doom"],
   "Blackthorn": ["symphonic", "black"],
+  "Blood Ceremony": ["doom", "folk"],
   "Candlemass": ["doom"],
   "Chalice": ["gothic", "doom"],
   "Chthonic": ["black", "melodic", "folk"],
