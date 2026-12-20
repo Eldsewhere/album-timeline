@@ -484,7 +484,8 @@ function createChip(label, genre) {
     only.className = "only-btn";
     only.setAttribute("role", "button");
     only.tabIndex = 0;
-    only.textContent = "Only";
+    const onlyCount = ALBUMS.filter((album) => genresOf(album).length === 1 && genresOf(album)[0] === genre).length;
+    only.textContent = `Only ${onlyCount}`;
     const pick = (e) => {
       e.stopPropagation();
       onlyGenre = !(onlyGenre && activeGenres.has(genre));
