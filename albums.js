@@ -954,4 +954,40 @@ const ALBUMS = [
     year: 2010,
     cover: "covers/ophelia--do-sympathy-with-your-fantasy.jpg",
   },
+  {
+    artist: "Dool",
+    title: "Summerland",
+    year: 2020,
+    cover: "covers/dool--summerland.jpg",
+  },
+  {
+    artist: "Hamferð",
+    title: "Evst",
+    year: 2013,
+    cover: "covers/hamferd--evst.jpg",
+  },
+  {
+    artist: "Blackbriar",
+    title: "We'd Rather Burn (EP)",
+    year: 2018,
+    cover: "covers/blackbriar--we-d-rather-burn.jpg",
+  },
+  {
+    artist: "Officium Triste",
+    title: "The Death of Gaia",
+    year: 2019,
+    cover: "covers/officium-triste--the-death-of-gaia.jpg",
+  },
+  {
+    artist: "Darling Violetta",
+    title: "The Kill You (EP)",
+    year: 1999,
+    cover: "covers/darling-violetta--the-kill-you.jpg",
+  },
+  {
+    artist: "Symphonian",
+    title: "Incarnation of Reality",
+    year: 2011,
+    cover: "covers/symphonian--incarnation-of-reality.jpg",
+  },
 ];

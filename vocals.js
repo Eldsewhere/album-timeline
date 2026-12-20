@@ -42,6 +42,7 @@ const ARTIST_VOCALS = {
   "Delain": "fc mh",
   "Devil Doll": "mc",
   "Diablo Swing Orchestra": "fc mc",
+  "Dool": "fc",
   "Draconian": {
     "Arcane Rain Fell": "mh fc", "Turning Season Within": "mh fc", "Sovran": "mh fc mc",
     "Under a Godless Veil": "mh fc",
@@ -58,6 +59,7 @@ const ARTIST_VOCALS = {
   "Funeral": "fc mh",
   "Galadriel": "fc mh",
   "Haggard": "mh mc fc",
+  "Hamferð": "mh mc",
   "Hanging Garden": "mc mh fc",
   "Hyubris": "fc",
   "Katatonia": {
@@ -89,6 +91,7 @@ const ARTIST_VOCALS = {
   "Nightsky Bequest": "fc",
   "Novembre": { "Classica": "mc mh", "Novembrine Waltz": "mc mh fc" },
   "October Tide": "mh",
+  "Officium Triste": "mh mc",
   "On Thorns I Lay": "mc fc",
   "Ophelia": "fc",
   "Opia": "fc fh",
@@ -112,6 +115,7 @@ const ARTIST_VOCALS = {
   "Slumber": "mh fc",
   "Suldusk": { "Lunar Falls": "fc fh", "Anthesis": "fc fh mc" },
   "Swallow the Sun": { "When a Shadow Is Forced into the Light": "mh mc", "Moonflowers": "mh mc fc" },
+  "Symphonian": "fc mh",
   "The 3rd and the Mortal": "fc",
   "The Agonist": "fc fh",
   "The Doomsday Kingdom": "mc",
