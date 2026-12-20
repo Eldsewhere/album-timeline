@@ -462,6 +462,10 @@ function createChip(label, genre) {
   chip.dataset.genre = genre;
   if (genre !== "all") chip.classList.add(`genre-${genre}`);
   chip.textContent = label;
+  const count = document.createElement("span"); // how many albums have this genre
+  count.className = "chip-count";
+  count.textContent = genre === "all" ? ALBUMS.length : ALBUMS.filter((album) => genresOf(album).includes(genre)).length;
+  chip.appendChild(count);
   chip.addEventListener("click", () => {
     if (genre === "all") {
       activeGenres.clear();

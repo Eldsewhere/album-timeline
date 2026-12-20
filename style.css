@@ -853,3 +853,11 @@ h1 {
 .year.has-albums .year-label:hover {
   text-decoration: underline;
 }
+
+/* Number of albums in a genre, next to its name */
+.chip-count {
+  margin-left: -2px;
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.6;
+}
