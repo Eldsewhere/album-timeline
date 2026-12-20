@@ -448,6 +448,10 @@ function createVocalChip(vocal) {
   chip.className = "chip vocal-chip";
   chip.dataset.vocal = vocal;
   chip.textContent = vocal;
+  const count = document.createElement("span"); // how many albums have this voice
+  count.className = "chip-count";
+  count.textContent = ALBUMS.filter((album) => matchesVocals(album, new Set([vocal]))).length;
+  chip.appendChild(count);
   chip.addEventListener("click", () => {
     if (!activeVocals.delete(vocal)) activeVocals.add(vocal);
     refresh();
