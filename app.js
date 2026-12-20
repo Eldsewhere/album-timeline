@@ -487,8 +487,10 @@ function createChip(label, genre) {
 }
 
 filtersEl.appendChild(createChip("all", "all"));
-// Only genres that at least one album has get a chip.
-GENRES.filter((genre) => ALBUMS.some((album) => genresOf(album).includes(genre)))
+// Only genres that at least one album has get a chip, the ones with the most albums first.
+const genreCount = (genre) => ALBUMS.filter((album) => genresOf(album).includes(genre)).length;
+GENRES.filter((genre) => genreCount(genre) > 0)
+  .sort((a, b) => genreCount(b) - genreCount(a))
   .forEach((genre) => filtersEl.appendChild(createChip(genre, genre)));
 
 filtersEl.appendChild(moreGenres);
