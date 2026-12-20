@@ -173,6 +173,7 @@ const RELEASED = {
   "Tristania | Widow's Weeds": "1998-03",
   "Unshine | Earth Magick": "2005-04",
   "Unshine | The Enigma of Immortals": "2008-04",
+  "Valentine Wolfe | The Crimson Masquerade": "2010-11",
   "Veil of Secrets | Dead Poetry": "2020-11",
   "Via Mistica | Fallen Angels": "2004-06",
   "Wine From Tears | Through the Eyes of a Mad": "2009-03",

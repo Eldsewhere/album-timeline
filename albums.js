@@ -1012,4 +1012,10 @@ const ALBUMS = [
     year: 2011,
     cover: "covers/colosseum--chapter-3-parasomnia.jpg",
   },
+  {
+    artist: "Valentine Wolfe",
+    title: "The Crimson Masquerade",
+    year: 2010,
+    cover: "covers/valentine-wolfe--the-crimson-masquerade.jpg",
+  },
 ];

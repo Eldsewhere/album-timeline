@@ -133,6 +133,7 @@ const ARTIST_VOCALS = {
   "Tribunal": "fc mh",
   "Tristania": "fc mc mh",
   "Unshine": "fc",
+  "Valentine Wolfe": "fc mc",
   "Veil of Secrets": "fc mh",
   "Via Mistica": "fc mh",
   "Wine From Tears": "mh mc fc",

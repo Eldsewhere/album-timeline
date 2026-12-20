@@ -121,6 +121,7 @@ const ARTIST_GENRES = {
   "Tribunal": ["black", "gothic"],
   "Tristania": ["gothic", "doom", "symphonic"],
   "Unshine": ["gothic", "symphonic"],
+  "Valentine Wolfe": ["gothic", "symphonic"],
   "Veil of Secrets": ["doom", "gothic"],
   "Via Mistica": ["doom", "gothic"],
   "Wine From Tears": ["doom", "melodic"],
