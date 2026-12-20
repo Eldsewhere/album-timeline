@@ -337,10 +337,20 @@ const filtersEl = document.getElementById("genre-filters");
 const vocalFiltersEl = document.getElementById("vocal-filters");
 const activeGenres = new Set();
 const activeVocals = new Set();
+const searchEl = document.getElementById("search");
+let searchWords = []; // what is typed, lowercased and without accents, split into words
+
+const LETTERS = { "ð": "d", "þ": "th", "ø": "o", "æ": "ae", "œ": "oe", "ł": "l", "ß": "ss" }; // letters with no accent to strip
+const plain = (text) => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[ðþøæœłß]/g, (c) => LETTERS[c]);
+function matchesSearch(album) {
+  if (searchWords.length === 0) return true;
+  const text = plain(`${album.artist} ${album.title}`);
+  return searchWords.every((word) => text.includes(word));
+}
 
 function visibleAlbums() {
   return ALBUMS.filter((album) =>
-    (activeGenres.size === 0 || genresOf(album).some((g) => activeGenres.has(g))) && matchesVocals(album, activeVocals));
+    matchesSearch(album) && (activeGenres.size === 0 || genresOf(album).some((g) => activeGenres.has(g))) && matchesVocals(album, activeVocals));
 }
 
 function refresh() {
@@ -348,7 +358,7 @@ function refresh() {
 
   filtersEl.querySelectorAll(".chip").forEach((chip) => {
     const genre = chip.dataset.genre;
-    setChip(chip, genre === "all" ? activeGenres.size + activeVocals.size === 0 : activeGenres.has(genre));
+    setChip(chip, genre === "all" ? activeGenres.size + activeVocals.size + searchWords.length === 0 : activeGenres.has(genre));
   });
   vocalFiltersEl.querySelectorAll(".chip").forEach((chip) => setChip(chip, activeVocals.has(chip.dataset.vocal)));
   fitGenres();
@@ -449,6 +459,8 @@ function createChip(label, genre) {
     if (genre === "all") {
       activeGenres.clear();
       activeVocals.clear();
+      searchEl.value = "";
+      searchWords = [];
     } else if (activeGenres.has(genre)) {
       activeGenres.delete(genre);
     } else {
@@ -465,6 +477,11 @@ GENRES.filter((genre) => ALBUMS.some((album) => genresOf(album).includes(genre))
   .forEach((genre) => filtersEl.appendChild(createChip(genre, genre)));
 
 filtersEl.appendChild(moreGenres);
+
+searchEl.addEventListener("input", () => {
+  searchWords = plain(searchEl.value).split(/\s+/).filter(Boolean);
+  refresh();
+});
 
 VOCALS.forEach((vocal) => vocalFiltersEl.appendChild(createVocalChip(vocal)));
 
