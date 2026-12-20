@@ -344,7 +344,7 @@ const LETTERS = { "ð": "d", "þ": "th", "ø": "o", "æ": "ae", "œ": "oe", "ł"
 const plain = (text) => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[ðþøæœłß]/g, (c) => LETTERS[c]);
 function matchesSearch(album) {
   if (searchWords.length === 0) return true;
-  const text = plain(`${album.artist} ${album.title}`);
+  const text = plain(`${album.artist} ${album.title} ${album.year}`);
   return searchWords.every((word) => text.includes(word));
 }
 
