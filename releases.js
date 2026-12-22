@@ -8,6 +8,7 @@ const RELEASED = {
   "Alunah | Solennial": "2017-03",
   "Alunah | White Hoarhound": "2012-09",
   "Amberian Dawn | Circus Black": "2012-02",
+  "Amederia | Sometimes We Have Wings...": "2008-10",
   "Amorphis | Tales from the Thousand Lakes": "1994-07",
   "Anathema | Alternative 4": "1998-06",
   "Anathema | Eternity": "1996-11",

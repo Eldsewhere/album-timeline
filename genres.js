@@ -22,6 +22,7 @@ const ARTIST_GENRES = {
   "After Forever": ["symphonic", "gothic"],
   "Alunah": ["doom"],
   "Amberian Dawn": ["symphonic", "melodic"],
+  "Amederia": ["gothic", "doom"],
   "Amorphis": ["doom", "symphonic", "melodic", "folk", "death"],
   "Anathema": ["gothic", "doom", "death"],
   "Angellore": ["doom", "gothic", "death"],

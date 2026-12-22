@@ -1071,4 +1071,10 @@ const ALBUMS = [
     year: 2010,
     cover: "covers/a-pale-horse-named-death--and-hell-will-follow-me.jpg",
   },
+  {
+    artist: "Amederia",
+    title: "Sometimes We Have Wings...",
+    year: 2008,
+    cover: "covers/amederia--sometimes-we-have-wings.jpg",
+  },
 ];

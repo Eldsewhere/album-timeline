@@ -1536,5 +1536,17 @@
    "https://metal.academy/releases/9932",
    "https://metalreviews.com/reviews/album/fallout"
   ]
+ },
+ "Amederia": {
+  "genres": [
+   "gothic",
+   "doom"
+  ],
+  "labels": [
+   "gothic doom metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/93389500-cad4-4b8c-ae16-d3068eba74da"
+  ]
  }
 }
