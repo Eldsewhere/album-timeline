@@ -78,7 +78,6 @@ const VOCALISTS = {
   "Forest Stream": "Sonm the Darkest",
   "Funeral": "Hanne Hukkelberg, Kjetil Ottersen | Øystein Rustad",
   "Haggard": {
-    "And Thou Shalt Trust... the Seer": "Asis Nasseri, Karin Bodenmüller, Sasema, Florian Schnellinger | Jürgen Sum, Ulrich Hermann, Hermann F. Latka",
     "Awaking the Centuries": "Asis Nasseri, Karin Bodenmüller, Fiffi Fuhrmann",
     "Eppur si muove": "Asis Nasseri, Gaby Koss, Veronika Kramheller, Susanne Ehlers, Fiffi Fuhrmann, Andreas Peschke, Matthias Utz | Saverio Belli, Laura Belli, Maria Klaus",
   },

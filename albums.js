@@ -796,7 +796,6 @@ const ALBUMS = [
   { artist: "Amorphis", title: "Tales from the Thousand Lakes", year: 1994, cover: "covers/amorphis--tales-from-the-thousand-lakes.jpg" },
   { artist: "Moonspell", title: "Wolfheart", year: 1995, cover: "covers/moonspell--wolfheart.jpg" },
   { artist: "Colosseum", title: "Chapter 1: Delirium", year: 2007, cover: "covers/colosseum--chapter-1-delirium.jpg" },
-  { artist: "Haggard", title: "And Thou Shalt Trust... the Seer", year: 1997, cover: "covers/haggard--and-thou-shalt-trust-the-seer.jpg" },
   { artist: "Haggard", title: "Awaking the Centuries", year: 2000, cover: "covers/haggard--awaking-the-centuries.jpg" },
   { artist: "Haggard", title: "Eppur si muove", year: 2004, cover: "covers/haggard--eppur-si-muove.jpg" },
   { artist: "Hyubris", title: "Forja", year: 2009, cover: "covers/hyubris--forja.jpg" },

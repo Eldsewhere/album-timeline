@@ -71,7 +71,6 @@ const RELEASED = {
   "Flowing Tears & Withered Flowers | Joy Parade": "1998-02",
   "Flowing Tears | Jade": "2000-02",
   "Forest Stream | Tears of Mortal Solitude": "2003-01",
-  "Haggard | And Thou Shalt Trust... the Seer": "1997-11",
   "Haggard | Awaking the Centuries": "2000-02",
   "Haggard | Eppur si muove": "2004-04",
   "Hamferð | Evst": "2013-10",
