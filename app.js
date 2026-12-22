@@ -401,7 +401,7 @@ function refresh() {
   showFirstMatch();
 }
 
-// The genre chips keep to one row; the button at its end shows the others ("+3") and folds them again.
+// The genre chips keep to two rows; the button at its end shows the others ("+3") and folds them again.
 // Selected genres stay in the row: the others make room first.
 const moreGenres = document.createElement("button");
 moreGenres.type = "button";
@@ -417,7 +417,7 @@ function fitGenres() {
   const chips = [...filtersEl.querySelectorAll(".chip")];
   const oneRow = () => {
     const shown = [...filtersEl.children].filter((el) => !el.hidden);
-    return shown.at(-1).offsetTop < shown[0].offsetTop + shown[0].offsetHeight;
+    return new Set(shown.map((el) => el.offsetTop)).size <= 2; // fits in two rows
   };
   const label = (text, name) => {
     moreGenres.innerHTML = `<span>${text}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>`;
