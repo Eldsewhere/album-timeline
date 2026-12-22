@@ -176,7 +176,7 @@ const SERVICES = [
   },
   {
     name: "Metal Storm",
-    url: (q) => `https://www.google.com/search?q=site:metalstorm.net+${q}`, // Metal Storm's own search could not be reached
+    url: (q, album) => `https://metalstorm.net/bands/index.php?b_where=b.bandname&b_what=${encodeURIComponent(album.artist)}`,
     icon: '<circle cx="12" cy="12" r="11" fill="#8a1c1c"/><path d="M13.5 4.5L7.5 13h3.6l-1 6.5L16.5 11h-3.7z" fill="#fff"/>',
   },
   {
