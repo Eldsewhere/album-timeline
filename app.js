@@ -170,6 +170,16 @@ const SERVICES = [
     icon: '<circle cx="12" cy="12" r="11" fill="#333"/><circle cx="12" cy="12" r="7" fill="none" stroke="#fff" stroke-width="1.3"/><circle cx="12" cy="12" r="2.2" fill="#fff"/>',
   },
   {
+    name: "Metal Archives",
+    url: (q, album) => `https://www.metal-archives.com/search?searchString=${encodeURIComponent(album.title.replace(/ \(EP\)$/, ''))}&type=album_title`,
+    icon: '<circle cx="12" cy="12" r="11" fill="#1a1a1a" stroke="#888" stroke-width="1"/><path d="M12 5l1.4 5.1L18.5 12l-5.1 1.9L12 19l-1.4-5.1L5.5 12l5.1-1.9z" fill="#ddd"/>',
+  },
+  {
+    name: "Metal Storm",
+    url: (q) => `https://www.google.com/search?q=site:metalstorm.net+${q}`, // Metal Storm's own search could not be reached
+    icon: '<circle cx="12" cy="12" r="11" fill="#8a1c1c"/><path d="M13.5 4.5L7.5 13h3.6l-1 6.5L16.5 11h-3.7z" fill="#fff"/>',
+  },
+  {
     name: "Last.fm",
     url: (q) => `https://www.last.fm/search/albums?q=${q}`,
     icon: '<circle cx="12" cy="12" r="11" fill="#d51007"/><text x="12" y="16" text-anchor="middle" font-size="12" font-weight="700" font-family="system-ui, sans-serif" fill="#fff">as</text>',
@@ -303,7 +313,7 @@ function fillPopover(album) {
   const query = encodeURIComponent(`${album.artist} ${album.title}`);
   popoverEl.querySelector(".popover-links").replaceChildren(...SERVICES.map((service) => {
     const link = document.createElement("a");
-    link.href = service.url(query);
+    link.href = service.url(query, album);
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     link.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${service.icon}</svg><span>${service.name}</span>`;
