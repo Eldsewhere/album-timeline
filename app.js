@@ -165,6 +165,16 @@ const SERVICES = [
     icon: '<circle cx="12" cy="12" r="11" fill="#2f6db5"/><path d="M12 5.5l1.9 4.2 4.6.5-3.4 3.1.9 4.5-4-2.3-4 2.3.9-4.5-3.4-3.1 4.6-.5z" fill="#fff"/>',
   },
   {
+    name: "Metal Storm",
+    url: (q) => `https://metalstorm.net/search/?q=${q}`,
+    icon: '<circle cx="12" cy="12" r="11" fill="#8a1c1c"/><path d="M13.5 4.5L7.5 13h3.6l-1 6.5L16.5 11h-3.7z" fill="#fff"/>',
+  },
+  {
+    name: "Discogs",
+    url: (q) => `https://www.discogs.com/search/?q=${q}&type=release`,
+    icon: '<circle cx="12" cy="12" r="11" fill="#333"/><circle cx="12" cy="12" r="7" fill="none" stroke="#fff" stroke-width="1.3"/><circle cx="12" cy="12" r="2.2" fill="#fff"/>',
+  },
+  {
     name: "Last.fm",
     url: (q) => `https://www.last.fm/search/albums?q=${q}`,
     icon: '<circle cx="12" cy="12" r="11" fill="#d51007"/><text x="12" y="16" text-anchor="middle" font-size="12" font-weight="700" font-family="system-ui, sans-serif" fill="#fff">as</text>',

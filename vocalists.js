@@ -27,7 +27,7 @@ const VOCALISTS = {
   "Atrox": "Monika Edvardsen, Gersa",
   "Autumn Tears": "Erika Swinnich, Ted Tringo | Devon",
   "Ava Inferi": {
-    "Blood of Bacchus": "Carmen Susana Simões | Kristoffer Rygg",
+    "The Silhouette": "Carmen Susana Simões",
     "Onyx": "Carmen Susana Simões",
   },
   "Avatarium": "Jennie-Ann Smith",

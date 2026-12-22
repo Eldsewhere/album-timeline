@@ -20,7 +20,7 @@ const ARTIST_VOCALS = {
   "As Divine Grace": "fc",
   "Atrox": "fc mh",
   "Autumn Tears": "fc mc",
-  "Ava Inferi": { "Blood of Bacchus": "fc mc", "Onyx": "fc" },
+  "Ava Inferi": { "The Silhouette": "fc", "Onyx": "fc" },
   "Avatarium": "fc",
   "Avrigus": "mc fc",
   "Blackthorn": "fc mh",

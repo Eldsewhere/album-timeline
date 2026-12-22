@@ -435,9 +435,9 @@ const ALBUMS = [
   },
   {
     artist: "Ava Inferi",
-    title: "Blood of Bacchus",
-    year: 2009,
-    cover: "covers/ava-inferi--blood-of-bacchus.jpg",
+    title: "The Silhouette",
+    year: 2007,
+    cover: "covers/ava-inferi--the-silhouette.jpg",
   },
   {
     artist: "Ava Inferi",

@@ -18,7 +18,7 @@ const RELEASED = {
   "AnsoticcA | Rise": "2010-10",
   "Atrox | Mesmerised": "1997-04",
   "Autumn Tears | Love Poems for Dying Children Act 1": "1996-04",
-  "Ava Inferi | Blood of Bacchus": "2009-05",
+  "Ava Inferi | The Silhouette": "2007-10",
   "Ava Inferi | Onyx": "2011-02",
   "Avatarium | Avatarium": "2013-11",
   "Avatarium | The Girl with the Raven Mask": "2015-10",
