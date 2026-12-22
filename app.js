@@ -176,7 +176,7 @@ const SERVICES = [
   },
   {
     name: "Metal Storm",
-    url: (q, album) => `https://metalstorm.net/bands/index.php?b_where=b.bandname&b_what=${encodeURIComponent(album.artist)}`,
+    url: (q, album) => `https://metalstorm.net/bands/albums.php?a_where=a.albumname&a_what=${encodeURIComponent(album.title.replace(/ \(EP\)$/, ''))}`,
     icon: '<circle cx="12" cy="12" r="11" fill="#8a1c1c"/><path d="M13.5 4.5L7.5 13h3.6l-1 6.5L16.5 11h-3.7z" fill="#fff"/>',
   },
   {
