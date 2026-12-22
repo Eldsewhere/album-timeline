@@ -13,6 +13,7 @@
   --c-black: #3a3e46;
   --c-symphonic: #1f4170;
   --c-darkwave: #1d5a5a;
+  --c-death: #55601f;
   --c-melodic: #7a2f3a;
   --c-folk: #2f5a2a;
   --c-avant-garde: #6b5c1a;
@@ -24,6 +25,7 @@
 .genre-black { --genre-color: var(--c-black); --genre-bright: #8f96a5; }
 .genre-symphonic { --genre-color: var(--c-symphonic); --genre-bright: #4f8de0; }
 .genre-darkwave { --genre-color: var(--c-darkwave); --genre-bright: #35a8a4; }
+.genre-death { --genre-color: var(--c-death); --genre-bright: #b5c93a; }
 .genre-melodic { --genre-color: var(--c-melodic); --genre-bright: #d95a70; }
 .genre-folk { --genre-color: var(--c-folk); --genre-bright: #6fbf5a; }
 .genre-avant-garde { --genre-color: var(--c-avant-garde); --genre-bright: #d8b840; }

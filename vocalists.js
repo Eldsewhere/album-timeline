@@ -4,6 +4,7 @@
 // from general knowledge for the best-known bands. Least sure: AnsoticcA,
 // Sanguine Glacialis (sources disagree), Michelle Richfield on Anathema's "Eternity" (one source).
 const VOCALISTS = {
+  "A Pale Horse Named Death": "Sal Abruscato",
   "7th Moon": "Sonia Carles",
   "After Forever": {
     "Decipher": "Floor Jansen, Mark Jansen, Sander Gommans | Rein Kolpa",
@@ -100,6 +101,7 @@ const VOCALISTS = {
     "Way of Blind": "Dmitriy Zamaruev, Svetlana Khodyakova",
   },
   "Love Spirals Downwards": {
+    "Ardor": "Suzanne Perry | Kristen Perry",
     "Idylls": "Suzanne Perry | Kristen Perry",
     "Flux": "Suzanne Perry | Kristen Perry",
   },
@@ -165,6 +167,7 @@ const VOCALISTS = {
   },
   "Swallow the Sun": {
     "When a Shadow Is Forced into the Light": "Mikko Kotamäki, Jaani Peuhu",
+    "Emerald Forest and the Blackbird": "Mikko Kotamäki | Aleah Stanbridge",
     "Moonflowers": "Mikko Kotamäki | Cammie Gilbert, Jaani Peuhu, Antti Hyyrynen",
   },
   "The 3rd and the Mortal": {
@@ -186,6 +189,7 @@ const VOCALISTS = {
   "The Sins of Thy Beloved": "Anita Auglend, Glenn Nordbø, Arild Christensen",
   "Theatre of Tragedy": "Liv Kristine, Raymond I. Rohonyi",
   "Therion": {
+    "Theli": "Piotr Wawrzeniuk, Claudia-Maria Mokri, Christofer Johnsson",
     "Vovin": "Martina Hornbacher, Sarah Jezebel Deva | Ralf Scheepers",
     "Secret of the Runes": "Kristina Hansson, Marika Schönberg, Erika Andersson, Carl Rahmqvist",
   },
@@ -199,6 +203,7 @@ const VOCALISTS = {
   },
   "Tristania": "Vibeke Stene, Morten Veland | Østen Bergøy",
   "Unshine": "Susanna Vesilahti",
+  "Ved Buens Ende": "Carl-Michael Eide, Skoll",
   "Veil of Secrets": "Vibeke Stene | Erling Malm",
   "Via Mistica": "Katarzyna Polak-Kozłowska, Marek Przybyłowski",
   "Wine From Tears": "Alexey Nesterov | Elvira Fatyhova",

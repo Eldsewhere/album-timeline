@@ -1018,4 +1018,58 @@ const ALBUMS = [
     year: 2010,
     cover: "covers/valentine-wolfe--the-crimson-masquerade.jpg",
   },
+  {
+    artist: "Ved Buens Ende",
+    title: "Written in Waters",
+    year: 1995,
+    cover: "covers/ved-buens-ende--written-in-waters.jpg",
+  },
+  {
+    artist: "Swallow the Sun",
+    title: "Emerald Forest and the Blackbird",
+    year: 2012,
+    cover: "covers/swallow-the-sun--emerald-forest-and-the-blackbird.jpg",
+  },
+  {
+    artist: "My Dying Bride",
+    title: "A Mortal Binding",
+    year: 2024,
+    cover: "covers/my-dying-bride--a-mortal-binding.jpg",
+  },
+  {
+    artist: "Therion",
+    title: "Theli",
+    year: 1996,
+    cover: "covers/therion--theli.jpg",
+  },
+  {
+    artist: "Delain",
+    title: "The Human Contradiction",
+    year: 2014,
+    cover: "covers/delain--the-human-contradiction.jpg",
+  },
+  {
+    artist: "Love Spirals Downwards",
+    title: "Ardor",
+    year: 1994,
+    cover: "covers/love-spirals-downwards--ardor.jpg",
+  },
+  {
+    artist: "Avrigus",
+    title: "Beauty and Pain (EP)",
+    year: 2010,
+    cover: "covers/avrigus--beauty-and-pain.jpg",
+  },
+  {
+    artist: "Avrigus",
+    title: "The Secret Kingdom",
+    year: 2001,
+    cover: "covers/avrigus--the-secret-kingdom.jpg",
+  },
+  {
+    artist: "A Pale Horse Named Death",
+    title: "And Hell Will Follow Me",
+    year: 2010,
+    cover: "covers/a-pale-horse-named-death--and-hell-will-follow-me.jpg",
+  },
 ];

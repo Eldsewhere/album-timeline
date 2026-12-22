@@ -2,7 +2,7 @@
 // The page, its scripts and its icons are fetched network first, so changes show at once; the last
 // copy is used when offline. Covers come from the cache when seen before, and are refreshed behind.
 const PREFIX = "album-timeline-";
-const CACHE = PREFIX + "v4";
+const CACHE = PREFIX + "v5";
 const SHELL = [
   "./", "index.html", "style.css", "albums.js", "genres.js", "vocals.js", "vocalists.js", "releases.js", "app.js", "manifest.webmanifest",
   "icon.svg", "icon-192.png", "icon-512.png", "apple-touch-icon.png",

@@ -7,6 +7,7 @@
 // Blackthorn (female harsh parts?), Tribunal (harsh vocals may be shared by both singers).
 const ARTIST_VOCALS = {
   "7th Moon": "fc fh",
+  "A Pale Horse Named Death": "mc",
   "Ad Infinitum": "fc fh",
   "After Forever": { "Decipher": "fc mh mc", "After Forever": "fc mh" },
   "Alunah": "fc",
@@ -86,7 +87,7 @@ const ARTIST_VOCALS = {
   "Mount Salem": "fc",
   "My Dying Bride": {
     "Turn Loose the Swans": "mc mh", "The Angel and the Dark River": "mc", "Like Gods of the Sun": "mc",
-    "The Light at the End of the World": "mc mh", "Songs of Darkness, Words of Light": "mc mh", "Feel the Misery": "mc mh",
+    "The Light at the End of the World": "mc mh", "Songs of Darkness, Words of Light": "mc mh", "Feel the Misery": "mc mh", "A Mortal Binding": "mc mh",
   },
   "Myrkur": "fc",
   "Nightsky Bequest": "fc",
@@ -115,7 +116,7 @@ const ARTIST_VOCALS = {
   "Sirenia": "fc mh",
   "Slumber": "mh fc",
   "Suldusk": { "Lunar Falls": "fc fh", "Anthesis": "fc fh mc" },
-  "Swallow the Sun": { "When a Shadow Is Forced into the Light": "mh mc", "Moonflowers": "mh mc fc" },
+  "Swallow the Sun": { "When a Shadow Is Forced into the Light": "mh mc", "Moonflowers": "mh mc fc", "Emerald Forest and the Blackbird": "mh mc fc" },
   "Symphonian": "fc mh",
   "The 3rd and the Mortal": "fc",
   "The Agonist": "fc fh",
@@ -134,6 +135,7 @@ const ARTIST_VOCALS = {
   "Tristania": "fc mc mh",
   "Unshine": "fc",
   "Valentine Wolfe": "fc mc",
+  "Ved Buens Ende": "mc mh",
   "Veil of Secrets": "fc mh",
   "Via Mistica": "fc mh",
   "Wine From Tears": "mh mc fc",
