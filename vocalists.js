@@ -15,6 +15,7 @@ const VOCALISTS = {
     "Solennial": "Sophie Day | Rich Harris",
   },
   "Amorphis": "Tomi Koivusaari | Ville Tuomi",
+  "Anagram to Anna": "Anna",
   "Anathema": {
     "Eternity": "Vincent Cavanagh | Michelle Richfield",
     "Alternative 4": "Vincent Cavanagh",
@@ -35,6 +36,8 @@ const VOCALISTS = {
   "Candlemass": {
     "Epicus Doomicus Metallicus": "Johan Längquist",
     "Nightfall": "Messiah Marcolin",
+    "Ancient Dreams": "Messiah Marcolin",
+    "The Door to Doom": "Johan Längquist",
   },
   "Chalice": "Shiralee Morgan",
   "Cocteau Twins": "Elizabeth Fraser",
@@ -189,6 +192,7 @@ const VOCALISTS = {
     "Lullabies for the Dormant Mind": "Alissa White-Gluz, Chris Kells",
     "Prisoners": "Alissa White-Gluz",
   },
+  "The Answer Lies in the Black Void": "Martina Horváth",
   "The Doomsday Kingdom": "Niklas Stålvind, Leif Edling",
   "The Gathering": {
     "Mandylion": "Anneke van Giersbergen",

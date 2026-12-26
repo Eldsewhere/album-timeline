@@ -1131,4 +1131,28 @@ const ALBUMS = [
     year: 2016,
     cover: "covers/evanescence--lost-whispers.jpg",
   },
+  {
+    artist: "The Answer Lies in the Black Void",
+    title: "Thou Shalt",
+    year: 2023,
+    cover: "covers/the-answer-lies-in-the-black-void--thou-shalt.jpg",
+  },
+  {
+    artist: "Anagram to Anna",
+    title: "God, Me & Monsters",
+    year: 2013,
+    cover: "covers/anagram-to-anna--god-me-monsters.jpg",
+  },
+  {
+    artist: "Candlemass",
+    title: "Ancient Dreams",
+    year: 1988,
+    cover: "covers/candlemass--ancient-dreams.jpg",
+  },
+  {
+    artist: "Candlemass",
+    title: "The Door to Doom",
+    year: 2019,
+    cover: "covers/candlemass--the-door-to-doom.jpg",
+  },
 ];

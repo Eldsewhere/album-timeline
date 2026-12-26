@@ -1632,5 +1632,31 @@
   "sources": [
    "https://musicbrainz.org/artist/f4a31f0a-51dd-4fa7-986d-3095c40c5ed9"
   ]
+ },
+ "The Answer Lies in the Black Void": {
+  "genres": [
+   "doom"
+  ],
+  "labels": [
+   "atmospheric doom metal [metal-archives]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/a733449b-5414-47a6-a302-cb096cd7f35b"
+  ]
+ },
+ "Anagram to Anna": {
+  "genres": [
+   "doom",
+   "gothic",
+   "symphonic"
+  ],
+  "labels": [
+   "doom metal [musicbrainz]",
+   "gothic doom metal [review]",
+   "symphonic [review]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/e02debb2-e8de-4fc1-bfeb-2ae06c869188"
+  ]
  }
 }

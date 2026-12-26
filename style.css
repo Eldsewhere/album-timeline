@@ -215,7 +215,7 @@ h1 {
   position: absolute;
   left: 0;
   right: 0;
-  top: 68px;
+  top: 74px; /* through the middle of the dots */
   height: 2px;
   background: var(--line);
 }
@@ -234,11 +234,12 @@ h1 {
   font-variant-numeric: tabular-nums;
 }
 
+/* A year's mark takes 58px under its label, whatever its size, so the albums of all years line up */
 .tick {
   width: 2px;
   height: 14px;
   background: var(--line);
-  margin-bottom: 20px;
+  margin: 11px 0 33px;
 }
 
 .year.has-albums .year-label {
@@ -246,22 +247,22 @@ h1 {
   font-weight: 600;
 }
 
+/* A ball with the number of albums in it, --dot wide (app.js) */
 .year.has-albums .tick {
-  width: 12px;
-  height: 12px;
+  width: var(--dot);
+  height: var(--dot);
+  flex: none;
+  display: grid;
+  place-items: center;
   border-radius: 50%;
   background: var(--accent);
-  margin-top: 6px;
-  margin-bottom: 16px;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  margin: calc((36px - var(--dot)) / 2) 0 calc((36px - var(--dot)) / 2 + 22px);
   box-shadow: 0 0 0 4px var(--bg);
   position: relative;
-}
-
-.year-count {
-  height: 14px;
-  margin-bottom: 10px;
-  font-size: 0.65rem;
-  color: var(--muted);
 }
 
 .albums {
@@ -453,7 +454,7 @@ h1 {
 .vertical .timeline::before {
   top: 0;
   bottom: 0;
-  left: 75px;
+  left: 83px;
   right: auto;
   width: 2px;
   height: auto;
@@ -484,7 +485,7 @@ h1 {
   width: auto;
   min-height: 28px;
   display: grid;
-  grid-template-columns: 64px 24px minmax(0, 1fr);
+  grid-template-columns: 64px 40px minmax(0, 1fr);
   grid-template-rows: auto 1fr;
   align-items: start;
 }
@@ -499,16 +500,11 @@ h1 {
   line-height: 20px;
 }
 
-.vertical .year-count {
-  grid-area: 2 / 1;
-  margin: 0;
-}
-
 .vertical .tick,
 .vertical .year.has-albums .tick {
   grid-area: 1 / 2;
   justify-self: center;
-  margin: 4px 0 0;
+  margin: calc(10px - var(--dot, 12px) / 2) 0 0; /* centred on the year's label */
 }
 
 .vertical .year:not(.has-albums) .tick {

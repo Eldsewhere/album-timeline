@@ -47,6 +47,13 @@ function renderTimeline(container, albums) {
   }
 }
 
+// The dot of a year grows with its number of albums: its area, roughly, so a few busy years don't dwarf the rest.
+// The scale is that of the fullest year of all, so a year keeps its size whatever the filters leave elsewhere.
+const DOT_MIN = 18;
+const DOT_MAX = 36; // style.css keeps this much room for the dot
+const MOST_IN_A_YEAR = Math.max(...Object.values(Object.groupBy(ALBUMS, (a) => a.year)).map((list) => list.length));
+const dotSize = (count) => Math.round(DOT_MIN + (DOT_MAX - DOT_MIN) * (Math.sqrt(count) - 1) / Math.max(1, Math.sqrt(MOST_IN_A_YEAR) - 1));
+
 function createYearColumn(year, albums) {
   const column = document.createElement("div");
   column.className = "year";
@@ -68,18 +75,17 @@ function createYearColumn(year, albums) {
     order.indexOf(genresOf(a)[0]) - order.indexOf(genresOf(b)[0]) || a.artist.localeCompare(b.artist) || a.title.localeCompare(b.title));
   yearAlbums.forEach((album) => albumSlot.appendChild(createAlbumCard(album)));
 
-  const count = document.createElement("div");
-  count.className = "year-count";
-
   if (yearAlbums.length > 0) {
     column.classList.add("has-albums");
     label.tabIndex = 0;
     label.setAttribute("role", "button");
     label.title = `Show only ${year}`;
-    count.textContent = `${yearAlbums.length} ${yearAlbums.length === 1 ? "album" : "albums"}`;
+    tick.textContent = yearAlbums.length;
+    tick.title = `${yearAlbums.length} ${yearAlbums.length === 1 ? "album" : "albums"}`;
+    tick.style.setProperty("--dot", `${dotSize(yearAlbums.length)}px`);
   }
 
-  column.append(label, tick, count, albumSlot);
+  column.append(label, tick, albumSlot);
   return column;
 }
 
@@ -191,13 +197,6 @@ const backBtn = popoverEl.querySelector(".popover-back");
 let popoverCard = null; // the album card the popover was opened from
 let popoverTrail = []; // the albums shown since then; the last one is on show
 
-// "March 1996", or the year alone when the month is not known (releases.js).
-function releaseDate(album) {
-  const [year, month] = (RELEASED[`${album.artist} | ${album.title}`] ?? String(album.year)).split("-").map(Number);
-  if (!month) return String(year);
-  return new Date(year, month - 1).toLocaleDateString("en", { month: "long", year: "numeric" });
-}
-
 function openAlbum(album, card) {
   popoverTrail = [album];
   setPopoverCard(card);
@@ -297,7 +296,7 @@ function fillPopover(album) {
   popoverEl.querySelector(".popover-cover").replaceChildren(createCover(album));
   popoverEl.querySelector(".popover-title").textContent = album.title;
   popoverEl.querySelector(".popover-artist").textContent = album.artist;
-  popoverEl.querySelector(".popover-date").textContent = releaseDate(album);
+  popoverEl.querySelector(".popover-date").textContent = album.year;
   const { singers, guests } = vocalistsOf(album);
   const vocalists = popoverEl.querySelector(".popover-vocalists");
   vocalists.hidden = singers.length === 0;
