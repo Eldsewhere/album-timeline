@@ -75,6 +75,12 @@ const VOCALISTS = {
     "Somnium Obmutum": "Beowulf | Marion",
     "A Sombre Dance": "Jürgen Lalik, Claudia Schöftner, Thomas Hirtenkauf",
   },
+  "Evanescence": {
+    "Evanescence (EP)": "Amy Lee",
+    "Fallen": "Amy Lee | Paul McCoy",
+    "The Open Door": "Amy Lee",
+    "Lost Whispers": "Amy Lee",
+  },
   "Flowing Tears": "Stefanie Duchêne",
   "Flowing Tears & Withered Flowers": "Stefanie Duchêne",
   "Forest of Shadows": "Niclas Frohagen",

@@ -1107,4 +1107,28 @@ const ALBUMS = [
     year: 2013,
     cover: "covers/enshine--origin.jpg",
   },
+  {
+    artist: "Evanescence",
+    title: "Evanescence (EP)",
+    year: 1998,
+    cover: "covers/evanescence--evanescence-ep.jpg",
+  },
+  {
+    artist: "Evanescence",
+    title: "Fallen",
+    year: 2003,
+    cover: "covers/evanescence--fallen.jpg",
+  },
+  {
+    artist: "Evanescence",
+    title: "The Open Door",
+    year: 2006,
+    cover: "covers/evanescence--the-open-door.jpg",
+  },
+  {
+    artist: "Evanescence",
+    title: "Lost Whispers",
+    year: 2016,
+    cover: "covers/evanescence--lost-whispers.jpg",
+  },
 ];

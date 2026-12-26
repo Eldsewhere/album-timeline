@@ -57,6 +57,7 @@ const ARTIST_VOCALS = {
   "Enshine": "mh",
   "Epica": "fc mh",
   "Estatic Fear": { "Somnium Obmutum": "mh fc", "A Sombre Dance": "mh mc fc" },
+  "Evanescence": { "Evanescence (EP)": "fc", "Fallen": "fc mc", "The Open Door": "fc", "Lost Whispers": "fc" },
   "Flowing Tears": "fc",
   "Flowing Tears & Withered Flowers": "fc mc",
   "Forest of Shadows": "mc mh",

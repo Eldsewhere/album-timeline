@@ -1619,5 +1619,18 @@
   "sources": [
    "https://musicbrainz.org/artist/31931e5b-be5a-4462-9c19-5b616547f99e"
   ]
+ },
+ "Evanescence": {
+  "genres": [
+   "gothic",
+   "symphonic"
+  ],
+  "labels": [
+   "gothic metal [musicbrainz]",
+   "symphonic metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/f4a31f0a-51dd-4fa7-986d-3095c40c5ed9"
+  ]
  }
 }

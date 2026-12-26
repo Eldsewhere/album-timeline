@@ -62,6 +62,7 @@ const ARTIST_GENRES = {
   "Enshine": ["doom", "melodic", "death"],
   "Epica": ["symphonic", "gothic"],
   "Estatic Fear": ["doom", "symphonic", "gothic", "black"],
+  "Evanescence": ["gothic", "symphonic"],
   "Flowing Tears & Withered Flowers": ["gothic"],
   "Flowing Tears": ["gothic"],
   "Forest of Shadows": ["doom"],
