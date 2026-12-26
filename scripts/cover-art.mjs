@@ -85,7 +85,7 @@ for (const [i, album] of ALBUMS.entries()) {
       let groups = matches(album, id ? lists.get(id) : await search(album));
       if (id && !groups.length) groups = matches(album, await search(album));
       const file = new URL(album.cover, root);
-      const size = width(fs.readFileSync(file)) > 250 ? 500 : 250;
+      const size = fs.existsSync(file) && width(fs.readFileSync(file)) > 250 ? 500 : 250; // a new album has no image yet
       done[key] = null;
       for (const group of groups) {
         const url = `https://coverartarchive.org/release-group/${group.id}/front-${size}`;

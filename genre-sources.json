@@ -1548,5 +1548,76 @@
   "sources": [
    "https://musicbrainz.org/artist/93389500-cad4-4b8c-ae16-d3068eba74da"
   ]
+ },
+ "Depressed Mode": {
+  "genres": [
+   "doom",
+   "gothic",
+   "symphonic",
+   "death"
+  ],
+  "labels": [
+   "doom metal [musicbrainz]",
+   "gothic metal [musicbrainz]",
+   "symphonic metal [musicbrainz]",
+   "death metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/5e95c6d6-0f8b-44d2-b2a6-a7774fdb530c"
+  ]
+ },
+ "Remembrance": {
+  "genres": [
+   "doom",
+   "death"
+  ],
+  "labels": [
+   "doom metal [musicbrainz]",
+   "death metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/664ce5e0-7b4c-4f6b-954b-f9179f074818"
+  ]
+ },
+ "How Like a Winter": {
+  "genres": [
+   "gothic",
+   "doom",
+   "death"
+  ],
+  "labels": [
+   "gothic metal [musicbrainz]",
+   "doom metal [musicbrainz]",
+   "death metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/bdc09ff8-8d1b-4ac9-b844-4d23ba5c5cf8"
+  ]
+ },
+ "Forest of Shadows": {
+  "genres": [
+   "doom"
+  ],
+  "labels": [
+   "doom metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/d1ee5526-0c71-4566-94d3-7d80fe6a0fbd"
+  ]
+ },
+ "Enshine": {
+  "genres": [
+   "doom",
+   "melodic",
+   "death"
+  ],
+  "labels": [
+   "doom metal [musicbrainz]",
+   "melodic death metal [musicbrainz]",
+   "death metal [musicbrainz]"
+  ],
+  "sources": [
+   "https://musicbrainz.org/artist/31931e5b-be5a-4462-9c19-5b616547f99e"
+  ]
  }
 }

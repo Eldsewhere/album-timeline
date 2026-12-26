@@ -57,6 +57,7 @@ const VOCALISTS = {
     "Wisdom Floats": "Jukka Vuorinen | Sini Koivuniemi",
     "Fall-Dark Waters": "Jukka Vuorinen | Sini Koivuniemi, Karolina Olin, Piritta Vainio",
   },
+  "Depressed Mode": "Ossy Salonen, Natalie Koskinen | Marissa Marjamäki",
   "Devil Doll": "Mr. Doctor",
   "Diablo Swing Orchestra": "AnnLouice Lögdlund, Daniel Håkansson",
   "Draconian": {
@@ -68,6 +69,7 @@ const VOCALISTS = {
   "Elbereth": "Lola Marquinez, David Díaz",
   "Elegeion": "Dieudonnee, Anthony Kwan",
   "Elnordia": "Nina Kuzmina, Spartak Glovatsky",
+  "Enshine": "Sébastien Pierre",
   "Epica": "Simone Simons, Mark Jansen",
   "Estatic Fear": {
     "Somnium Obmutum": "Beowulf | Marion",
@@ -75,6 +77,7 @@ const VOCALISTS = {
   },
   "Flowing Tears": "Stefanie Duchêne",
   "Flowing Tears & Withered Flowers": "Stefanie Duchêne",
+  "Forest of Shadows": "Niclas Frohagen",
   "Forest Stream": "Sonm the Darkest",
   "Funeral": "Hanne Hukkelberg, Kjetil Ottersen | Øystein Rustad",
   "Haggard": {
@@ -82,6 +85,7 @@ const VOCALISTS = {
     "Eppur si muove": "Asis Nasseri, Gaby Koss, Veronika Kramheller, Susanne Ehlers, Fiffi Fuhrmann, Andreas Peschke, Matthias Utz | Saverio Belli, Laura Belli, Maria Klaus",
   },
   "Hanging Garden": "Toni Hatakka, Riikka Hatakka, Jussi Hämäläinen",
+  "How Like a Winter": "Tragedy, Misery, Marco Benevento",
   "Hyubris": "Filipa Mota",
   "Katatonia": {
     "Brave Murder Day": "Mikael Åkerfeldt, Jonas Renkse",
@@ -135,6 +139,7 @@ const VOCALISTS = {
     "Believe": "Dawn Desireé",
     "Refuge": "Dawn Desireé, Laurie Ann Haus",
   },
+  "Remembrance": "Carline Van Roos, Matthieu Sachs",
   "Remina": "Heike Langhans",
   "Sanguine Glacialis": "Victoria Della Stella, Mishamusha Totofski, Maude Théberge",
   "Saturnus": {

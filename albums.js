@@ -1077,4 +1077,34 @@ const ALBUMS = [
     year: 2008,
     cover: "covers/amederia--sometimes-we-have-wings.jpg",
   },
+  {
+    artist: "Depressed Mode",
+    title: "Ghosts of Devotion",
+    year: 2007,
+    cover: "covers/depressed-mode--ghosts-of-devotion.jpg",
+  },
+  {
+    artist: "Remembrance",
+    title: "Silencing the Moments",
+    year: 2008,
+    cover: "covers/remembrance--silencing-the-moments.jpg",
+  },
+  {
+    artist: "How Like a Winter",
+    title: "...Beyond My Grey Wake",
+    year: 2003,
+    cover: "covers/how-like-a-winter--beyond-my-grey-wake.jpg",
+  },
+  {
+    artist: "Forest of Shadows",
+    title: "Where Dreams Turn to Dust (EP)",
+    year: 2000,
+    cover: "covers/forest-of-shadows--where-dreams-turn-to-dust.jpg",
+  },
+  {
+    artist: "Enshine",
+    title: "Origin",
+    year: 2013,
+    cover: "covers/enshine--origin.jpg",
+  },
 ];
