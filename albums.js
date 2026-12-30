@@ -1078,12 +1078,6 @@ const ALBUMS = [
     cover: "covers/amederia--sometimes-we-have-wings.jpg",
   },
   {
-    artist: "Depressed Mode",
-    title: "Ghosts of Devotion",
-    year: 2007,
-    cover: "covers/depressed-mode--ghosts-of-devotion.jpg",
-  },
-  {
     artist: "Remembrance",
     title: "Silencing the Moments",
     year: 2008,

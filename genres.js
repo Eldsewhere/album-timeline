@@ -51,7 +51,6 @@ const ARTIST_GENRES = {
   "Dawn of Solace": ["doom", "gothic", "melodic", "death"],
   "Decoryah": ["darkwave", "gothic"],
   "Delain": ["symphonic", "gothic"],
-  "Depressed Mode": ["doom", "gothic", "symphonic", "death"],
   "Devil Doll": ["gothic", "avant-garde"],
   "Diablo Swing Orchestra": ["symphonic", "avant-garde"],
   "Dool": ["doom", "gothic"],

@@ -60,7 +60,6 @@ const VOCALISTS = {
     "Wisdom Floats": "Jukka Vuorinen | Sini Koivuniemi",
     "Fall-Dark Waters": "Jukka Vuorinen | Sini Koivuniemi, Karolina Olin, Piritta Vainio",
   },
-  "Depressed Mode": "Ossy Salonen, Natalie Koskinen | Marissa Marjamäki",
   "Devil Doll": "Mr. Doctor",
   "Diablo Swing Orchestra": "AnnLouice Lögdlund, Daniel Håkansson",
   "Draconian": {

@@ -43,7 +43,6 @@ const ARTIST_VOCALS = {
   "Dead Can Dance": "fc mc",
   "Decoryah": "mc mh fc",
   "Delain": "fc mh",
-  "Depressed Mode": "mh fc",
   "Devil Doll": "mc",
   "Diablo Swing Orchestra": "fc mc",
   "Dool": "fc",
